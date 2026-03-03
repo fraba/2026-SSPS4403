@@ -1,0 +1,181 @@
+/*-- scss:defaults --*/
+
+// University of Sydney brand colours
+$ochre: #e64626;        // Main/Cover
+$charcoal: #424242;     // Primary
+$white: #FFFFFF;        // Primary
+$black: #000000;        // Primary
+$light-grey: #F1F1F1;   // Primary
+$sandstone: #FCEDE2;    // Secondary
+
+// Tertiary colour palette
+$navy: #1a355e;         // Section 5
+$heri-rose: #DAA8A2;    // Heritage Rose
+$eucalypt: #71a499;     // Eucalypt
+$jacaranda: #8f9ec9;    // Jacaranda
+
+$right-arrow: "\279F"; // Unicode character for right arrow
+
+// fonts
+@import url(https://fonts.googleapis.com/css?family=Roboto:200,200i,300,300i,350,350i,400,400i);
+@import url(https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900);
+@import url(https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800);
+
+$presentation-heading-font: "Roboto", sans-serif !default;
+$font-family-monospace: "JetBrains Mono", monospace !default;
+
+$presentation-heading-color: $charcoal !default;
+$presentation-heading-font-weight: normal;
+$presentation-heading-line-height: 1.5;
+$presentation-font-size-root: 22px;
+$presentation-h1-font-size: 2em;
+$presentation-h2-font-size: 1.6em;
+$presentation-h3-font-size: 1.2em;
+$presentation-h4-font-size: 1.1em;
+
+// colors
+$body-color: $charcoal !default;
+$link-color: $navy !default;
+$selection-bg: $ochre !default;
+$code-bg: $sandstone; 
+$code-color: $charcoal;
+$code-block-bg: $light-grey;
+$code-block-border-color: $white;
+$code-block-font-size: 0.7em;
+
+/*-- scss:rules --*/
+
+.reveal a {
+  line-height: 1.5em;
+}
+
+.reveal p {
+  font-weight: normal;
+  margin-top: 0em;
+}
+
+// title and headings
+
+#title-slide {
+  text-align: left;
+  background-color: $ochre; // Main/Cover slide always with Ochre
+
+  .title {
+    color: $white;
+    font-size: 2em;
+    font-weight: normal;
+  }
+
+  .subtitle {
+    color: $white;
+    margin-top: 0em;
+    font-weight: normal;
+  }
+
+  .institute,
+  .quarto-title-affiliation,
+  .quarto-title-author-email {
+    font-style: italic;
+    color: $white;
+  }
+
+  .author,
+  .quarto-title-author-name {
+    color: $white;
+  }
+
+  .quarto-title-authors {
+    display: flex;
+    justify-content: left;
+
+    .quarto-title-author {
+      padding-left: 0em;
+      padding-right: 0em;
+      width: 100%;
+    }
+  }
+}
+
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  color: $ochre;
+  font-weight: normal;
+}
+
+.reveal h3 {
+  font-weight: 900;
+  margin-top: 1.25em;
+}
+
+// Logo visibility control
+.reveal.has-logo {
+  // Hide global logo on title slide (slide 1)
+  &[data-slide-number="1"] .logo,
+  &:has(#title-slide.present) .logo {
+    display: none !important;
+  }
+}
+
+// resize callout blocks
+div.callout {
+  font-size: 1.2rem !important;
+}
+
+.callout.callout-style-default div.callout-content {
+  font-size: 1.2rem !important;
+}
+
+// adjust code output
+.reveal pre code {
+  background-color: $sandstone;
+  color: $charcoal;
+}
+
+// custom classes
+.col {
+  color: var(--col, $charcoal);
+}
+
+.hlight {
+  background-color: var(--col, #fff);
+  padding: 0.1em;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+// lists
+.reveal .slide ul, .reveal .slide ol {
+  margin-bottom: 0.5em;
+  margin-top: auto;
+}
+
+.reveal ul {
+  font-weight: normal;
+  padding-left: 16px;
+
+  li::marker {
+    color: $eucalypt;
+  }
+}
+
+// style list items with arrows
+.reveal ul ul {
+  list-style: none;
+
+  li:before {
+    content: $right-arrow;
+    color: $eucalypt;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    margin-right: 0.5em;
+  }
+}
+
+.reveal ol {
+  font-weight: normal;
+  padding-left: 16px;
+
+  li::marker {
+    color: $eucalypt;
+  }
+}

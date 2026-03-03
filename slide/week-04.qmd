@@ -1,0 +1,878 @@
+---
+title: "Week 04: Statistical Analysis & Inference"
+subtitle: "Descriptive Statistics, Probability, Hypothesis Testing, and Regression"
+author:
+  - name: SSPS4403 Research Methods
+    affiliations: The University of Sydney
+embed-resources: false
+bibliography: references.bib
+---
+
+# Welcome Back {background-color="#e64626"}
+
+## Acknowledgement of Country
+
+I would like to acknowledge the Traditional Owners of Australia and recognise their continuing connection to land, water and culture. The University of Sydney is located on the land of the Gadigal people of the Eora Nation. I pay my respects to their Elders, past and present.
+
+## Required Reading
+
+**Textbook:** @kellstedt_Fundamentals_2022
+
+**This week's chapters:**
+
+- Chapter 7: Getting to Know Your Data
+- Chapter 8: Probability and Statistical Inference
+- Chapter 9: Bivariate Hypothesis Testing
+- Chapter 10: Two-Variable Regression Models
+
+## Today's Journey
+
+**Chapters 7-10: From Description to Inference**
+
+::: {.incremental}
+- Descriptive statistics and visualization
+- Probability and statistical inference
+- Bivariate hypothesis testing
+- Two-variable regression models
+- Applying it all in JASP
+:::
+
+## Learning Objectives
+
+By the end of today, you will be able to:
+
+::: {.incremental}
+1. Generate and interpret descriptive statistics in JASP
+2. Understand confidence intervals and p-values
+3. Conduct bivariate hypothesis tests (t-tests, chi-square, correlation)
+4. Run and interpret simple regression models
+5. Connect statistical outputs to causal questions
+:::
+
+## Recap: The Four Causal Hurdles
+
+Remember from Week 03:
+
+1. **Credible mechanism** connecting X to Y?
+2. **Reverse causation** ruled out?
+3. [**Covariation**]{style="color:#e64626"} between X and Y?
+4. **Confounders** controlled?
+
+[**Today focuses on Hurdle 3: Testing for covariation!**]{style="color:#e64626"}
+
+# Descriptive Statistics {background-color="#e64626"}
+
+## Why Describe First?
+
+::: {.callout-important}
+### Golden Rule
+Always **describe** your data before **testing** relationships!
+:::
+
+**Descriptive statistics help you:**
+
+::: {.incremental}
+- Understand **typical values** and **variation**
+- Identify **outliers** and **data quality issues**
+- Know your variables **before hypothesizing**
+- Communicate **what's in your sample**
+:::
+
+## Measures of Central Tendency
+
+**What's "typical" for this variable?**
+
+::: {layout-ncol=3}
+### Mean
+- **Average** value
+- Sum ÷ count
+- Best for: continuous variables without outliers
+
+### Median
+- **Middle** value when sorted
+- 50th percentile
+- Best for: skewed data, ordinal variables
+
+### Mode
+- **Most frequent** value
+- Best for: categorical variables
+:::
+
+## Measures of Dispersion
+
+**How spread out are the values?**
+
+::: {.incremental}
+- **Variance (s²):** Average squared deviation from mean
+- **Standard Deviation (SD):** Square root of variance
+  - In same units as variable
+  - Roughly: average distance from mean
+- **Interquartile Range (IQR):** Range of middle 50%
+  - 75th percentile - 25th percentile
+  - Robust to outliers
+:::
+
+## Understanding Standard Deviation
+
+**Example:** Test scores with mean = 75, SD = 10
+
+::: {.incremental}
+- About **68%** of scores fall between 65-85 (±1 SD)
+- About **95%** fall between 55-95 (±2 SD)
+- SD = 2 → Very little variation
+- SD = 25 → Lots of variation
+:::
+
+::: {.fragment}
+::: {.callout-tip}
+SD tells you how "typical" the mean is!
+:::
+:::
+
+## Visualizing Distributions
+
+::: {layout-ncol=2}
+### For Continuous Variables
+- **Histograms:** Show frequency distribution
+- **Box plots:** Show median, quartiles, outliers
+- **Density plots:** Smoothed distribution curve
+
+### For Categorical Variables
+- **Bar graphs:** Show frequency of categories
+- **Pie charts:** Show proportions (use sparingly!)
+:::
+
+## Identifying Outliers
+
+**Outliers** = extreme values that don't fit the pattern
+
+::: {.incremental}
+- **Why care?** May indicate:
+  - Data entry errors
+  - Measurement problems
+  - Genuine extreme cases
+  - Different population
+
+- **How to spot:**
+  - Box plots (beyond whiskers)
+  - Values > 1.5 × IQR from quartiles
+  - Visual inspection of distributions
+:::
+
+## Live JASP Demo {background-color="#1a355e"}
+
+### Comprehensive Descriptive Statistics
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 15 minutes
+:::
+
+**For continuous variables:**
+
+1. Descriptive Statistics → Descriptive Statistics
+2. Select variables
+3. Check: Central tendency, Dispersion, Distribution
+4. Add plots: Histograms, Box plots
+
+**For categorical variables:**
+
+1. Frequencies → Descriptive Statistics
+2. Add bar charts
+3. Examine frequency tables
+
+## Hands-On Activity {background-color="#1a355e"}
+
+### Describing Your Data
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 15 minutes
+:::
+
+**In pairs:**
+
+1. Choose **3-4 key variables** from the dataset
+2. Generate complete descriptive statistics
+3. Create **2+ visualizations**
+4. Write **2-3 sentences** describing each variable
+5. Identify any **outliers** or **data quality concerns**
+
+**Complete the worksheet provided**
+
+# Probability & Inference {background-color="#e64626"}
+
+## The Fundamental Problem
+
+::: {.callout-important}
+### The Challenge
+We want to learn about **populations**, but we only have **samples**
+:::
+
+::: {layout-ncol=2}
+### Population
+- All Australian adults
+- All university students
+- **Parameters** (μ, σ)
+- Unknown!
+
+### Sample
+- 1,000 survey respondents
+- 500 students
+- **Statistics** (ȳ, s)
+- Known!
+:::
+
+## From Sample to Population
+
+**The logic of inference:**
+
+::: {.incremental}
+1. Take a **random sample** from population
+2. Calculate **sample statistic** (e.g., mean ȳ)
+3. Use it to **estimate** population parameter (μ)
+4. Quantify our **uncertainty** with confidence intervals
+:::
+
+::: {.fragment}
+::: {.callout-note}
+This only works with **random sampling**!
+:::
+:::
+
+## Sampling Distributions
+
+**Key insight:** If we took many samples...
+
+::: {.incremental}
+- Each sample would have a slightly **different** mean
+- Those sample means form a **distribution**
+- This is the **sampling distribution of the mean**
+- It follows a **normal distribution** (Central Limit Theorem!)
+- Its spread is the **standard error**
+:::
+
+## Standard Error
+
+**Standard Error (SE):** Uncertainty in our sample estimate
+
+$$SE = \frac{SD}{\sqrt{n}}$$
+
+::: {.incremental}
+- Smaller SE → More precise estimate
+- Larger sample (n) → Smaller SE
+- More variable data (SD) → Larger SE
+:::
+
+::: {.fragment}
+**Interpretation:** How much sample means vary due to chance
+:::
+
+## Confidence Intervals
+
+**95% Confidence Interval:**
+
+$$\bar{y} \pm 1.96 \times SE$$
+
+::: {.incremental}
+- "We are **95% confident** the true population mean falls in this range"
+- **Not:** "95% probability the mean is in this range"
+- If we repeated sampling 100 times, ~95 CIs would contain true mean
+:::
+
+::: {.fragment}
+::: {.callout-tip}
+Wider CI = More uncertainty; Narrower CI = More precision
+:::
+:::
+
+## Example: Presidential Approval
+
+**Sample:** 900 respondents, 46% approve
+
+::: {.incremental}
+- **Point estimate:** 46%
+- **Standard error:** ≈ 1.7%
+- **95% CI:** 46% ± 3.4% → [42.6%, 49.4%]
+- **Interpretation:** We're 95% confident true approval is between 42.6% and 49.4%
+:::
+
+## Interactive JASP Demo {background-color="#1a355e"}
+
+### Computing Confidence Intervals
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 10 minutes
+:::
+
+**Let's calculate CIs for a continuous variable:**
+
+1. Descriptive Statistics → Descriptive Statistics
+2. Select variable
+3. Note: Mean and SD
+4. JASP can compute CIs automatically
+
+**Interpretation practice:**
+
+- What does the interval tell us?
+- How does sample size affect width?
+
+# Hypothesis Testing {background-color="#e64626"}
+
+## The Logic of Hypothesis Testing
+
+**Research question:** Is X related to Y?
+
+::: {.incremental}
+1. **Null hypothesis (H₀):** No relationship (X and Y unrelated)
+2. **Alternative hypothesis (H₁):** There IS a relationship
+3. Collect data and calculate test statistic
+4. **P-value:** Probability of observing this result if H₀ is true
+5. If p < 0.05: Reject H₀, conclude relationship exists
+:::
+
+## Understanding P-Values
+
+**P-value = Probability of our data (or more extreme) if null hypothesis is true**
+
+::: {.incremental}
+- **p < 0.05:** "Statistically significant" (conventional threshold)
+- **p = 0.03:** Only 3% chance of these results if no real relationship
+- **p = 0.40:** 40% chance - quite possible under null hypothesis
+:::
+
+::: {.fragment}
+::: {.callout-important}
+### Critical Distinction
+p-value ≠ strength of relationship!
+
+Small p-value → Evidence relationship exists
+
+Effect size → How strong/meaningful the relationship is
+:::
+:::
+
+## Significance vs. Importance
+
+**Two different questions:**
+
+::: {layout-ncol=2}
+### Statistical Significance
+- Is the relationship **real**?
+- Unlikely due to chance?
+- **p-value** tells us this
+- Affected by sample size
+
+### Practical Importance
+- Is the relationship **meaningful**?
+- Large enough to matter?
+- **Effect size** tells us this
+- Independent of sample size
+:::
+
+## Choosing the Right Test
+
+Depends on **variable types**:
+
+| Independent Var | Dependent Var | Test |
+|----------------|---------------|------|
+| Categorical | Categorical | Chi-square (χ²) |
+| Categorical (2 groups) | Continuous | t-test |
+| Categorical (3+ groups) | Continuous | ANOVA |
+| Continuous | Continuous | Correlation/Regression |
+
+: {.striped}
+
+## Chi-Square Test
+
+**When:** Both variables are categorical
+
+**Question:** Are the variables **independent** or **associated**?
+
+**Example:** Gender and party affiliation
+
+::: {.incremental}
+- Compare **observed** vs. **expected** frequencies
+- If χ² statistic is large and p < 0.05:
+  - Variables are associated
+  - Distribution differs from independence
+:::
+
+## Independent Samples t-Test
+
+**When:** Categorical IV (2 groups) and continuous DV
+
+**Question:** Do the two groups have **different means**?
+
+**Example:** Do males and females differ in education levels?
+
+::: {.incremental}
+- Calculate mean for each group
+- Compare difference to variability
+- t-statistic: (difference in means) / (standard error)
+- If |t| is large and p < 0.05: Means differ
+:::
+
+## Effect Size: Cohen's d
+
+**For t-tests, Cohen's d measures effect size:**
+
+$$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
+
+**Interpretation:**
+
+::: {.incremental}
+- **d = 0.2:** Small effect
+- **d = 0.5:** Medium effect
+- **d = 0.8:** Large effect
+:::
+
+::: {.fragment}
+**Example:** d = 0.5 → Group means differ by 0.5 SD
+:::
+
+## Correlation
+
+**When:** Both variables continuous
+
+**Question:** How strongly are they **linearly related**?
+
+**Correlation coefficient (r):**
+
+::: {.incremental}
+- **Range:** -1 to +1
+- **Direction:** Positive (+) or negative (-)
+- **Strength:**
+  - |r| near 0 = weak
+  - |r| near 0.5 = moderate
+  - |r| near 1 = strong
+- **p-value:** Is correlation significantly different from 0?
+:::
+
+## Visualizing Relationships
+
+**Scatter plots** show correlation visually:
+
+::: {.incremental}
+- **Positive r:** Points slope upward (↗)
+- **Negative r:** Points slope downward (↘)
+- **r near 0:** No clear pattern
+- **Strong r:** Points tightly clustered around line
+- **Weak r:** Points widely scattered
+:::
+
+## Live JASP Demonstrations {background-color="#1a355e"}
+
+### Running Hypothesis Tests
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 20 minutes
+:::
+
+**Demonstration 1: Independent Samples t-test**
+
+- Research question: Does [categorical var] affect [continuous var]?
+- T-Tests → Independent Samples T-Test
+- Interpret: means, t-statistic, p-value, Cohen's d
+
+**Demonstration 2: Chi-Square Test**
+
+- Research question: Are [cat var 1] and [cat var 2] related?
+- Frequencies → Contingency Tables
+- Interpret: expected vs observed, χ², p-value
+
+**Demonstration 3: Correlation**
+
+- Research question: How are [cont var 1] and [cont var 2] related?
+- Regression → Correlation
+- Add scatter plot
+- Interpret: r, direction, p-value
+
+## Hands-On Activity {background-color="#1a355e"}
+
+### Your Hypothesis Test
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 15 minutes
+:::
+
+**In pairs:**
+
+1. Formulate a **research question** about a relationship
+2. Identify **which test** is appropriate
+3. **Run the test** in JASP
+4. **Interpret results:**
+   - Is relationship statistically significant? (p-value)
+   - What is the effect size?
+   - What does it mean substantively?
+
+**Complete worksheet provided**
+
+# Regression Analysis {background-color="#e64626"}
+
+## What is Regression?
+
+**Goal:** Model the relationship between variables
+
+::: {.incremental}
+- **Dependent variable (Y):** Outcome we want to explain/predict
+- **Independent variable (X):** Predictor
+- **Regression line:** "Best fit" line through scatter plot
+- **Equation:** Y = a + bX + error
+:::
+
+## The Regression Equation
+
+$$Y = a + bX + \epsilon$$
+
+::: {.incremental}
+- **a (intercept):** Predicted Y when X = 0
+- **b (slope):** Change in Y for one-unit increase in X
+  - [**This is the key coefficient!**]{style="color:#e64626"}
+- **ε (error):** Random variation not explained by X
+:::
+
+## Interpreting the Slope
+
+**Example:** Unemployment (X) predicting support for government assistance (Y)
+
+$$\text{Support} = 35.6 + 1.04 \times \text{Unemployment}$$
+
+::: {.incremental}
+- **Slope = 1.04**
+- For every **1 percentage point increase** in unemployment...
+- Support for assistance increases by **1.04 percentage points** on average
+:::
+
+::: {.callout-tip}
+Always state: "For a one-unit increase in X, Y changes by ___ units"
+:::
+
+## Interpreting the Intercept
+
+**Same example:**
+
+$$\text{Support} = 35.6 + 1.04 \times \text{Unemployment}$$
+
+::: {.incremental}
+- **Intercept = 35.6**
+- When unemployment = 0%, predicted support = 35.6%
+- Often not substantively meaningful
+- May be outside observed data range
+:::
+
+## Statistical Significance in Regression
+
+**Is the slope significantly different from zero?**
+
+::: {.incremental}
+- **Null hypothesis:** β = 0 (no relationship)
+- **t-statistic:** How many SEs is slope from zero?
+- **p-value:** Probability of slope this large if β = 0
+- **Confidence interval:** Range of plausible values for β
+:::
+
+If p < 0.05: Slope is significantly different from zero
+
+## R²: Variance Explained
+
+**R² = Proportion of variance in Y explained by X**
+
+::: {.incremental}
+- **Range:** 0 to 1 (often expressed as %)
+- **R² = 0.25:** X explains 25% of variance in Y
+- **R² = 0.60:** X explains 60% of variance in Y
+- Remaining variance = unexplained/error
+:::
+
+::: {.callout-note}
+In bivariate regression: R² = r²
+:::
+
+## Visualizing Regression
+
+**Scatter plot with regression line:**
+
+::: {.incremental}
+- Each point = one observation
+- Line = predicted values (ŷ)
+- **Residuals:** Vertical distance from points to line
+- Good fit: Points cluster near line
+- Poor fit: Points widely scattered
+:::
+
+## Regression Assumptions
+
+**For valid inference, we assume:**
+
+::: {.incremental}
+1. **Linearity:** Relationship is linear (straight line)
+2. **Independence:** Observations are independent
+3. **Homoscedasticity:** Constant variance of errors
+4. **Normality:** Errors are normally distributed
+:::
+
+**Check with:** Residual plots in JASP
+
+## Causation vs. Prediction
+
+::: {.callout-important}
+### Remember
+Regression shows **covariation** (hurdle 3), not causation!
+:::
+
+**For causal inference, still need:**
+
+::: {.incremental}
+- **Hurdle 1:** Credible mechanism
+- **Hurdle 2:** Rule out reverse causation
+- **Hurdle 4:** Control for confounders
+  - Need **multiple regression** (Chapter 11)
+:::
+
+## Live JASP Demo {background-color="#1a355e"}
+
+### Running Regression
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 15 minutes
+:::
+
+**Example:** Does [X] predict [Y]?
+
+**Steps:**
+
+1. Regression → Classical → Linear Regression
+2. Set dependent variable (Y)
+3. Set independent variable (X)
+4. Check: Coefficients, Model fit (R²), Residual plots
+5. Add: Scatter plot with regression line
+
+**Interpret:**
+
+- Intercept and slope
+- Statistical significance (p-values)
+- R²: How much variance explained?
+- Visualize: Does line fit well?
+
+## Hands-On Activity {background-color="#1a355e"}
+
+### Your Regression Analysis
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 20 minutes
+:::
+
+**In pairs:**
+
+1. Formulate a **research question** (think causally!)
+2. Identify **dependent and independent variables**
+3. **Run regression** in JASP
+4. Create **scatter plot with line**
+5. **Interpret:**
+   - Slope: direction, magnitude, significance
+   - R²: variance explained
+   - Practical meaning
+6. **Critical reflection:**
+   - What causal hurdles remain unaddressed?
+   - What confounders might exist?
+
+**Use structured worksheet**
+
+# Integration & Application {background-color="#e64626"}
+
+## Connecting Statistics to Causality
+
+**Statistical tests help us with Hurdle 3:**
+
+::: {layout-ncol=2}
+### What We Can Test
+- Is there **covariation**?
+- Is it **statistically significant**?
+- How **strong** is the relationship?
+- What's the **direction**?
+
+### What Remains
+- **Mechanism** (Hurdle 1)
+- **Reverse causation** (Hurdle 2)
+- **Confounders** (Hurdle 4)
+  - Need multivariate methods!
+:::
+
+## The Analysis Progression
+
+**Building up complexity:**
+
+::: {.incremental}
+1. **Descriptive:** Understand individual variables (today)
+2. **Bivariate:** Test relationships between two variables (today)
+3. **Multivariate:** Control for confounders (Chapter 11+)
+4. **Advanced:** Mediation, moderation, causality (later courses)
+:::
+
+[**Today: Steps 1 & 2**]{style="color:#e64626"}
+
+## Practical Research Workflow
+
+**Recommended order:**
+
+::: {.incremental}
+1. **Describe** all variables (Chapter 7)
+2. **Visualize** relationships (scatter plots, box plots)
+3. **Test bivariate** relationships (Chapters 9-10)
+4. **Control for confounders** with multiple regression (Chapter 11)
+5. **Check assumptions** (residual plots, etc.)
+6. **Interpret** in context of causal hurdles
+:::
+
+## Common Pitfalls to Avoid
+
+::: {.callout-important}
+### Watch Out For
+
+1. **Confusing significance with importance**
+   - Small p-value ≠ large effect
+
+2. **Claiming causation from correlation**
+   - Regression doesn't prove causation!
+
+3. **Ignoring assumptions**
+   - Check residual plots
+
+4. **Over-interpreting R²**
+   - Low R² doesn't mean no relationship
+   - High R² doesn't mean causation
+:::
+
+## Thinking About Your Research
+
+**Apply today's concepts:**
+
+::: {.incremental}
+- What **research question** interests you?
+- What **variables** would you need?
+- What **descriptive statistics** would you report?
+- What **hypothesis tests** would be appropriate?
+- What **confounders** would you need to control for?
+- Can you establish **causation** or just **correlation**?
+:::
+
+# Wrap-Up {background-color="#e64626"}
+
+## What We Covered Today
+
+::: {.incremental}
+1. **Descriptive statistics:** Central tendency, dispersion, visualization
+2. **Probability & inference:** Samples, populations, confidence intervals
+3. **Hypothesis testing:** p-values, significance, t-tests, chi-square, correlation
+4. **Regression:** Modeling relationships, slopes, R²
+5. **JASP skills:** Running analyses, interpreting output
+:::
+
+## Key Takeaways
+
+::: {.callout-important}
+### Remember
+
+1. Always **describe before testing**
+2. **P-values ≠ effect sizes** ≠ importance
+3. **Correlation ≠ causation** (need all four hurdles!)
+4. **Visualization** is essential
+5. Statistics are **tools for answering research questions**
+:::
+
+## Connecting Both Weeks
+
+::: {layout-ncol=2}
+### Week 03: Foundations
+- Four causal hurdles
+- Research designs
+- Survey methods
+- Measurement
+- JASP basics
+
+### Week 04: Analysis
+- Descriptive statistics
+- Inference
+- Hypothesis testing
+- Regression
+- JASP applications
+:::
+
+[**Together: A complete research toolkit!**]{style="color:#e64626"}
+
+## Moving Forward
+
+**Next steps in your research journey:**
+
+::: {.incremental}
+1. **Practice** these skills with different datasets
+2. **Think causally** - always consider the four hurdles
+3. **Read critically** - evaluate claims in published research
+4. **Apply to your projects** - what analyses do you need?
+5. **Learn more:** Multiple regression, advanced methods (later in course)
+:::
+
+## Resources for Continued Learning
+
+::: {.incremental}
+- **Textbook:** @kellstedt_Fundamentals_2022 [Chapters 7-10]
+- **JASP:** jasp-stats.org
+  - Tutorials and documentation
+  - Example datasets
+- **Practice:** Work through examples on your own
+- **Ask questions:** Office hours, discussion forums
+:::
+
+## Final Thoughts
+
+**Statistics in context:**
+
+::: {.incremental}
+- Numbers tell a **story** about the social world
+- Methods are **tools** to answer meaningful questions
+- Always connect back to **theory and causality**
+- Be **skeptical** - even of your own results!
+- **Replicate** and **validate** findings
+:::
+
+::: {.callout-tip}
+### The Goal
+Not to become statisticians, but to be **informed researchers** who can:
+- Design good studies
+- Analyze data appropriately
+- Interpret results critically
+- Communicate findings clearly
+:::
+
+## Questions & Discussion
+
+**Open discussion:**
+
+::: {.incremental}
+- What concepts remain unclear?
+- How do these methods apply to your research?
+- What additional examples would be helpful?
+- What challenges do you foresee in your own projects?
+:::
+
+**Think-pair-share:** Discuss with your neighbor, then share with class
+
+# Thanks! {background-color="#424242"}
+
+## See you next week!
+
+**Today's key message:**
+
+> [Statistics are powerful tools for understanding the social world—use them wisely, critically, and always in service of answering meaningful research questions.]{style="color:#e64626"}
+
+**Keep practicing with JASP!**
+
+**Resources:**
+
+- @kellstedt_Fundamentals_2022 [Chapters 7-10]
+- JASP: jasp-stats.org
+- Office hours for individual support
+
+## References
+
+::: {#refs}
+:::

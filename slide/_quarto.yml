@@ -1,0 +1,9 @@
+project:
+  title: University of Sydney Quarto Presentation
+
+format: 
+  sydney-revealjs
+#    logo: assets/usyd-logo-horizontal.svg
+
+execute:
+  freeze: auto

@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.9.27">
 
   <meta name="author" content="SSPS4403 Research Methods">
-  <title>Week 03: Research Foundations &amp; Design</title>
+  <title>Week 03: Quantitative Analysis I &amp; II</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -167,7 +167,7 @@
     <div class="slides">
 
 <section id="title-slide" data-background-color="#e64626" data-background-image="assets/usyd-logo-primary-white.svg" data-background-position="center 80%" data-background-size="400px" class="quarto-title-block center">
-  <h1 class="title">Week 03: Research Foundations &amp; Design</h1>
+  <h1 class="title">Week 03: Quantitative Analysis I &amp; II</h1>
   <p class="subtitle">Causality, Research Design, Survey Methods, and Measurement</p>
 
 <div class="quarto-title-authors">
@@ -345,18 +345,16 @@ SSPS4403 Research Methods
 <section id="hurdle-4-confounding-variables" class="slide level2">
 <h2>Hurdle 4: Confounding Variables</h2>
 <p><strong>Question:</strong> Have we controlled for other causes of Y?</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>The Problem</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="the-problem">The Problem</h3>
 <ul>
 <li>Most outcomes have <strong>multiple</strong> causes</li>
 <li>If Z causes both X and Y…</li>
 <li>The X-Y relationship might be <strong>spurious</strong></li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Example: School Choice</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="example-school-choice">Example: School Choice</h3>
 <ul>
 <li><span style="color:#e64626"><strong>X:</strong></span> School type</li>
 <li><span style="color:#e64626"><strong>Y:</strong></span> Test scores</li>
@@ -366,9 +364,7 @@ SSPS4403 Research Methods
 <li>Affects test scores</li>
 </ul></li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="the-causal-hurdles-scorecard" class="slide level2">
 <h2>The Causal Hurdles Scorecard</h2>
@@ -381,8 +377,8 @@ SSPS4403 Research Methods
 <li class="fragment"><strong>[y y y n]</strong> = Suspicious! Need to control for confounders</li>
 </ul>
 </section>
-<section id="interactive-activity" class="slide level2" data-background-color="#1a355e">
-<h2>Interactive Activity</h2>
+<section id="in-class-task" class="slide level2" data-background-color="#1a355e">
+<h2>In-class Task</h2>
 <h3 id="causal-claims-exercise">Causal Claims Exercise</h3>
 <p><strong>In groups, evaluate these claims using the scorecard:</strong></p>
 <div class="callout callout-note no-icon callout-style-simple">
@@ -398,7 +394,7 @@ SSPS4403 Research Methods
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div class="countdown" id="timer_d67faed5" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
+<div class="countdown" id="timer_acaca881" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
 <div class="countdown-controls"><button class="countdown-bump-down">−</button><button class="countdown-bump-up">+</button></div>
 <code class="countdown-time"><span class="countdown-digits minutes">20</span><span class="countdown-digits colon">:</span><span class="countdown-digits seconds">00</span></code>
 </div>
@@ -410,6 +406,15 @@ SSPS4403 Research Methods
 <li>Identify the strongest and weakest hurdles</li>
 <li>What additional evidence would strengthen the claim?</li>
 </ul>
+</section>
+<section id="the-four-hurdles" class="slide level2">
+<h2>The four hurdles</h2>
+<ol type="1">
+<li>Is there a <strong>credible causal mechanism</strong> connecting X to Y?</li>
+<li>Can we <strong>eliminate reverse causation</strong> (Y causing X)?</li>
+<li>Is there <strong>covariation</strong> between X and Y?</li>
+<li>Have we <strong>controlled for confounders</strong> (Z variables)?</li>
+</ol>
 </section></section>
 <section>
 <section id="research-design" class="title-slide slide level1 center" data-background-color="#e64626">
@@ -443,26 +448,22 @@ SSPS4403 Research Methods
 </section>
 <section id="types-of-research-designs" class="slide level2">
 <h2>Types of Research Designs</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Experimental</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="experimental">Experimental</h3>
 <ul>
 <li>Random assignment</li>
 <li>Researcher controls treatment</li>
 <li><strong>Gold standard</strong> for causality</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Observational</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="observational">Observational</h3>
 <ul>
 <li>No random assignment</li>
 <li>Observe natural variation</li>
 <li><strong>More common</strong> in social science</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="experimental-designs" class="slide level2">
 <h2>Experimental Designs</h2>
@@ -573,7 +574,7 @@ SSPS4403 Research Methods
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div class="countdown" id="timer_09cc1dc3" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
+<div class="countdown" id="timer_e24463ab" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
 <div class="countdown-controls"><button class="countdown-bump-down">−</button><button class="countdown-bump-up">+</button></div>
 <code class="countdown-time"><span class="countdown-digits minutes">20</span><span class="countdown-digits colon">:</span><span class="countdown-digits seconds">00</span></code>
 </div>
@@ -621,26 +622,22 @@ SSPS4403 Research Methods
 </section>
 <section id="types-of-sampling" class="slide level2">
 <h2>Types of Sampling</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Random Sampling</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="random-sampling">Random Sampling</h3>
 <ul>
 <li>Every population member has known probability of selection</li>
 <li><strong>Allows generalization</strong></li>
 <li>Examples: Simple random, stratified, cluster</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Non-Random Sampling</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="non-random-sampling">Non-Random Sampling</h3>
 <ul>
 <li>Convenience, snowball, quota</li>
 <li><strong>Cannot generalize</strong> with confidence</li>
 <li>May introduce bias</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="survey-design-considerations" class="slide level2">
 <h2>Survey Design Considerations</h2>
@@ -745,19 +742,17 @@ SSPS4403 Research Methods
 </section>
 <section id="types-of-validity" class="slide level2">
 <h2>Types of Validity</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Face Validity</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="face-validity">Face Validity</h3>
 <ul>
 <li><strong>Definition:</strong> Does it look like it measures what it claims?</li>
 <li><strong>Example (Valid):</strong> Asking “How happy are you?” to measure happiness</li>
 <li><strong>Example (Invalid):</strong> Asking “What’s your favorite color?” to measure happiness</li>
 <li><strong>Limitation:</strong> Subjective judgment, not rigorous</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Content Validity</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="content-validity">Content Validity</h3>
 <ul>
 <li><strong>Definition:</strong> Does it cover all aspects of the concept?</li>
 <li><strong>Example:</strong> Testing math skills
@@ -767,16 +762,13 @@ SSPS4403 Research Methods
 </ul></li>
 <li><strong>Method:</strong> Expert review of content coverage</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="types-of-validity-continued" class="slide level2">
 <h2>Types of Validity (continued)</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Construct Validity</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="construct-validity">Construct Validity</h3>
 <ul>
 <li><strong>Definition:</strong> Does it relate to other variables as theory predicts?</li>
 <li><strong>Example:</strong> Depression measure should:
@@ -787,9 +779,8 @@ SSPS4403 Research Methods
 </ul></li>
 <li><strong>Gold standard</strong> for validity</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Criterion Validity</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="criterion-validity">Criterion Validity</h3>
 <ul>
 <li><strong>Definition:</strong> Does it predict relevant outcomes?</li>
 <li><strong>Example:</strong> SAT scores
@@ -799,9 +790,7 @@ SSPS4403 Research Methods
 <li>Predictive: Forecasts future performance</li>
 </ul></li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="validity-example-measuring-political-knowledge" class="slide level2">
 <h2>Validity Example: Measuring “Political Knowledge”</h2>
@@ -968,34 +957,29 @@ SSPS4403 Research Methods
 <section id="variable-types" class="slide level2">
 <h2>Variable Types</h2>
 <p>Three measurement levels:</p>
-<div class="quarto-layout-panel" data-layout-ncol="3">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Categorical</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="categorical">Categorical</h3>
 <ul>
 <li>Qualitatively different</li>
 <li>No inherent order</li>
 <li>Example: Religion</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Ordinal</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="ordinal">Ordinal</h3>
 <ul>
 <li>Can rank order</li>
 <li>Unequal intervals</li>
 <li>Example: Satisfaction (high/med/low)</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Continuous</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="continuous">Continuous</h3>
 <ul>
 <li>Equal unit differences</li>
 <li>Mathematical operations meaningful</li>
 <li>Example: Age, income</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="variable-types-matter" class="slide level2">
 <h2>Variable Types Matter!</h2>
@@ -1029,10 +1013,9 @@ SSPS4403 Research Methods
 <section id="jasp-interface-overview" class="slide level2">
 <h2>JASP Interface Overview</h2>
 <p><strong>What You See When You Start JASP</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Left Side</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="left-side">Left Side</h3>
 <ol type="1">
 <li><strong>Top Menu Bar</strong>
 <ul>
@@ -1046,9 +1029,8 @@ SSPS4403 Research Methods
 <li>Each column = one variable</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Right Side</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="right-side">Right Side</h3>
 <ol start="3" type="1">
 <li><strong>Results Panel</strong>
 <ul>
@@ -1063,42 +1045,30 @@ SSPS4403 Research Methods
 <li>Customize analysis</li>
 </ul></li>
 </ol>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="loading-data-into-jasp" class="slide level2">
 <h2>Loading Data into JASP</h2>
 <p><strong>Two Main Ways to Get Data</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Method 1: Open CSV Files (Most Common)</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="method-1-open-csv-files-most-common">Method 1: Open CSV Files (Most Common)</h3>
 <ol type="1">
 <li>Click <strong>File</strong> → <strong>Open</strong></li>
 <li>Select <strong>Computer</strong> → <strong>Browse</strong></li>
 <li>Navigate to your <code>.csv</code> file (you can also open Excel files)</li>
 <li>Click <strong>Open</strong></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>CSV File Format:</strong> - Plain text file - Comma-separated values - Can be created in Excel, Google Sheets, etc. - First row = variable names</p>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Method 2: Open .jasp Files</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="method-2-open-.jasp-files">Method 2: Open .jasp Files</h3>
 <ul>
 <li>Contains both data AND previous analyses</li>
 <li>Click <strong>File</strong> → <strong>Open</strong> → Select <code>.jasp</code> file</li>
 <li>(This is also the format to save your JASP workspace)</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>First Dataset:</strong> <code>titanic.csv</code></p>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="understanding-variable-types" class="slide level2">
 <h2>Understanding Variable Types</h2>
@@ -1157,28 +1127,30 @@ SSPS4403 Research Methods
 <section id="changing-variable-types" class="slide level2">
 <h2>Changing Variable Types</h2>
 <p><strong>Two Methods:</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Method 1: Click the Icon</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="method-1-click-the-icon">Method 1: Click the Icon</h3>
 <ol type="1">
 <li>Click the symbol in the column header</li>
 <li>Select the correct type from dropdown</li>
 <li>Done!</li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Method 2: Use the Variable Editor</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="method-2-use-the-variable-editor">Method 2: Use the Variable Editor</h3>
 <ol type="1">
 <li>Double-click the column header</li>
 <li>Change measurement level</li>
 <li>Can also add labels here</li>
 </ol>
-</div>
-</div>
-</div>
+</div></div>
 <div class="fragment">
-<p><strong>Important Tips:</strong> - <strong>IDs should be Nominal</strong> (even if numbers) - <strong>Likert scales can be Ordinal or Scale</strong> (your choice) - <strong>Binary variables (0/1) should be Nominal</strong> - <strong>Age is Scale</strong> (continuous numbers)</p>
+<p><strong>Important Tips:</strong></p>
+<ul>
+<li><strong>IDs should be Nominal</strong> (even if numbers)</li>
+<li><strong>Likert scales can be Ordinal or Scale</strong> (your choice)</li>
+<li><strong>Binary variables (0/1) should be Nominal</strong></li>
+<li><strong>Age is Scale</strong> (continuous numbers)</li>
+</ul>
 </div>
 </section>
 <section id="hands-on-loading-the-titanic-dataset" class="slide level2" data-background-color="#1a355e">
@@ -1204,7 +1176,7 @@ SSPS4403 Research Methods
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div class="countdown" id="timer_f5f31b6d" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
+<div class="countdown" id="timer_c1746245" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
 <div class="countdown-controls"><button class="countdown-bump-down">−</button><button class="countdown-bump-up">+</button></div>
 <code class="countdown-time"><span class="countdown-digits minutes">05</span><span class="countdown-digits colon">:</span><span class="countdown-digits seconds">00</span></code>
 </div>
@@ -1330,35 +1302,27 @@ SSPS4403 Research Methods
 <section id="adding-value-labels-in-jasp" class="slide level2">
 <h2>Adding Value Labels in JASP</h2>
 <p><strong>Making Your Data More Readable</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Why Add Labels?</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="why-add-labels">Why Add Labels?</h3>
 <ul>
 <li>Numeric codes (0, 1) are hard to interpret</li>
 <li>Labels make output easier to read</li>
 <li>Essential for clear reporting and presentations</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Example: Survived Variable</strong></p>
+<h3 id="example-survived-variable">Example: Survived Variable</h3>
 <ul>
 <li>Current: 0 and 1 (confusing!)</li>
 <li>Better: “Did not survive” and “Survived” (clear!)</li>
 </ul>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>When to Use Labels</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="when-to-use-labels">When to Use Labels</h3>
 <ul>
 <li>Binary variables (Yes/No, Male/Female)</li>
 <li>Categorical codes (1=Low, 2=Medium, 3=High)</li>
 <li>Any nominal variable with numeric codes</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-adding-labels-to-survived" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Adding Labels to Survived</h2>
@@ -1406,59 +1370,44 @@ SSPS4403 Research Methods
 <section id="what-are-descriptive-statistics" class="slide level2">
 <h2>What Are Descriptive Statistics?</h2>
 <p><strong>Summarizing Your Data</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Continuous Variables (Scale)</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="for-continuous-variables-scale">For Continuous Variables (Scale)</h3>
 <p><strong>Central tendency:</strong> Where is the “middle”? - Mean, Median, Mode</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>Spread:</strong> How spread out are the values? - Standard deviation, Variance, Range - Minimum, Maximum, Quartiles</p>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Categorical Variables (Nominal/Ordinal)</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="for-categorical-variables-nominalordinal">For Categorical Variables (Nominal/Ordinal)</h3>
 <p><strong>Frequencies:</strong> How many in each category? - Counts and percentages</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>Why Use Them?</strong> - Understand your data before analysis - Spot errors and outliers - Describe your sample in reports</p>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="measures-of-central-tendency" class="slide level2">
 <h2>Measures of Central Tendency</h2>
 <p><strong>Finding the “Middle” of Your Data</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="3">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Mean (Average)</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="mean-average">Mean (Average)</h3>
 <ul>
 <li>Sum of all values ÷ number of values</li>
 <li>Most commonly used</li>
 <li>Sensitive to outliers</li>
 <li>Example: Ages = 20, 25, 30, 35, 100 → Mean = 42</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Median</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="median">Median</h3>
 <ul>
 <li>Middle value when data is sorted</li>
 <li>Robust to outliers</li>
 <li>Example: Ages = 20, 25, <strong>30</strong>, 35, 100 → Median = 30</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Mode</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="mode">Mode</h3>
 <ul>
 <li>Most frequently occurring value</li>
 <li>Can be used for any variable type</li>
 <li>Example: Ages = 20, 25, 25, 25, 30 → Mode = 25</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 <div class="fragment">
 <p><strong>Which to use?</strong></p>
 <ul>
@@ -1471,51 +1420,40 @@ SSPS4403 Research Methods
 <section id="measures-of-spread" class="slide level2">
 <h2>Measures of Spread</h2>
 <p><strong>How Variable Is Your Data?</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>1. Standard Deviation (SD)</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="standard-deviation-sd">1. Standard Deviation (SD)</h3>
 <ul>
 <li>Average distance from the mean</li>
 <li>Most commonly reported</li>
 <li>Same units as your data</li>
 <li>Larger SD = more spread out</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>2. Variance</strong></p>
+<h3 id="variance">2. Variance</h3>
 <ul>
 <li>Squared standard deviation</li>
 <li>Less intuitive but used in calculations</li>
 </ul>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>3. Range</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="range">3. Range</h3>
 <ul>
 <li>Maximum - Minimum</li>
 <li>Shows full spread</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>4. Interquartile Range (IQR)</strong></p>
+<h3 id="interquartile-range-iqr">4. Interquartile Range (IQR)</h3>
 <ul>
 <li>Range of middle 50% of data</li>
 <li>75th percentile - 25th percentile</li>
 <li>Robust to outliers</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="computing-descriptives-in-jasp" class="slide level2">
 <h2>Computing Descriptives in JASP</h2>
 <p><strong>Step-by-Step Guide</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Steps</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="steps">Steps</h3>
 <ol type="1">
 <li><strong>Open the Analysis Menu:</strong>
 <ul>
@@ -1528,9 +1466,8 @@ SSPS4403 Research Methods
 <li>OR click variable and use arrow button</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Choose Statistics</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="choose-statistics">Choose Statistics</h3>
 <ol start="3" type="1">
 <li><strong>Choose Statistics:</strong>
 <ul>
@@ -1547,21 +1484,15 @@ SSPS4403 Research Methods
 <li>Update in real-time as you change options</li>
 </ul></li>
 </ol>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-descriptive-statistics-for-age" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Descriptive Statistics for Age</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 10 minutes</p>
-</div>
 <p><strong>Your Task:</strong></p>
 <p>Calculate descriptive statistics for the <strong>Age</strong> variable:</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Steps</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="steps-1">Steps</h3>
 <ol type="1">
 <li>Go to: <strong>Descriptives</strong> → <strong>Descriptive Statistics</strong></li>
 <li>Move <strong>Age</strong> to the <strong>Variables</strong> box</li>
@@ -1575,15 +1506,20 @@ SSPS4403 Research Methods
 <li>☑ Range</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Questions to Answer</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="questions-to-answer">Questions to Answer</h3>
 <ul>
 <li>What is the average age of Titanic passengers?</li>
 <li>What is the median age?</li>
 <li>What is the youngest age? Oldest?</li>
 <li>Is the mean or median higher? What does this tell us?</li>
 </ul>
+</div></div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="countdown" id="timer_da4924ea" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
+<div class="countdown-controls"><button class="countdown-bump-down">−</button><button class="countdown-bump-up">+</button></div>
+<code class="countdown-time"><span class="countdown-digits minutes">10</span><span class="countdown-digits colon">:</span><span class="countdown-digits seconds">00</span></code>
 </div>
 </div>
 </div>
@@ -1632,19 +1568,28 @@ SSPS4403 Research Methods
 </tr>
 </tbody>
 </table>
-<p><strong>Observations:</strong> - Mean &gt; Median → Slight <strong>positive skew</strong> (right tail) - Some older passengers pull the mean up - Large SD indicates substantial age variation - Note: Some ages are missing (Missing = 177)</p>
+<p><strong>Observations:</strong></p>
+<ul>
+<li>Mean &gt; Median → Slight <strong>positive skew</strong> (right tail)</li>
+<li>Some older passengers pull the mean up</li>
+<li>Large SD indicates substantial age variation</li>
+<li>Note: Some ages are missing (Missing = 177)</li>
+</ul>
 </section>
 <section id="frequency-tables-for-categorical-data" class="slide level2">
 <h2>Frequency Tables for Categorical Data</h2>
 <p><strong>Counting Categories</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Nominal/Ordinal Variables</strong></p>
-<p><strong>Frequency tables show:</strong> - Count in each category - Percentage in each category - Cumulative percentages (for ordinal)</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>How to Create in JASP</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="for-nominalordinal-variables">For Nominal/Ordinal Variables</h3>
+<h4 id="frequency-tables-show">Frequency tables show:</h4>
+<ul>
+<li>Count in each category</li>
+<li>Percentage in each category</li>
+<li>Cumulative percentages (for ordinal)</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<h3 id="how-to-create-in-jasp">How to Create in JASP</h3>
 <ol type="1">
 <li><strong>Descriptives</strong> → <strong>Descriptive Statistics</strong></li>
 <li>Move categorical variable to <strong>Variables</strong> box</li>
@@ -1653,24 +1598,18 @@ SSPS4403 Research Methods
 <li>☑ <strong>Frequency tables</strong></li>
 </ul></li>
 </ol>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Result:</strong> - Table showing counts and percentages - Helps understand distribution of categories</p>
-</div>
-</div>
-</div>
+<h4 id="result">Result</h4>
+<ul>
+<li>Table showing counts and percentages</li>
+<li>Helps understand distribution of categories</li>
+</ul>
+</div></div>
 </section>
 <section id="hands-on-frequency-tables" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Frequency Tables</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 15 minutes</p>
-</div>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Part A: Survival Status</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="part-a-survival-status">Part A: Survival Status</h3>
 <ol type="1">
 <li>Create a frequency table for <strong>Survived</strong></li>
 <li>Answer:
@@ -1680,9 +1619,8 @@ SSPS4403 Research Methods
 <li>What percentage survived?</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Part B: Sex Distribution</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="part-b-sex-distribution">Part B: Sex Distribution</h3>
 <ol start="3" type="1">
 <li>Create a frequency table for <strong>Sex</strong></li>
 <li>Answer:
@@ -1691,11 +1629,8 @@ SSPS4403 Research Methods
 <li>What percentage were male?</li>
 </ul></li>
 </ol>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Part C: Passenger Class</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="part-c-passenger-class">Part C: Passenger Class</h3>
 <ol start="5" type="1">
 <li>Create a frequency table for <strong>Pclass</strong></li>
 <li>Answer:
@@ -1704,95 +1639,94 @@ SSPS4403 Research Methods
 <li>What’s the distribution across classes?</li>
 </ul></li>
 </ol>
+</div></div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="countdown" id="timer_1da14cfc" data-update-every="1" tabindex="0" style="right:0;bottom:0;font-size:3em;">
+<div class="countdown-controls"><button class="countdown-bump-down">−</button><button class="countdown-bump-up">+</button></div>
+<code class="countdown-time"><span class="countdown-digits minutes">15</span><span class="countdown-digits colon">:</span><span class="countdown-digits seconds">00</span></code>
 </div>
 </div>
 </div>
 </section>
 <section id="expected-results-frequency-tables" class="slide level2">
 <h2>Expected Results: Frequency Tables</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><strong>Survived</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="survived">Survived</h3>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th style="text-align: left;">Value</th>
-<th style="text-align: left;">Count</th>
-<th style="text-align: left;">Percent</th>
+<th>Value</th>
+<th>Count</th>
+<th>Percent</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">0 (No)</td>
-<td style="text-align: left;">549</td>
-<td style="text-align: left;">61.6%</td>
+<td>0 (No)</td>
+<td>549</td>
+<td>61.6%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">1 (Yes)</td>
-<td style="text-align: left;">342</td>
-<td style="text-align: left;">38.4%</td>
+<td>1 (Yes)</td>
+<td>342</td>
+<td>38.4%</td>
 </tr>
 </tbody>
 </table>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><strong>Sex</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="sex">Sex</h3>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th style="text-align: left;">Value</th>
-<th style="text-align: left;">Count</th>
-<th style="text-align: left;">Percent</th>
+<th>Value</th>
+<th>Count</th>
+<th>Percent</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">male</td>
-<td style="text-align: left;">577</td>
-<td style="text-align: left;">64.8%</td>
+<td>male</td>
+<td>577</td>
+<td>64.8%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">female</td>
-<td style="text-align: left;">314</td>
-<td style="text-align: left;">35.2%</td>
+<td>female</td>
+<td>314</td>
+<td>35.2%</td>
 </tr>
 </tbody>
 </table>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
-<p><strong>Pclass</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="pclass">Pclass</h3>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th style="text-align: left;">Value</th>
-<th style="text-align: left;">Count</th>
-<th style="text-align: left;">Percent</th>
+<th>Value</th>
+<th>Count</th>
+<th>Percent</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">1 (First)</td>
-<td style="text-align: left;">216</td>
-<td style="text-align: left;">24.2%</td>
+<td>1 (First)</td>
+<td>216</td>
+<td>24.2%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">2 (Second)</td>
-<td style="text-align: left;">184</td>
-<td style="text-align: left;">20.7%</td>
+<td>2 (Second)</td>
+<td>184</td>
+<td>20.7%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">3 (Third)</td>
-<td style="text-align: left;">491</td>
-<td style="text-align: left;">55.1%</td>
+<td>3 (Third)</td>
+<td>491</td>
+<td>55.1%</td>
 </tr>
 </tbody>
 </table>
-</div>
-</div>
-</div>
+</div></div>
 <div class="fragment">
 <p><strong>Insights:</strong></p>
 <ul>
@@ -1813,8 +1747,19 @@ SSPS4403 Research Methods
 <li class="fragment">Move <strong>Pclass</strong> to the <strong>Split</strong> box</li>
 <li class="fragment">Under <strong>Statistics</strong>, check: ☑ <strong>Frequency tables</strong></li>
 </ol>
-<p><strong>What You See:</strong> - Separate frequency tables for each class (1st, 2nd, 3rd) - Survival counts and percentages within each class</p>
-<p><strong>Observe:</strong> - Which class had the highest survival rate? - Which class had the lowest? - What pattern do you notice?</p>
+<div class="fragment">
+<p><strong>What You See:</strong></p>
+<ul>
+<li>Separate frequency tables for each class (1st, 2nd, 3rd)</li>
+<li>Survival counts and percentages within each class</li>
+</ul>
+<p><strong>Observe:</strong></p>
+<ul>
+<li>Which class had the highest survival rate?</li>
+<li>Which class had the lowest?</li>
+<li>What pattern do you notice?</li>
+</ul>
+</div>
 </section>
 <section id="hands-on-part-b---survival-by-sex" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Part B - Survival by Sex</h2>
@@ -1825,7 +1770,15 @@ SSPS4403 Research Methods
 <li class="fragment"><strong>Replace</strong> Pclass with <strong>Sex</strong> in the <strong>Split</strong> box</li>
 <li class="fragment">Keep <strong>Frequency tables</strong> checked</li>
 </ol>
-<p><strong>Questions to Answer:</strong> - What percentage of males survived? - What percentage of females survived? - Is there a notable difference? - What might explain this pattern?</p>
+<div class="fragment">
+<p><strong>Questions to Answer:</strong></p>
+<ul>
+<li>What percentage of males survived?</li>
+<li>What percentage of females survived?</li>
+<li>Is there a notable difference?</li>
+<li>What might explain this pattern?</li>
+</ul>
+</div>
 <div class="fragment">
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -1850,38 +1803,36 @@ SSPS4403 Research Methods
 <section id="visualizing-distributions" class="slide level2">
 <h2>Visualizing Distributions</h2>
 <p><strong>Adding Plots to Descriptives</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Scale Variables</strong></p>
-<p>Under <strong>Basic Plots/Customizable Plots</strong> in Descriptive Statistics: - ☑ <strong>Distribution plots</strong> → Histogram - ☑ <strong>Display density</strong> → Smooth curve overlay - ☑ <strong>Boxplots</strong> → Shows median, quartiles, outliers</p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Benefits:</strong> - <strong>Histograms:</strong> See shape of distribution - <strong>Density plots:</strong> Smooth distribution curve - <strong>Boxplots:</strong> Quick summary with outliers</p>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Categorical Variables</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="for-scale-variables">For Scale Variables</h3>
+<p>Under <strong>Basic Plots/Customizable Plots</strong> in Descriptive Statistics:</p>
+<ul>
+<li>☑ <strong>Distribution plots</strong> → Histogram</li>
+<li>☑ <strong>Display density</strong> → Smooth curve overlay</li>
+<li>☑ <strong>Boxplots</strong> → Shows median, quartiles, outliers</li>
+</ul>
+<h4 id="benefits">Benefits</h4>
+<ul>
+<li><strong>Histograms:</strong> See shape of distribution</li>
+<li><strong>Density plots:</strong> Smooth distribution curve</li>
+<li><strong>Boxplots:</strong> Quick summary with outliers</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<h3 id="for-categorical-variables">For Categorical Variables</h3>
 <ul>
 <li>Frequency tables are often sufficient</li>
 <li>Bar charts can be created elsewhere in JASP</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-visualizing-age-distribution" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Visualizing Age Distribution</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 10 minutes</p>
-</div>
 <p><strong>Your Task:</strong></p>
 <p>Create visualizations for the <strong>Age</strong> variable:</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Steps</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="steps-2">Steps</h3>
 <ol type="1">
 <li>Keep Age in the <strong>Variables</strong> box</li>
 <li>Under <strong>Plots</strong>, check:
@@ -1891,9 +1842,8 @@ SSPS4403 Research Methods
 <li>☑ <strong>Boxplots</strong></li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Observe and Discuss</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="observe-and-discuss">Observe and Discuss</h3>
 <ul>
 <li>What shape is the distribution?</li>
 <li>Is it symmetric or skewed?</li>
@@ -1901,17 +1851,14 @@ SSPS4403 Research Methods
 <li>Are there any outliers?</li>
 <li>What does the boxplot tell you about the median and quartiles?</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="reading-a-boxplot" class="slide level2">
 <h2>Reading a Boxplot</h2>
 <p><strong>Understanding Box-and-Whisker Plots</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Anatomy of a Boxplot</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="anatomy-of-a-boxplot">Anatomy of a Boxplot</h3>
 <pre><code>    ●  ← Outlier (beyond 1.5 × IQR)
     |
     ┬  ← Maximum (within 1.5 × IQR)
@@ -1925,66 +1872,47 @@ SSPS4403 Research Methods
     ┴  ← Minimum (within 1.5 × IQR)
     |
     ●  ← Outlier</code></pre>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Interpretation</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="interpretation">Interpretation</h3>
 <ul>
 <li><strong>Box:</strong> Contains middle 50% of data (25th to 75th percentile)</li>
 <li><strong>Whiskers:</strong> Extend to most extreme non-outlier values</li>
 <li><strong>Dots:</strong> Outliers beyond 1.5 × IQR</li>
 </ul>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>Quick Assessment:</strong> - Symmetric box → Symmetric distribution - Long upper whisker → Right skew - Dots → Potential outliers to investigate</p>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="grouped-descriptive-statistics" class="slide level2">
 <h2>Grouped Descriptive Statistics</h2>
 <p><strong>Comparing Groups</strong></p>
 <p><strong>What if we want to compare subgroups?</strong></p>
 <p><strong>Example:</strong> Age statistics separately for males and females</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>How to Do It</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="how-to-do-it">How to Do It</h3>
 <ol type="1">
 <li><strong>Descriptives</strong> → <strong>Descriptive Statistics</strong></li>
 <li>Move continuous variable (Age) to <strong>Variables</strong></li>
 <li>Move grouping variable (Pclass) to <strong>Split</strong> box</li>
 <li>Select desired statistics</li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>Result:</strong> - Separate statistics for each group - Easy comparison across groups - Can also split plots!</p>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>This is useful for</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="this-is-useful-for">This is useful for</h3>
 <ul>
 <li>Comparing survivors vs non-survivors</li>
 <li>Comparing passenger classes</li>
 <li>Any categorical breakdown</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-comparing-age-by-survival-status" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Comparing Age by Survival Status</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 10 minutes</p>
-</div>
 <p><strong>Your Task:</strong></p>
 <p>Compare age distributions for survivors vs non-survivors:</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Steps</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="steps-3">Steps</h3>
 <ol type="1">
 <li><strong>Descriptives</strong> → <strong>Descriptive Statistics</strong></li>
 <li>Move <strong>Age</strong> to <strong>Variables</strong></li>
@@ -1992,18 +1920,15 @@ SSPS4403 Research Methods
 <li>Check: Mean, Median, SD, Min, Max</li>
 <li>Under <strong>Plots</strong>, check <strong>Boxplots</strong></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Questions</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="questions">Questions</h3>
 <ul>
 <li>Were survivors younger or older on average?</li>
 <li>Is there a difference in median age?</li>
 <li>Do the boxplots show different patterns?</li>
 <li>What does this suggest?</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="discussion-age-by-survival-status" class="slide level2">
 <h2>Discussion: Age by Survival Status</h2>
@@ -2032,19 +1957,17 @@ SSPS4403 Research Methods
 </tr>
 </tbody>
 </table>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Insights</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="insights">Insights</h3>
 <ul>
 <li>Small difference in mean age</li>
 <li>Similar median ages</li>
 <li>Children may have had better survival rates</li>
 <li>But age alone doesn’t tell the whole story!</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Next Steps</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="next-steps">Next Steps</h3>
 <ul>
 <li>These are just descriptive statistics</li>
 <li>To test if differences are <strong>significant</strong>, we need:
@@ -2054,26 +1977,16 @@ SSPS4403 Research Methods
 <li>More complex analyses</li>
 </ul></li>
 </ul>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>This is where hypothesis testing comes in!</strong></p>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-complete-descriptive-analysis" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Complete Descriptive Analysis</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 15 minutes</p>
-</div>
 <p><strong>Your Challenge:</strong></p>
 <p>Perform a complete descriptive analysis of <strong>Fare</strong>:</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Part 1</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="part-1">Part 1</h3>
 <ol type="1">
 <li>Calculate descriptive statistics:
 <ul>
@@ -2087,9 +2000,8 @@ SSPS4403 Research Methods
 <li>Boxplot</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Part 2</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="part-2">Part 2</h3>
 <ol start="3" type="1">
 <li>Compare across passenger classes:
 <ul>
@@ -2103,29 +2015,21 @@ SSPS4403 Research Methods
 <li>Do fares differ by class?</li>
 </ul></li>
 </ol>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="creating-computed-variables" class="slide level2">
 <h2>Creating Computed Variables</h2>
 <p><strong>Transforming Data in JASP</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>What are Computed Variables?</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="what-are-computed-variables">What are Computed Variables?</h3>
 <ul>
 <li>New variables created by performing calculations on existing variables</li>
 <li>Useful for: transformations, sum scores, z-scores, differences, ratios</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <p><strong>Common Uses:</strong> - <strong>Log transformations</strong> → Normalize skewed data - <strong>Z-scores</strong> → Standardize variables - <strong>Sum scores</strong> → Combine multiple items - <strong>Difference scores</strong> → Change from baseline - <strong>Means</strong> → Average across variables</p>
-</div>
-</div>
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>How to Create</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="how-to-create">How to Create</h3>
 <ol type="1">
 <li>Click the <strong>“+”</strong> button in the column header row</li>
 <li>Name your new variable</li>
@@ -2133,9 +2037,7 @@ SSPS4403 Research Methods
 <li>Enter your formula</li>
 <li>Click <strong>“Compute column”</strong></li>
 </ol>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="hands-on-creating-computed-variables" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Creating Computed Variables</h2>
@@ -2202,14 +2104,10 @@ SSPS4403 Research Methods
 </section>
 <section id="hands-on-compare-original-vs-log-transformed-fare" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On: Compare Original vs Log-Transformed Fare</h2>
-<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 10 minutes</p>
-</div>
 <p><strong>Now let’s see the difference:</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Steps</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="steps-4">Steps</h3>
 <ol type="1">
 <li><strong>Create histograms for both:</strong>
 <ul>
@@ -2230,52 +2128,44 @@ SSPS4403 Research Methods
 <li>Check: Mean, Median, SD, Min, Max, Skewness</li>
 </ul></li>
 </ol>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Questions to Answer</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="questions-to-answer-1">Questions to Answer</h3>
 <ul>
 <li>Which distribution looks more normal?</li>
 <li>How did the skewness change?</li>
 <li>Which measure (mean or median) is more similar after transformation?</li>
 <li>What happened to the outliers?</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="exporting-your-results" class="slide level2">
 <h2>Exporting Your Results</h2>
 <p><strong>Saving Your Work</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="3">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>1. Copy Individual Tables/Plots</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="copy-individual-tablesplots">1. Copy Individual Tables/Plots</h3>
 <ul>
 <li>Right-click on any result</li>
 <li>Select <strong>Copy</strong> or <strong>Copy Special</strong></li>
 <li>Paste into Word, PowerPoint, etc.</li>
 <li>Tables are APA-formatted!</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>2. Export Data</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="export-data">2. Export Data</h3>
 <ul>
 <li><strong>File</strong> → <strong>Export Data</strong></li>
 <li>Save as CSV (can open in Excel)</li>
 <li>Useful if you’ve computed new variables</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>3. Save JASP File</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="save-jasp-file">3. Save JASP File</h3>
 <ul>
 <li><strong>File</strong> → <strong>Save As</strong></li>
 <li>Saves data AND all analyses</li>
 <li>Can reopen later and continue work</li>
 <li>Share with collaborators</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 <div class="fragment">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
@@ -2328,6 +2218,7 @@ SSPS4403 Research Methods
 <li class="fragment">Bivariate relationships</li>
 <li class="fragment">Introduction to regression</li>
 </ul>
+<div class="fragment">
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2337,7 +2228,8 @@ SSPS4403 Research Methods
 <p><strong>Before Next Week</strong></p>
 </div>
 <div class="callout-content">
-<p>Familiarize yourself with the JASP interface. Explore the dataset on your own!</p>
+<p>Familiarise yourself with the JASP interface. Explore datasets on your own!</p>
+</div>
 </div>
 </div>
 </div>
@@ -2351,8 +2243,10 @@ SSPS4403 Research Methods
 <li class="fragment"><strong>Measurement matters</strong> - from concept to variable</li>
 <li class="fragment">JASP is a tool for <strong>exploring and testing</strong> our data</li>
 </ol>
+<div class="fragment">
 <p><strong>Preparing for your own research:</strong></p>
 <p>Think about your research question - which design would work? What variables would you need?</p>
+</div>
 </section></section>
 <section>
 <section id="thanks" class="title-slide slide level1 center" data-background-color="#424242">

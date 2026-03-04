@@ -1,5 +1,5 @@
 ---
-title: "Week 03: Research Foundations & Design"
+title: "Week 03: Quantitative Analysis I & II"
 subtitle: "Causality, Research Design, Survey Methods, and Measurement"
 author:
   - name: SSPS4403 Research Methods
@@ -138,12 +138,15 @@ A confounding variable Z might be **suppressing** the relationship.
 
 **Question:** Have we controlled for other causes of Y?
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### The Problem
 - Most outcomes have **multiple** causes
 - If Z causes both X and Y...
 - The X-Y relationship might be **spurious**
+:::
 
+::: {.column width="50%"}
 ### Example: School Choice
 - [**X:**]{style="color:#e64626"} School type
 - [**Y:**]{style="color:#e64626"} Test scores
@@ -151,6 +154,7 @@ A confounding variable Z might be **suppressing** the relationship.
   - Affects school choice
   - Affects test scores
 :::
+::::
 
 ## The Causal Hurdles Scorecard
 
@@ -164,7 +168,7 @@ Track answers with: **[hurdle1 hurdle2 hurdle3 hurdle4]**
 - **[y y y n]** = Suspicious! Need to control for confounders
 :::
 
-## Interactive Activity {background-color="#1a355e"}
+## In-class Task {background-color="#1a355e"}
 
 ### Causal Claims Exercise
 
@@ -175,6 +179,7 @@ Track answers with: **[hurdle1 hurdle2 hurdle3 hurdle4]**
 2. "Red wine consumption reduces heart disease"
 3. "Social media use causes depression"
 :::
+
 
 ```{r}
 #| echo: false
@@ -197,6 +202,12 @@ countdown(
 - Identify the strongest and weakest hurdles
 - What additional evidence would strengthen the claim?
 
+## The four hurdles
+1. Is there a **credible causal mechanism** connecting X to Y?
+2. Can we **eliminate reverse causation** (Y causing X)?
+3. Is there **covariation** between X and Y?
+4. Have we **controlled for confounders** (Z variables)?
+
 # Research Design {background-color="#e64626"}
 
 ## Why Research Design Matters
@@ -218,17 +229,21 @@ Bad design → Bad statistics (no matter how sophisticated!)
 
 ## Types of Research Designs
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Experimental
 - Random assignment
 - Researcher controls treatment
 - **Gold standard** for causality
+:::
 
+::: {.column width="50%"}
 ### Observational
 - No random assignment
 - Observe natural variation
 - **More common** in social science
 :::
+::::
 
 ## Experimental Designs
 
@@ -364,17 +379,21 @@ Is your sample **representative** of the population?
 
 ## Types of Sampling
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Random Sampling
 - Every population member has known probability of selection
 - **Allows generalization**
 - Examples: Simple random, stratified, cluster
+:::
 
+::: {.column width="50%"}
 ### Non-Random Sampling
 - Convenience, snowball, quota
 - **Cannot generalize** with confidence
 - May introduce bias
 :::
+::::
 
 ## Survey Design Considerations
 
@@ -463,13 +482,16 @@ Example: Measuring "intelligence" by shoe size
 
 ## Types of Validity
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Face Validity
 - **Definition:** Does it look like it measures what it claims?
 - **Example (Valid):** Asking "How happy are you?" to measure happiness
 - **Example (Invalid):** Asking "What's your favorite color?" to measure happiness
 - **Limitation:** Subjective judgment, not rigorous
+:::
 
+::: {.column width="50%"}
 ### Content Validity
 - **Definition:** Does it cover all aspects of the concept?
 - **Example:** Testing math skills
@@ -477,10 +499,12 @@ Example: Measuring "intelligence" by shoe size
   - ✗ Invalid: Only algebra questions
 - **Method:** Expert review of content coverage
 :::
+::::
 
 ## Types of Validity (continued)
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Construct Validity
 - **Definition:** Does it relate to other variables as theory predicts?
 - **Example:** Depression measure should:
@@ -488,7 +512,9 @@ Example: Measuring "intelligence" by shoe size
   - Predict absenteeism (behavioral outcome)
   - Differ between clinical and non-clinical groups
 - **Gold standard** for validity
+:::
 
+::: {.column width="50%"}
 ### Criterion Validity
 - **Definition:** Does it predict relevant outcomes?
 - **Example:** SAT scores
@@ -496,6 +522,7 @@ Example: Measuring "intelligence" by shoe size
   - Concurrent: Correlates with current grades
   - Predictive: Forecasts future performance
 :::
+::::
 
 ## Validity Example: Measuring "Political Knowledge"
 
@@ -631,22 +658,28 @@ Think of a dartboard:
 
 Three measurement levels:
 
-::: {layout-ncol=3}
+:::: {.columns}
+::: {.column width="33%"}
 ### Categorical
 - Qualitatively different
 - No inherent order
 - Example: Religion
+:::
 
+::: {.column width="33%"}
 ### Ordinal
 - Can rank order
 - Unequal intervals
 - Example: Satisfaction (high/med/low)
+:::
 
+::: {.column width="33%"}
 ### Continuous
 - Equal unit differences
 - Mathematical operations meaningful
 - Example: Age, income
 :::
+::::
 
 ## Variable Types Matter!
 
@@ -671,7 +704,8 @@ You'll need to specify: **Nominal**, **Ordinal**, or **Scale**
 
 **What You See When You Start JASP**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Left Side
 
 1. **Top Menu Bar**
@@ -682,7 +716,9 @@ You'll need to specify: **Nominal**, **Ordinal**, or **Scale**
    - Spreadsheet with rows (cases) and columns (variables)
    - Each row = one participant/observation
    - Each column = one variable
+:::
 
+::: {.column width="50%"}
 ### Right Side
 
 3. **Results Panel**
@@ -695,12 +731,14 @@ You'll need to specify: **Nominal**, **Ordinal**, or **Scale**
    - Select options
    - Customize analysis
 :::
+::::
 
 ## Loading Data into JASP
 
 **Two Main Ways to Get Data**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Method 1: Open CSV Files (Most Common)
 
 1. Click **File** → **Open**
@@ -713,7 +751,9 @@ You'll need to specify: **Nominal**, **Ordinal**, or **Scale**
 - Comma-separated values
 - Can be created in Excel, Google Sheets, etc.
 - First row = variable names
+:::
 
+::: {.column width="50%"}
 ### Method 2: Open .jasp Files
 
 - Contains both data AND previous analyses
@@ -722,6 +762,7 @@ You'll need to specify: **Nominal**, **Ordinal**, or **Scale**
 
 **First Dataset:** `titanic.csv`
 :::
+::::
 
 ## Understanding Variable Types
 
@@ -749,22 +790,27 @@ JASP uses **symbols** in column headers to show variable type:
 
 **Two Methods:**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Method 1: Click the Icon
 
 1. Click the symbol in the column header
 2. Select the correct type from dropdown
 3. Done!
+:::
 
+::: {.column width="50%"}
 ### Method 2: Use the Variable Editor
 
 1. Double-click the column header
 2. Change measurement level
 3. Can also add labels here
 :::
+::::
 
 ::: {.fragment}
 **Important Tips:**
+
 - **IDs should be Nominal** (even if numbers)
 - **Likert scales can be Ordinal or Scale** (your choice)
 - **Binary variables (0/1) should be Nominal**
@@ -853,7 +899,8 @@ Look at your data and identify which type each variable should be:
 
 **Making Your Data More Readable**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Why Add Labels?
 
 - Numeric codes (0, 1) are hard to interpret
@@ -864,13 +911,16 @@ Look at your data and identify which type each variable should be:
 
 - Current: 0 and 1 (confusing!)
 - Better: "Did not survive" and "Survived" (clear!)
+:::
 
+::: {.column width="50%"}
 ### When to Use Labels
 
 - Binary variables (Yes/No, Male/Female)
 - Categorical codes (1=Low, 2=Medium, 3=High)
 - Any nominal variable with numeric codes
 :::
+::::
 
 ## Hands-On: Adding Labels to Survived {background-color="#1a355e"}
 
@@ -920,7 +970,8 @@ Look at your data and identify which type each variable should be:
 
 **Summarizing Your Data**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### For Continuous Variables (Scale)
 
 **Central tendency:** Where is the "middle"?
@@ -929,7 +980,9 @@ Look at your data and identify which type each variable should be:
 **Spread:** How spread out are the values?
 - Standard deviation, Variance, Range
 - Minimum, Maximum, Quartiles
+:::
 
+::: {.column width="50%"}
 ### For Categorical Variables (Nominal/Ordinal)
 
 **Frequencies:** How many in each category?
@@ -940,31 +993,38 @@ Look at your data and identify which type each variable should be:
 - Spot errors and outliers
 - Describe your sample in reports
 :::
+::::
 
 ## Measures of Central Tendency
 
 **Finding the "Middle" of Your Data**
 
-::: {layout-ncol=3}
+:::: {.columns}
+::: {.column width="33%"}
 ### Mean (Average)
 
 - Sum of all values ÷ number of values
 - Most commonly used
 - Sensitive to outliers
 - Example: Ages = 20, 25, 30, 35, 100 → Mean = 42
+:::
 
+::: {.column width="33%"}
 ### Median
 
 - Middle value when data is sorted
 - Robust to outliers
 - Example: Ages = 20, 25, **30**, 35, 100 → Median = 30
+:::
 
+::: {.column width="33%"}
 ### Mode
 
 - Most frequently occurring value
 - Can be used for any variable type
 - Example: Ages = 20, 25, 25, 25, 30 → Mode = 25
 :::
+::::
 
 ::: {.fragment}
 **Which to use?**
@@ -978,7 +1038,8 @@ Look at your data and identify which type each variable should be:
 
 **How Variable Is Your Data?**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### 1. Standard Deviation (SD)
 
 - Average distance from the mean
@@ -990,7 +1051,9 @@ Look at your data and identify which type each variable should be:
 
 - Squared standard deviation
 - Less intuitive but used in calculations
+:::
 
+::: {.column width="50%"}
 ### 3. Range
 
 - Maximum - Minimum
@@ -1002,12 +1065,14 @@ Look at your data and identify which type each variable should be:
 - 75th percentile - 25th percentile
 - Robust to outliers
 :::
+::::
 
 ## Computing Descriptives in JASP
 
 **Step-by-Step Guide**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Steps
 
 1. **Open the Analysis Menu:**
@@ -1017,7 +1082,9 @@ Look at your data and identify which type each variable should be:
 2. **Select Variables:**
    - Drag variables from left box to **Variables** box
    - OR click variable and use arrow button
+:::
 
+::: {.column width="50%"}
 ### Choose Statistics
 
 3. **Choose Statistics:**
@@ -1032,18 +1099,17 @@ Look at your data and identify which type each variable should be:
    - Results appear immediately in right panel
    - Update in real-time as you change options
 :::
+::::
 
 ## Hands-On: Descriptive Statistics for Age {background-color="#1a355e"}
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
 
 **Your Task:**
 
 Calculate descriptive statistics for the **Age** variable:
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Steps
 
 1. Go to: **Descriptives** → **Descriptive Statistics**
@@ -1055,7 +1121,9 @@ Calculate descriptive statistics for the **Age** variable:
    - ☑ Minimum
    - ☑ Maximum
    - ☑ Range
+:::
 
+::: {.column width="50%"}
 ### Questions to Answer
 
 - What is the average age of Titanic passengers?
@@ -1063,6 +1131,22 @@ Calculate descriptive statistics for the **Age** variable:
 - What is the youngest age? Oldest?
 - Is the mean or median higher? What does this tell us?
 :::
+::::
+
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 10,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
 
 ## Interpreting Age Statistics
 
@@ -1080,6 +1164,7 @@ Calculate descriptive statistics for the **Age** variable:
 : {.striped}
 
 **Observations:**
+
 - Mean > Median → Slight **positive skew** (right tail)
 - Some older passengers pull the mean up
 - Large SD indicates substantial age variation
@@ -1089,14 +1174,18 @@ Calculate descriptive statistics for the **Age** variable:
 
 **Counting Categories**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### For Nominal/Ordinal Variables
 
-**Frequency tables show:**
+#### Frequency tables show:
+
 - Count in each category
 - Percentage in each category
 - Cumulative percentages (for ordinal)
+:::
 
+::: {.column width="50%"}
 ### How to Create in JASP
 
 1. **Descriptives** → **Descriptive Statistics**
@@ -1104,18 +1193,18 @@ Calculate descriptive statistics for the **Age** variable:
 3. Under **Tables**, check:
    - ☑ **Frequency tables**
 
-**Result:**
+#### Result
+
 - Table showing counts and percentages
 - Helps understand distribution of categories
 :::
+::::
+
 
 ## Hands-On: Frequency Tables {background-color="#1a355e"}
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
-:::
-
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="33%"}
 ### Part A: Survival Status
 
 1. Create a frequency table for **Survived**
@@ -1123,14 +1212,18 @@ Calculate descriptive statistics for the **Age** variable:
    - How many passengers survived?
    - How many died?
    - What percentage survived?
+:::
 
+::: {.column width="33%"}
 ### Part B: Sex Distribution
 
 3. Create a frequency table for **Sex**
 4. Answer:
    - How many males vs females?
    - What percentage were male?
+:::
 
+::: {.column width="33%"}
 ### Part C: Passenger Class
 
 5. Create a frequency table for **Pclass**
@@ -1138,24 +1231,46 @@ Calculate descriptive statistics for the **Age** variable:
    - Which class had the most passengers?
    - What's the distribution across classes?
 :::
+::::
+
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 15,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
+
 
 ## Expected Results: Frequency Tables
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="33%"}
 ### Survived
 
 | Value | Count | Percent |
 |-------|-------|---------|
 | 0 (No) | 549 | 61.6% |
 | 1 (Yes) | 342 | 38.4% |
+:::
 
+::: {.column width="33%"}
 ### Sex
 
 | Value | Count | Percent |
 |-------|-------|---------|
 | male | 577 | 64.8% |
 | female | 314 | 35.2% |
+:::
 
+::: {.column width="33%"}
 ### Pclass
 
 | Value | Count | Percent |
@@ -1164,6 +1279,7 @@ Calculate descriptive statistics for the **Age** variable:
 | 2 (Second) | 184 | 20.7% |
 | 3 (Third) | 491 | 55.1% |
 :::
+::::
 
 ::: {.fragment}
 **Insights:**
@@ -1186,12 +1302,16 @@ Calculate descriptive statistics for the **Age** variable:
 2. Move **Survived** to the **Variables** box
 3. Move **Pclass** to the **Split** box
 4. Under **Statistics**, check: ☑ **Frequency tables**
+:::
 
+::: {.fragment}
 **What You See:**
+
 - Separate frequency tables for each class (1st, 2nd, 3rd)
 - Survival counts and percentages within each class
 
 **Observe:**
+
 - Which class had the highest survival rate?
 - Which class had the lowest?
 - What pattern do you notice?
@@ -1207,8 +1327,11 @@ Using the same approach:
 1. Keep **Survived** in the **Variables** box
 2. **Replace** Pclass with **Sex** in the **Split** box
 3. Keep **Frequency tables** checked
+:::
 
+::: {.fragment}
 **Questions to Answer:**
+
 - What percentage of males survived?
 - What percentage of females survived?
 - Is there a notable difference?
@@ -1227,36 +1350,39 @@ Using the same approach:
 
 **Adding Plots to Descriptives**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### For Scale Variables
 
 Under **Basic Plots/Customizable Plots** in Descriptive Statistics:
+
 - ☑ **Distribution plots** → Histogram
 - ☑ **Display density** → Smooth curve overlay
 - ☑ **Boxplots** → Shows median, quartiles, outliers
 
-**Benefits:**
+#### Benefits
+
 - **Histograms:** See shape of distribution
 - **Density plots:** Smooth distribution curve
 - **Boxplots:** Quick summary with outliers
+:::
 
+::: {.column width="50%"}
 ### For Categorical Variables
 
 - Frequency tables are often sufficient
 - Bar charts can be created elsewhere in JASP
 :::
+::::
 
 ## Hands-On: Visualizing Age Distribution {background-color="#1a355e"}
-
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
 
 **Your Task:**
 
 Create visualizations for the **Age** variable:
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Steps
 
 1. Keep Age in the **Variables** box
@@ -1264,7 +1390,9 @@ Create visualizations for the **Age** variable:
    - ☑ **Distribution plots**
    - ☑ **Display density**
    - ☑ **Boxplots**
+:::
 
+::: {.column width="50%"}
 ### Observe and Discuss
 
 - What shape is the distribution?
@@ -1273,12 +1401,14 @@ Create visualizations for the **Age** variable:
 - Are there any outliers?
 - What does the boxplot tell you about the median and quartiles?
 :::
+::::
 
 ## Reading a Boxplot
 
 **Understanding Box-and-Whisker Plots**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Anatomy of a Boxplot
 
 ```
@@ -1296,7 +1426,9 @@ Create visualizations for the **Age** variable:
     |
     ●  ← Outlier
 ```
+:::
 
+::: {.column width="50%"}
 ### Interpretation
 
 - **Box:** Contains middle 50% of data (25th to 75th percentile)
@@ -1308,6 +1440,7 @@ Create visualizations for the **Age** variable:
 - Long upper whisker → Right skew
 - Dots → Potential outliers to investigate
 :::
+::::
 
 ## Grouped Descriptive Statistics
 
@@ -1317,7 +1450,8 @@ Create visualizations for the **Age** variable:
 
 **Example:** Age statistics separately for males and females
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### How to Do It
 
 1. **Descriptives** → **Descriptive Statistics**
@@ -1329,25 +1463,25 @@ Create visualizations for the **Age** variable:
 - Separate statistics for each group
 - Easy comparison across groups
 - Can also split plots!
+:::
 
+::: {.column width="50%"}
 ### This is useful for
 
 - Comparing survivors vs non-survivors
 - Comparing passenger classes
 - Any categorical breakdown
 :::
+::::
 
 ## Hands-On: Comparing Age by Survival Status {background-color="#1a355e"}
-
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
 
 **Your Task:**
 
 Compare age distributions for survivors vs non-survivors:
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Steps
 
 1. **Descriptives** → **Descriptive Statistics**
@@ -1355,7 +1489,9 @@ Compare age distributions for survivors vs non-survivors:
 3. Move **Survived** to **Split**
 4. Check: Mean, Median, SD, Min, Max
 5. Under **Plots**, check **Boxplots**
+:::
 
+::: {.column width="50%"}
 ### Questions
 
 - Were survivors younger or older on average?
@@ -1363,6 +1499,7 @@ Compare age distributions for survivors vs non-survivors:
 - Do the boxplots show different patterns?
 - What does this suggest?
 :::
+::::
 
 ## Discussion: Age by Survival Status
 
@@ -1375,14 +1512,17 @@ Compare age distributions for survivors vs non-survivors:
 
 : {.striped}
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Insights
 
 - Small difference in mean age
 - Similar median ages
 - Children may have had better survival rates
 - But age alone doesn't tell the whole story!
+:::
 
+::: {.column width="50%"}
 ### Next Steps
 
 - These are just descriptive statistics
@@ -1393,18 +1533,16 @@ Compare age distributions for survivors vs non-survivors:
 
 **This is where hypothesis testing comes in!**
 :::
+::::
 
 ## Hands-On: Complete Descriptive Analysis {background-color="#1a355e"}
-
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
-:::
 
 **Your Challenge:**
 
 Perform a complete descriptive analysis of **Fare**:
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Part 1
 
 1. Calculate descriptive statistics:
@@ -1415,7 +1553,9 @@ Perform a complete descriptive analysis of **Fare**:
 2. Create visualizations:
    - Histogram with density
    - Boxplot
+:::
 
+::: {.column width="50%"}
 ### Part 2
 
 3. Compare across passenger classes:
@@ -1427,12 +1567,14 @@ Perform a complete descriptive analysis of **Fare**:
    - How variable are the fares?
    - Do fares differ by class?
 :::
+::::
 
 ## Creating Computed Variables
 
 **Transforming Data in JASP**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### What are Computed Variables?
 
 - New variables created by performing calculations on existing variables
@@ -1444,7 +1586,9 @@ Perform a complete descriptive analysis of **Fare**:
 - **Sum scores** → Combine multiple items
 - **Difference scores** → Change from baseline
 - **Means** → Average across variables
+:::
 
+::: {.column width="50%"}
 ### How to Create
 
 1. Click the **"+"** button in the column header row
@@ -1453,6 +1597,7 @@ Perform a complete descriptive analysis of **Fare**:
 4. Enter your formula
 5. Click **"Compute column"**
 :::
+::::
 
 ## Hands-On: Creating Computed Variables {background-color="#1a355e"}
 
@@ -1500,13 +1645,10 @@ Adding 1 to variables that contain zeros is a common, quick-and-dirty trick to s
 
 ## Hands-On: Compare Original vs Log-Transformed Fare {background-color="#1a355e"}
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
-
 **Now let's see the difference:**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Steps
 
 1. **Create histograms for both:**
@@ -1520,7 +1662,9 @@ Adding 1 to variables that contain zeros is a common, quick-and-dirty trick to s
 
 2. **Calculate descriptives for both:**
    - Check: Mean, Median, SD, Min, Max, Skewness
+:::
 
+::: {.column width="50%"}
 ### Questions to Answer
 
 - Which distribution looks more normal?
@@ -1528,25 +1672,31 @@ Adding 1 to variables that contain zeros is a common, quick-and-dirty trick to s
 - Which measure (mean or median) is more similar after transformation?
 - What happened to the outliers?
 :::
+::::
 
 ## Exporting Your Results
 
 **Saving Your Work**
 
-::: {layout-ncol=3}
+:::: {.columns}
+::: {.column width="33%"}
 ### 1. Copy Individual Tables/Plots
 
 - Right-click on any result
 - Select **Copy** or **Copy Special**
 - Paste into Word, PowerPoint, etc.
 - Tables are APA-formatted!
+:::
 
+::: {.column width="33%"}
 ### 2. Export Data
 
 - **File** → **Export Data**
 - Save as CSV (can open in Excel)
 - Useful if you've computed new variables
+:::
 
+::: {.column width="33%"}
 ### 3. Save JASP File
 
 - **File** → **Save As**
@@ -1554,6 +1704,7 @@ Adding 1 to variables that contain zeros is a common, quick-and-dirty trick to s
 - Can reopen later and continue work
 - Share with collaborators
 :::
+::::
 
 ::: {.fragment}
 ::: {.callout-tip}
@@ -1597,9 +1748,11 @@ Adding 1 to variables that contain zeros is a common, quick-and-dirty trick to s
 - Introduction to regression
 :::
 
+:::{.fragment}
 ::: {.callout-tip}
 ### Before Next Week
-Familiarize yourself with the JASP interface. Explore the dataset on your own!
+Familiarise yourself with the JASP interface. Explore datasets on your own!
+:::
 :::
 
 ## Questions?
@@ -1613,9 +1766,11 @@ Familiarize yourself with the JASP interface. Explore the dataset on your own!
 4. JASP is a tool for **exploring and testing** our data
 :::
 
+:::{.fragment}
 **Preparing for your own research:**
 
 Think about your research question - which design would work? What variables would you need?
+:::
 
 # Thanks! {background-color="#424242"}
 

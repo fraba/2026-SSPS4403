@@ -172,6 +172,9 @@ Track answers with: **[hurdle1 hurdle2 hurdle3 hurdle4]**
 
 ### Causal Claims Exercise
 
+:::: {.columns}
+::: {.column width="50%"}
+
 **In groups, evaluate these claims using the scorecard:**
 
 ::: {.callout-note appearance="minimal"}
@@ -180,6 +183,22 @@ Track answers with: **[hurdle1 hurdle2 hurdle3 hurdle4]**
 3. "Social media use causes depression"
 :::
 
+**For each claim:**
+
+- Assess all four hurdles [y/n/m y/n/m y/n/m y/n/m]
+- Identify the strongest and weakest hurdles
+- What additional evidence would strengthen the claim?
+
+:::
+
+::: {.column width="50%"}
+
+**The four hurdles:**
+
+1. Is there a **credible causal mechanism** connecting X to Y?
+2. Can we **eliminate reverse causation** (Y causing X)?
+3. Is there **covariation** between X and Y?
+4. Have we **controlled for confounders** (Z variables)?
 
 ```{r}
 #| echo: false
@@ -196,17 +215,8 @@ countdown(
 )
 ```
 
-**For each claim:**
-
-- Assess all four hurdles [y/n/m y/n/m y/n/m y/n/m]
-- Identify the strongest and weakest hurdles
-- What additional evidence would strengthen the claim?
-
-## The four hurdles
-1. Is there a **credible causal mechanism** connecting X to Y?
-2. Can we **eliminate reverse causation** (Y causing X)?
-3. Is there **covariation** between X and Y?
-4. Have we **controlled for confounders** (Z variables)?
+:::
+::::
 
 # Research Design {background-color="#e64626"}
 

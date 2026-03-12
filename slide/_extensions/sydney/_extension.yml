@@ -15,5 +15,5 @@ contributes:
       title-slide-attributes:
         data-background-color: "#e64626"
         data-background-image: "assets/usyd-logo-primary-white.svg"
-        data-background-size: "400px"
+        data-background-size: "300px"
         data-background-position: "center 80%"

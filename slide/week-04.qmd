@@ -1,5 +1,5 @@
 ---
-title: "Week 04: Statistical Analysis & Inference"
+title: "Week 03: Quantitative Analysis III & IV"
 subtitle: "Descriptive Statistics, Probability, Hypothesis Testing, and Regression"
 author:
   - name: SSPS4403 Research Methods
@@ -60,6 +60,54 @@ Remember from Week 03:
 
 [**Today focuses on Hurdle 3: Testing for covariation!**]{style="color:#e64626"}
 
+## Today's Datasets
+
+We'll use real data from your textbook examples:
+
+::: {.incremental}
+1. **GSS 2014 - Religion:** Religious affiliation in the US (n=2,521)
+2. **African American Homeownership:** Percentage of homeownership 1985-2014 (n=19)
+3. **GSS 2014 - Education & Politics:** Education, race, party affiliation, union membership (n=602)
+4. **Government Assistance:** State-level support for assistance vs. unemployment (n=21)
+:::
+
+**All data files available on Canvas (Week 4 module)**
+
+::: {.callout-note}
+### Data Source
+Examples and datasets are from Kellstedt, P. M., Whitten, G. D., & Tuch, S. A. (2022). *An R Companion for The Fundamentals of Social Research.* Cambridge: Cambridge University Press.
+:::
+
+## Dataset Details
+
+:::: {.columns}
+::: {.column width="50%"}
+### Dataset 1 & 2
+**GSS 2014 - Religion**
+- Source: General Social Survey 2014
+- Variables: RELIG (numeric), Religion_Label (text)
+- Used for: Categorical descriptives
+
+**African American Homeownership**
+- Source: US Census/HUD 1985-2014
+- Variables: Year, Pct_Own_Home
+- Used for: Continuous descriptives, CIs
+:::
+
+::: {.column width="50%"}
+### Dataset 3 & 4
+**GSS 2014 - Education & Politics**
+- Source: General Social Survey 2014
+- Variables: EDUC, Race, Party_Label, Union_Label
+- Used for: t-test, chi-square
+
+**Government Assistance**
+- Source: State-level aggregated data
+- Variables: GovtAsst (%), Unempl (%)
+- Used for: Correlation, regression
+:::
+::::
+
 # Descriptive Statistics {background-color="#e64626"}
 
 ## Why Describe First?
@@ -82,21 +130,27 @@ Always **describe** your data before **testing** relationships!
 
 **What's "typical" for this variable?**
 
-::: {layout-ncol=3}
+:::: {.columns}
+::: {.column width="33%"}
 ### Mean
 - **Average** value
 - Sum ÷ count
 - Best for: continuous variables without outliers
+:::
 
+::: {.column width="33%"}
 ### Median
 - **Middle** value when sorted
 - 50th percentile
 - Best for: skewed data, ordinal variables
+:::
 
+::: {.column width="33%"}
 ### Mode
 - **Most frequent** value
 - Best for: categorical variables
 :::
+::::
 
 ## Measures of Dispersion
 
@@ -129,18 +183,65 @@ SD tells you how "typical" the mean is!
 :::
 :::
 
+---
+
+```{r}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 5
+library(ggplot2)
+library(dplyr)
+
+# Create data with different standard deviations
+set.seed(123)
+data <- data.frame(
+  value = c(rnorm(1000, mean = 75, sd = 2),
+            rnorm(1000, mean = 75, sd = 10),
+            rnorm(1000, mean = 75, sd = 25)),
+  sd_group = rep(c("SD = 2 (Very little variation)",
+                    "SD = 10 (Moderate variation)",
+                    "SD = 25 (Lots of variation)"),
+                  each = 1000)
+)
+
+# Create plot
+ggplot(data, aes(x = value, fill = sd_group, color = sd_group)) +
+  geom_density(alpha = 0.3, linewidth = 1.2) +
+  scale_fill_manual(values = c("#e64626", "#1a355e", "#71a499")) +
+  scale_color_manual(values = c("#e64626", "#1a355e", "#71a499")) +
+  labs(
+    title = "Effect of Standard Deviation on Distribution Shape",
+    subtitle = "All distributions have the same mean (75) but different spreads",
+    x = "Test Score",
+    y = "Density",
+    fill = "",
+    color = ""
+  ) +
+  theme_minimal(base_size = 14) +
+  theme(
+    legend.position = "bottom",
+    plot.title = element_text(face = "bold", size = 16),
+    plot.subtitle = element_text(size = 12, color = "gray40")
+  ) +
+  geom_vline(xintercept = 75, linetype = "dashed", color = "black", linewidth = 1)
+```
+
 ## Visualizing Distributions
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### For Continuous Variables
 - **Histograms:** Show frequency distribution
 - **Box plots:** Show median, quartiles, outliers
 - **Density plots:** Smoothed distribution curve
+:::
 
+::: {.column width="50%"}
 ### For Categorical Variables
 - **Bar graphs:** Show frequency of categories
 - **Pie charts:** Show proportions (use sparingly!)
 :::
+::::
 
 ## Identifying Outliers
 
@@ -161,24 +262,42 @@ SD tells you how "typical" the mean is!
 
 ## Live JASP Demo {background-color="#1a355e"}
 
-### Comprehensive Descriptive Statistics
+### Example 1: Categorical Variable - Religion
 
 ::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
+⏱ 8 minutes
 :::
 
-**For continuous variables:**
+**Dataset:** `gss2014_religion.csv`
 
-1. Descriptive Statistics → Descriptive Statistics
-2. Select variables
-3. Check: Central tendency, Dispersion, Distribution
-4. Add plots: Histograms, Box plots
+**Steps in JASP:**
 
-**For categorical variables:**
+1. Open file → Descriptive Statistics → Tables and ✓ Frequency Tables
+2. Move `Religion_Label` to Variables
+3. Check: Display frequency tables
+4. Plots → Distribution plots
+5. Interpret: Which religion is most common? (Mode)
 
-1. Frequencies → Descriptive Statistics
-2. Add bar charts
-3. Examine frequency tables
+## Live JASP Demo {background-color="#1a355e"}
+
+### Example 2: Continuous Variable - Homeownership
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 10 minutes
+:::
+
+**Dataset:** `african_american_homeownership.csv`
+
+**Steps in JASP:**
+
+1. Open file → Descriptive Statistics → Descriptive Statistics
+2. Move `Pct_Own_Home` to Variables
+3. Check: Mean, Median, SD, Variance, Range, Minimum, Maximum
+4. Plots → Distribution plots (Histogram), Box plots
+5. Interpret:
+   - What's the typical homeownership rate? (Mean ≈ 43.5%)
+   - How much variation? (SD ≈ 4.8%)
+   - Any outliers?
 
 ## Hands-On Activity {background-color="#1a355e"}
 
@@ -207,19 +326,23 @@ SD tells you how "typical" the mean is!
 We want to learn about **populations**, but we only have **samples**
 :::
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Population
 - All Australian adults
 - All university students
 - **Parameters** (μ, σ)
 - Unknown!
+:::
 
+::: {.column width="50%"}
 ### Sample
 - 1,000 survey respondents
 - 500 students
 - **Statistics** (ȳ, s)
 - Known!
 :::
+::::
 
 ## From Sample to Population
 
@@ -303,17 +426,21 @@ Wider CI = More uncertainty; Narrower CI = More precision
 ⏱ 10 minutes
 :::
 
-**Let's calculate CIs for a continuous variable:**
+**Dataset:** `african_american_homeownership.csv`
+
+**Steps in JASP:**
 
 1. Descriptive Statistics → Descriptive Statistics
-2. Select variable
-3. Note: Mean and SD
-4. JASP can compute CIs automatically
+2. Move `Pct_Own_Home` to Variables
+3. Statistics: Check "Mean" and "95% Confidence Interval"
+4. Observe output
 
 **Interpretation practice:**
 
-- What does the interval tell us?
-- How does sample size affect width?
+- Mean homeownership ≈ 43.5%
+- 95% CI ≈ [41.2%, 45.8%]
+- We're 95% confident true population mean falls in this range
+- Narrow interval (n=19 is small, but low variability)
 
 # Hypothesis Testing {background-color="#e64626"}
 
@@ -354,19 +481,23 @@ Effect size → How strong/meaningful the relationship is
 
 **Two different questions:**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Statistical Significance
 - Is the relationship **real**?
 - Unlikely due to chance?
 - **p-value** tells us this
 - Affected by sample size
+:::
 
+::: {.column width="50%"}
 ### Practical Importance
 - Is the relationship **meaningful**?
 - Large enough to matter?
 - **Effect size** tells us this
 - Independent of sample size
 :::
+::::
 
 ## Choosing the Right Test
 
@@ -459,32 +590,77 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 - **Weak r:** Points widely scattered
 :::
 
-## Live JASP Demonstrations {background-color="#1a355e"}
+## Live JASP Demo {background-color="#1a355e"}
 
-### Running Hypothesis Tests
+### Example 1: Independent Samples t-test
 
 ::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 20 minutes
+⏱ 8 minutes
 :::
 
-**Demonstration 1: Independent Samples t-test**
+**Research question:** Do White and Black respondents differ in education levels?
 
-- Research question: Does [categorical var] affect [continuous var]?
-- T-Tests → Independent Samples T-Test
-- Interpret: means, t-statistic, p-value, Cohen's d
+**Dataset:** `gss2014_education_race.csv`
 
-**Demonstration 2: Chi-Square Test**
+**Steps in JASP:**
 
-- Research question: Are [cat var 1] and [cat var 2] related?
-- Frequencies → Contingency Tables
-- Interpret: expected vs observed, χ², p-value
+1. T-Tests → Independent Samples T-Test
+2. Dependent Variable: `EDUC`
+3. Grouping Variable: `Race`
+4. Check: Descriptives, Effect size (Cohen's d)
+5. Plots → Descriptive plots
+6. Interpret:
+   - Group means (White ≈ 14.0 years, Black ≈ 13.0 years)
+   - t-statistic and p-value (significant?)
+   - Cohen's d (effect size)
 
-**Demonstration 3: Correlation**
+## Live JASP Demo {background-color="#1a355e"}
 
-- Research question: How are [cont var 1] and [cont var 2] related?
-- Regression → Correlation
-- Add scatter plot
-- Interpret: r, direction, p-value
+### Example 2: Chi-Square Test
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 8 minutes
+:::
+
+**Research question:** Is party affiliation related to union membership?
+
+**Dataset:** `gss2014_education_race.csv`
+
+**Steps in JASP:**
+
+1. Frequencies → Contingency Tables
+2. Rows: `Party_Label`
+3. Columns: `Union_Label`
+4. Statistics: χ² test
+5. Cells: Observed counts, Expected counts, Row percentages
+6. Interpret:
+   - Cross-tabulation patterns
+   - χ² statistic and p-value
+   - Are Democrats more likely to be union members?
+
+## Live JASP Demo {background-color="#1a355e"}
+
+### Example 3: Correlation
+
+::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
+⏱ 8 minutes
+:::
+
+**Research question:** Is unemployment rate correlated with support for government assistance?
+
+**Dataset:** `govt_assistance.csv`
+
+**Steps in JASP:**
+
+1. Regression → Correlation Matrix
+2. Variables: `GovtAsst` and `Unempl`
+3. Check: Pearson correlation, Display pairwise (show p-values)
+4. Plots → Correlation plots (scatter plots)
+5. Interpret:
+   - Correlation coefficient r (≈ 0.73)
+   - Direction (positive)
+   - Statistical significance (p < 0.001)
+   - Strength (strong positive correlation)
 
 ## Hands-On Activity {background-color="#1a355e"}
 
@@ -630,28 +806,32 @@ Regression shows **covariation** (hurdle 3), not causation!
 
 ## Live JASP Demo {background-color="#1a355e"}
 
-### Running Regression
+### Example: Simple Linear Regression
 
 ::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
 ⏱ 15 minutes
 :::
 
-**Example:** Does [X] predict [Y]?
+**Research question:** Does unemployment rate predict support for government assistance?
 
-**Steps:**
+**Dataset:** `govt_assistance.csv`
+
+**Steps in JASP:**
 
 1. Regression → Classical → Linear Regression
-2. Set dependent variable (Y)
-3. Set independent variable (X)
-4. Check: Coefficients, Model fit (R²), Residual plots
-5. Add: Scatter plot with regression line
+2. Dependent Variable: `GovtAsst`
+3. Covariates: `Unempl`
+4. Statistics: Estimates, Model fit, Descriptives
+5. Plots: Residuals vs. predicted, Q-Q plot
+6. Additional: Regression line plot
 
 **Interpret:**
 
-- Intercept and slope
-- Statistical significance (p-values)
-- R²: How much variance explained?
-- Visualize: Does line fit well?
+- **Intercept** (≈ 35.6): Predicted support when unemployment = 0%
+- **Slope** (≈ 1.04): For each 1% increase in unemployment, support increases by 1.04%
+- **p-value**: Is slope significantly different from zero?
+- **R²** (≈ 0.54): Unemployment explains 54% of variance in support
+- **Assumptions**: Check residual plots for linearity and homoscedasticity
 
 ## Hands-On Activity {background-color="#1a355e"}
 
@@ -683,19 +863,23 @@ Regression shows **covariation** (hurdle 3), not causation!
 
 **Statistical tests help us with Hurdle 3:**
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### What We Can Test
 - Is there **covariation**?
 - Is it **statistically significant**?
 - How **strong** is the relationship?
 - What's the **direction**?
+:::
 
+::: {.column width="50%"}
 ### What Remains
 - **Mechanism** (Hurdle 1)
 - **Reverse causation** (Hurdle 2)
 - **Confounders** (Hurdle 4)
   - Need multivariate methods!
 :::
+::::
 
 ## The Analysis Progression
 
@@ -781,14 +965,17 @@ Regression shows **covariation** (hurdle 3), not causation!
 
 ## Connecting Both Weeks
 
-::: {layout-ncol=2}
+:::: {.columns}
+::: {.column width="50%"}
 ### Week 03: Foundations
 - Four causal hurdles
 - Research designs
 - Survey methods
 - Measurement
 - JASP basics
+:::
 
+::: {.column width="50%"}
 ### Week 04: Analysis
 - Descriptive statistics
 - Inference
@@ -796,6 +983,7 @@ Regression shows **covariation** (hurdle 3), not causation!
 - Regression
 - JASP applications
 :::
+::::
 
 [**Together: A complete research toolkit!**]{style="color:#e64626"}
 

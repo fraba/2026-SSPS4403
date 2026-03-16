@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.9.27">
 
   <meta name="author" content="SSPS4403 Research Methods">
-  <title>Week 04: Statistical Analysis &amp; Inference</title>
+  <title>Week 03: Quantitative Analysis III &amp; IV</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -51,7 +51,23 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-  <link rel="stylesheet" href="week-04_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link rel="stylesheet" href="week-04_files/libs/revealjs/dist/theme/quarto-b6c42ad940d7c60b056b331382f67183.css">
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
   <link href="week-04_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="week-04_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="week-04_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -148,8 +164,8 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Week 04: Statistical Analysis &amp; Inference</h1>
+<section id="title-slide" data-background-color="#e64626" data-background-image="assets/usyd-logo-primary-white.svg" data-background-position="center 80%" data-background-size="400px" class="quarto-title-block center">
+  <h1 class="title">Week 03: Quantitative Analysis III &amp; IV</h1>
   <p class="subtitle">Descriptive Statistics, Probability, Hypothesis Testing, and Regression</p>
 
 <div class="quarto-title-authors">
@@ -163,6 +179,7 @@ SSPS4403 Research Methods
     </div>
 </div>
 
+  <p class="date">Semester 2, 2026</p>
 </section>
 <section>
 <section id="welcome-back" class="title-slide slide level1 center" data-background-color="#e64626">
@@ -216,6 +233,43 @@ SSPS4403 Research Methods
 <li><strong>Confounders</strong> controlled?</li>
 </ol>
 <p><span style="color:#e64626"><strong>Today focuses on Hurdle 3: Testing for covariation!</strong></span></p>
+</section>
+<section id="todays-datasets" class="slide level2">
+<h2>Today’s Datasets</h2>
+<p>We’ll use real data from your textbook examples:</p>
+<ol type="1">
+<li class="fragment"><strong>GSS 2014 - Religion:</strong> Religious affiliation in the US (n=2,521)</li>
+<li class="fragment"><strong>African American Homeownership:</strong> Percentage of homeownership 1985-2014 (n=19)</li>
+<li class="fragment"><strong>GSS 2014 - Education &amp; Politics:</strong> Education, race, party affiliation, union membership (n=602)</li>
+<li class="fragment"><strong>Government Assistance:</strong> State-level support for assistance vs.&nbsp;unemployment (n=21)</li>
+</ol>
+<p><strong>All data files available on Canvas (Week 4 module)</strong></p>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Data Source</strong></p>
+</div>
+<div class="callout-content">
+<p>Examples and datasets are from Kellstedt, P. M., Whitten, G. D., &amp; Tuch, S. A. (2022). <em>An R Companion for The Fundamentals of Social Research.</em> Cambridge: Cambridge University Press.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="dataset-details" class="slide level2">
+<h2>Dataset Details</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="dataset-1-2">Dataset 1 &amp; 2</h3>
+<p><strong>GSS 2014 - Religion</strong> - Source: General Social Survey 2014 - Variables: RELIG (numeric), Religion_Label (text) - Used for: Categorical descriptives</p>
+<p><strong>African American Homeownership</strong> - Source: US Census/HUD 1985-2014 - Variables: Year, Pct_Own_Home - Used for: Continuous descriptives, CIs</p>
+</div><div class="column" style="width:50%;">
+<h3 id="dataset-3-4">Dataset 3 &amp; 4</h3>
+<p><strong>GSS 2014 - Education &amp; Politics</strong> - Source: General Social Survey 2014 - Variables: EDUC, Race, Party_Label, Union_Label - Used for: t-test, chi-square</p>
+<p><strong>Government Assistance</strong> - Source: State-level aggregated data - Variables: GovtAsst (%), Unempl (%) - Used for: Correlation, regression</p>
+</div></div>
 </section></section>
 <section>
 <section id="descriptive-statistics" class="title-slide slide level1 center" data-background-color="#e64626">
@@ -248,33 +302,28 @@ SSPS4403 Research Methods
 <section id="measures-of-central-tendency" class="slide level2">
 <h2>Measures of Central Tendency</h2>
 <p><strong>What’s “typical” for this variable?</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="3">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Mean</strong></p>
+<div class="columns">
+<div class="column" style="width:33%;">
+<h3 id="mean">Mean</h3>
 <ul>
 <li><strong>Average</strong> value</li>
 <li>Sum ÷ count</li>
 <li>Best for: continuous variables without outliers</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Median</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="median">Median</h3>
 <ul>
 <li><strong>Middle</strong> value when sorted</li>
 <li>50th percentile</li>
 <li>Best for: skewed data, ordinal variables</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
-<p><strong>Mode</strong></p>
+</div><div class="column" style="width:33%;">
+<h3 id="mode">Mode</h3>
 <ul>
 <li><strong>Most frequent</strong> value</li>
 <li>Best for: categorical variables</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="measures-of-dispersion" class="slide level2">
 <h2>Measures of Dispersion</h2>
@@ -318,27 +367,27 @@ SSPS4403 Research Methods
 </div>
 </div>
 </section>
+<section class="slide level2">
+
+
+<img data-src="week-04_files/figure-revealjs/unnamed-chunk-1-1.png" width="960" class="r-stretch"></section>
 <section id="visualizing-distributions" class="slide level2">
 <h2>Visualizing Distributions</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Continuous Variables</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="for-continuous-variables">For Continuous Variables</h3>
 <ul>
 <li><strong>Histograms:</strong> Show frequency distribution</li>
 <li><strong>Box plots:</strong> Show median, quartiles, outliers</li>
 <li><strong>Density plots:</strong> Smoothed distribution curve</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>For Categorical Variables</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="for-categorical-variables">For Categorical Variables</h3>
 <ul>
 <li><strong>Bar graphs:</strong> Show frequency of categories</li>
 <li><strong>Pie charts:</strong> Show proportions (use sparingly!)</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="identifying-outliers" class="slide level2">
 <h2>Identifying Outliers</h2>
@@ -361,22 +410,39 @@ SSPS4403 Research Methods
 </section>
 <section id="live-jasp-demo" class="slide level2" data-background-color="#1a355e">
 <h2>Live JASP Demo</h2>
-<h3 id="comprehensive-descriptive-statistics">Comprehensive Descriptive Statistics</h3>
+<h3 id="example-1-categorical-variable---religion">Example 1: Categorical Variable - Religion</h3>
 <div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 15 minutes</p>
+<p>⏱ 8 minutes</p>
 </div>
-<p><strong>For continuous variables:</strong></p>
+<p><strong>Dataset:</strong> <code>gss2014_religion.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
 <ol type="1">
-<li>Descriptive Statistics → Descriptive Statistics</li>
-<li>Select variables</li>
-<li>Check: Central tendency, Dispersion, Distribution</li>
-<li>Add plots: Histograms, Box plots</li>
+<li>Open file → Descriptive Statistics → Tables and ✓ Frequency Tables</li>
+<li>Move <code>Religion_Label</code> to Variables</li>
+<li>Check: Display frequency tables</li>
+<li>Plots → Distribution plots</li>
+<li>Interpret: Which religion is most common? (Mode)</li>
 </ol>
-<p><strong>For categorical variables:</strong></p>
+</section>
+<section id="live-jasp-demo-1" class="slide level2" data-background-color="#1a355e">
+<h2>Live JASP Demo</h2>
+<h3 id="example-2-continuous-variable---homeownership">Example 2: Continuous Variable - Homeownership</h3>
+<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
+<p>⏱ 10 minutes</p>
+</div>
+<p><strong>Dataset:</strong> <code>african_american_homeownership.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
 <ol type="1">
-<li>Frequencies → Descriptive Statistics</li>
-<li>Add bar charts</li>
-<li>Examine frequency tables</li>
+<li>Open file → Descriptive Statistics → Descriptive Statistics</li>
+<li>Move <code>Pct_Own_Home</code> to Variables</li>
+<li>Check: Mean, Median, SD, Variance, Range, Minimum, Maximum</li>
+<li>Plots → Distribution plots (Histogram), Box plots</li>
+<li>Interpret:
+<ul>
+<li>What’s the typical homeownership rate? (Mean ≈ 43.5%)</li>
+<li>How much variation? (SD ≈ 4.8%)</li>
+<li>Any outliers?</li>
+</ul></li>
 </ol>
 </section>
 <section id="hands-on-activity" class="slide level2" data-background-color="#1a355e">
@@ -415,28 +481,24 @@ SSPS4403 Research Methods
 </div>
 </div>
 </div>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Population</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="population">Population</h3>
 <ul>
 <li>All Australian adults</li>
 <li>All university students</li>
 <li><strong>Parameters</strong> (μ, σ)</li>
 <li>Unknown!</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Sample</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="sample">Sample</h3>
 <ul>
 <li>1,000 survey respondents</li>
 <li>500 students</li>
 <li><strong>Statistics</strong> (ȳ, s)</li>
 <li>Known!</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="from-sample-to-population" class="slide level2">
 <h2>From Sample to Population</h2>
@@ -477,7 +539,7 @@ SSPS4403 Research Methods
 <section id="standard-error" class="slide level2">
 <h2>Standard Error</h2>
 <p><strong>Standard Error (SE):</strong> Uncertainty in our sample estimate</p>
-<p><span class="math display">\[SE = \frac{SD}{\sqrt{n}}\]</span></p>
+<p><span class="math display">SE = \frac{SD}{\sqrt{n}}</span></p>
 <ul>
 <li class="fragment">Smaller SE → More precise estimate</li>
 <li class="fragment">Larger sample (n) → Smaller SE</li>
@@ -490,7 +552,7 @@ SSPS4403 Research Methods
 <section id="confidence-intervals" class="slide level2">
 <h2>Confidence Intervals</h2>
 <p><strong>95% Confidence Interval:</strong></p>
-<p><span class="math display">\[\bar{y} \pm 1.96 \times SE\]</span></p>
+<p><span class="math display">\bar{y} \pm 1.96 \times SE</span></p>
 <ul>
 <li class="fragment">“We are <strong>95% confident</strong> the true population mean falls in this range”</li>
 <li class="fragment"><strong>Not:</strong> “95% probability the mean is in this range”</li>
@@ -528,17 +590,20 @@ SSPS4403 Research Methods
 <div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
 <p>⏱ 10 minutes</p>
 </div>
-<p><strong>Let’s calculate CIs for a continuous variable:</strong></p>
+<p><strong>Dataset:</strong> <code>african_american_homeownership.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
 <ol type="1">
 <li>Descriptive Statistics → Descriptive Statistics</li>
-<li>Select variable</li>
-<li>Note: Mean and SD</li>
-<li>JASP can compute CIs automatically</li>
+<li>Move <code>Pct_Own_Home</code> to Variables</li>
+<li>Statistics: Check “Mean” and “95% Confidence Interval”</li>
+<li>Observe output</li>
 </ol>
 <p><strong>Interpretation practice:</strong></p>
 <ul>
-<li>What does the interval tell us?</li>
-<li>How does sample size affect width?</li>
+<li>Mean homeownership ≈ 43.5%</li>
+<li>95% CI ≈ [41.2%, 45.8%]</li>
+<li>We’re 95% confident true population mean falls in this range</li>
+<li>Narrow interval (n=19 is small, but low variability)</li>
 </ul>
 </section></section>
 <section>
@@ -586,28 +651,24 @@ SSPS4403 Research Methods
 <section id="significance-vs.-importance" class="slide level2">
 <h2>Significance vs.&nbsp;Importance</h2>
 <p><strong>Two different questions:</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Statistical Significance</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="statistical-significance">Statistical Significance</h3>
 <ul>
 <li>Is the relationship <strong>real</strong>?</li>
 <li>Unlikely due to chance?</li>
 <li><strong>p-value</strong> tells us this</li>
 <li>Affected by sample size</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Practical Importance</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="practical-importance">Practical Importance</h3>
 <ul>
 <li>Is the relationship <strong>meaningful</strong>?</li>
 <li>Large enough to matter?</li>
 <li><strong>Effect size</strong> tells us this</li>
 <li>Independent of sample size</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="choosing-the-right-test" class="slide level2">
 <h2>Choosing the Right Test</h2>
@@ -673,7 +734,7 @@ SSPS4403 Research Methods
 <section id="effect-size-cohens-d" class="slide level2">
 <h2>Effect Size: Cohen’s d</h2>
 <p><strong>For t-tests, Cohen’s d measures effect size:</strong></p>
-<p><span class="math display">\[d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}\]</span></p>
+<p><span class="math display">d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}</span></p>
 <p><strong>Interpretation:</strong></p>
 <ul>
 <li class="fragment"><strong>d = 0.2:</strong> Small effect</li>
@@ -712,31 +773,74 @@ SSPS4403 Research Methods
 <li class="fragment"><strong>Weak r:</strong> Points widely scattered</li>
 </ul>
 </section>
-<section id="live-jasp-demonstrations" class="slide level2" data-background-color="#1a355e">
-<h2>Live JASP Demonstrations</h2>
-<h3 id="running-hypothesis-tests">Running Hypothesis Tests</h3>
+<section id="live-jasp-demo-2" class="slide level2" data-background-color="#1a355e">
+<h2>Live JASP Demo</h2>
+<h3 id="example-1-independent-samples-t-test">Example 1: Independent Samples t-test</h3>
 <div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
-<p>⏱ 20 minutes</p>
+<p>⏱ 8 minutes</p>
 </div>
-<p><strong>Demonstration 1: Independent Samples t-test</strong></p>
-<ul>
-<li>Research question: Does [categorical var] affect [continuous var]?</li>
+<p><strong>Research question:</strong> Do White and Black respondents differ in education levels?</p>
+<p><strong>Dataset:</strong> <code>gss2014_education_race.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
+<ol type="1">
 <li>T-Tests → Independent Samples T-Test</li>
-<li>Interpret: means, t-statistic, p-value, Cohen’s d</li>
-</ul>
-<p><strong>Demonstration 2: Chi-Square Test</strong></p>
+<li>Dependent Variable: <code>EDUC</code></li>
+<li>Grouping Variable: <code>Race</code></li>
+<li>Check: Descriptives, Effect size (Cohen’s d)</li>
+<li>Plots → Descriptive plots</li>
+<li>Interpret:
 <ul>
-<li>Research question: Are [cat var 1] and [cat var 2] related?</li>
+<li>Group means (White ≈ 14.0 years, Black ≈ 13.0 years)</li>
+<li>t-statistic and p-value (significant?)</li>
+<li>Cohen’s d (effect size)</li>
+</ul></li>
+</ol>
+</section>
+<section id="live-jasp-demo-3" class="slide level2" data-background-color="#1a355e">
+<h2>Live JASP Demo</h2>
+<h3 id="example-2-chi-square-test">Example 2: Chi-Square Test</h3>
+<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
+<p>⏱ 8 minutes</p>
+</div>
+<p><strong>Research question:</strong> Is party affiliation related to union membership?</p>
+<p><strong>Dataset:</strong> <code>gss2014_education_race.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
+<ol type="1">
 <li>Frequencies → Contingency Tables</li>
-<li>Interpret: expected vs observed, χ², p-value</li>
-</ul>
-<p><strong>Demonstration 3: Correlation</strong></p>
+<li>Rows: <code>Party_Label</code></li>
+<li>Columns: <code>Union_Label</code></li>
+<li>Statistics: χ² test</li>
+<li>Cells: Observed counts, Expected counts, Row percentages</li>
+<li>Interpret:
 <ul>
-<li>Research question: How are [cont var 1] and [cont var 2] related?</li>
-<li>Regression → Correlation</li>
-<li>Add scatter plot</li>
-<li>Interpret: r, direction, p-value</li>
-</ul>
+<li>Cross-tabulation patterns</li>
+<li>χ² statistic and p-value</li>
+<li>Are Democrats more likely to be union members?</li>
+</ul></li>
+</ol>
+</section>
+<section id="live-jasp-demo-4" class="slide level2" data-background-color="#1a355e">
+<h2>Live JASP Demo</h2>
+<h3 id="example-3-correlation">Example 3: Correlation</h3>
+<div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
+<p>⏱ 8 minutes</p>
+</div>
+<p><strong>Research question:</strong> Is unemployment rate correlated with support for government assistance?</p>
+<p><strong>Dataset:</strong> <code>govt_assistance.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
+<ol type="1">
+<li>Regression → Correlation Matrix</li>
+<li>Variables: <code>GovtAsst</code> and <code>Unempl</code></li>
+<li>Check: Pearson correlation, Display pairwise (show p-values)</li>
+<li>Plots → Correlation plots (scatter plots)</li>
+<li>Interpret:
+<ul>
+<li>Correlation coefficient r (≈ 0.73)</li>
+<li>Direction (positive)</li>
+<li>Statistical significance (p &lt; 0.001)</li>
+<li>Strength (strong positive correlation)</li>
+</ul></li>
+</ol>
 </section>
 <section id="hands-on-activity-1" class="slide level2" data-background-color="#1a355e">
 <h2>Hands-On Activity</h2>
@@ -775,7 +879,7 @@ SSPS4403 Research Methods
 </section>
 <section id="the-regression-equation" class="slide level2">
 <h2>The Regression Equation</h2>
-<p><span class="math display">\[Y = a + bX + \epsilon\]</span></p>
+<p><span class="math display">Y = a + bX + \epsilon</span></p>
 <ul>
 <li class="fragment"><strong>a (intercept):</strong> Predicted Y when X = 0</li>
 <li class="fragment"><strong>b (slope):</strong> Change in Y for one-unit increase in X
@@ -788,7 +892,7 @@ SSPS4403 Research Methods
 <section id="interpreting-the-slope" class="slide level2">
 <h2>Interpreting the Slope</h2>
 <p><strong>Example:</strong> Unemployment (X) predicting support for government assistance (Y)</p>
-<p><span class="math display">\[\text{Support} = 35.6 + 1.04 \times \text{Unemployment}\]</span></p>
+<p><span class="math display">\text{Support} = 35.6 + 1.04 \times \text{Unemployment}</span></p>
 <ul>
 <li class="fragment"><strong>Slope = 1.04</strong></li>
 <li class="fragment">For every <strong>1 percentage point increase</strong> in unemployment…</li>
@@ -811,7 +915,7 @@ SSPS4403 Research Methods
 <section id="interpreting-the-intercept" class="slide level2">
 <h2>Interpreting the Intercept</h2>
 <p><strong>Same example:</strong></p>
-<p><span class="math display">\[\text{Support} = 35.6 + 1.04 \times \text{Unemployment}\]</span></p>
+<p><span class="math display">\text{Support} = 35.6 + 1.04 \times \text{Unemployment}</span></p>
 <ul>
 <li class="fragment"><strong>Intercept = 35.6</strong></li>
 <li class="fragment">When unemployment = 0%, predicted support = 35.6%</li>
@@ -900,27 +1004,30 @@ SSPS4403 Research Methods
 </ul></li>
 </ul>
 </section>
-<section id="live-jasp-demo-1" class="slide level2" data-background-color="#1a355e">
+<section id="live-jasp-demo-5" class="slide level2" data-background-color="#1a355e">
 <h2>Live JASP Demo</h2>
-<h3 id="running-regression">Running Regression</h3>
+<h3 id="example-simple-linear-regression">Example: Simple Linear Regression</h3>
 <div style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;">
 <p>⏱ 15 minutes</p>
 </div>
-<p><strong>Example:</strong> Does [X] predict [Y]?</p>
-<p><strong>Steps:</strong></p>
+<p><strong>Research question:</strong> Does unemployment rate predict support for government assistance?</p>
+<p><strong>Dataset:</strong> <code>govt_assistance.csv</code></p>
+<p><strong>Steps in JASP:</strong></p>
 <ol type="1">
 <li>Regression → Classical → Linear Regression</li>
-<li>Set dependent variable (Y)</li>
-<li>Set independent variable (X)</li>
-<li>Check: Coefficients, Model fit (R²), Residual plots</li>
-<li>Add: Scatter plot with regression line</li>
+<li>Dependent Variable: <code>GovtAsst</code></li>
+<li>Covariates: <code>Unempl</code></li>
+<li>Statistics: Estimates, Model fit, Descriptives</li>
+<li>Plots: Residuals vs.&nbsp;predicted, Q-Q plot</li>
+<li>Additional: Regression line plot</li>
 </ol>
 <p><strong>Interpret:</strong></p>
 <ul>
-<li>Intercept and slope</li>
-<li>Statistical significance (p-values)</li>
-<li>R²: How much variance explained?</li>
-<li>Visualize: Does line fit well?</li>
+<li><strong>Intercept</strong> (≈ 35.6): Predicted support when unemployment = 0%</li>
+<li><strong>Slope</strong> (≈ 1.04): For each 1% increase in unemployment, support increases by 1.04%</li>
+<li><strong>p-value</strong>: Is slope significantly different from zero?</li>
+<li><strong>R²</strong> (≈ 0.54): Unemployment explains 54% of variance in support</li>
+<li><strong>Assumptions</strong>: Check residual plots for linearity and homoscedasticity</li>
 </ul>
 </section>
 <section id="hands-on-activity-2" class="slide level2" data-background-color="#1a355e">
@@ -957,19 +1064,17 @@ SSPS4403 Research Methods
 <section id="connecting-statistics-to-causality" class="slide level2">
 <h2>Connecting Statistics to Causality</h2>
 <p><strong>Statistical tests help us with Hurdle 3:</strong></p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>What We Can Test</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="what-we-can-test">What We Can Test</h3>
 <ul>
 <li>Is there <strong>covariation</strong>?</li>
 <li>Is it <strong>statistically significant</strong>?</li>
 <li>How <strong>strong</strong> is the relationship?</li>
 <li>What’s the <strong>direction</strong>?</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>What Remains</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="what-remains">What Remains</h3>
 <ul>
 <li><strong>Mechanism</strong> (Hurdle 1)</li>
 <li><strong>Reverse causation</strong> (Hurdle 2)</li>
@@ -978,9 +1083,7 @@ SSPS4403 Research Methods
 <li>Need multivariate methods!</li>
 </ul></li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 </section>
 <section id="the-analysis-progression" class="slide level2">
 <h2>The Analysis Progression</h2>
@@ -1090,10 +1193,9 @@ SSPS4403 Research Methods
 </section>
 <section id="connecting-both-weeks" class="slide level2">
 <h2>Connecting Both Weeks</h2>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Week 03: Foundations</strong></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<h3 id="week-03-foundations">Week 03: Foundations</h3>
 <ul>
 <li>Four causal hurdles</li>
 <li>Research designs</li>
@@ -1101,9 +1203,8 @@ SSPS4403 Research Methods
 <li>Measurement</li>
 <li>JASP basics</li>
 </ul>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p><strong>Week 04: Analysis</strong></p>
+</div><div class="column" style="width:50%;">
+<h3 id="week-04-analysis">Week 04: Analysis</h3>
 <ul>
 <li>Descriptive statistics</li>
 <li>Inference</li>
@@ -1111,9 +1212,7 @@ SSPS4403 Research Methods
 <li>Regression</li>
 <li>JASP applications</li>
 </ul>
-</div>
-</div>
-</div>
+</div></div>
 <p><span style="color:#e64626"><strong>Together: A complete research toolkit!</strong></span></p>
 </section>
 <section id="moving-forward" class="slide level2">
@@ -1223,7 +1322,6 @@ Kellstedt, Paul M., Guy D. Whitten, and Steven A. Tuch. 2022. <em>The <span>Fund
   <script src="week-04_files/libs/revealjs/plugin/notes/notes.js"></script>
   <script src="week-04_files/libs/revealjs/plugin/search/search.js"></script>
   <script src="week-04_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="week-04_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -1259,7 +1357,7 @@ Kellstedt, Paul M., Guy D. Whitten, and Steven A. Tuch. 2022. <em>The <span>Fund
         progress: true,
 
         // Display the page number of the current slide
-        slideNumber: false,
+        slideNumber: 'c/t',
 
         // 'all', 'print', or 'speaker'
         showSlideNumber: 'all',
@@ -1391,33 +1489,53 @@ Kellstedt, Paul M., Guy D. Whitten, and Steven A. Tuch. 2022. <em>The <span>Fund
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
 
-        math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
-          config: 'TeX-AMS_HTML-full',
-          tex2jax: {
-            inlineMath: [['\\(','\\)']],
-            displayMath: [['\\[','\\]']],
-            balanceBraces: true,
-            processEscapes: false,
-            processRefs: true,
-            processEnvironments: true,
-            preview: 'TeX',
-            skipTags: ['script','noscript','style','textarea','pre','code'],
-            ignoreClass: 'tex2jax_ignore',
-            processClass: 'tex2jax_process'
-          },
-        },
-
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
-          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
         ]
       });
     </script>
+    
+    <script>
+      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+      // slide changes (different for each slide format).
+      (function () {
+        // dispatch for htmlwidgets
+        function fireSlideEnter() {
+          const event = window.document.createEvent("Event");
+          event.initEvent("slideenter", true, true);
+          window.document.dispatchEvent(event);
+        }
+
+        function fireSlideChanged(previousSlide, currentSlide) {
+          fireSlideEnter();
+
+          // dispatch for shiny
+          if (window.jQuery) {
+            if (previousSlide) {
+              window.jQuery(previousSlide).trigger("hidden");
+            }
+            if (currentSlide) {
+              window.jQuery(currentSlide).trigger("shown");
+            }
+          }
+        }
+
+        // hookup for slidy
+        if (window.w3c_slidy) {
+          window.w3c_slidy.add_observer(function (slide_num) {
+            // slide_num starts at position 1
+            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+          });
+        }
+
+      })();
+    </script>
+
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")

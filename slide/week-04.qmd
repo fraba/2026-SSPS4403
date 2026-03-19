@@ -1,5 +1,5 @@
 ---
-title: "Week 03: Quantitative Analysis III & IV"
+title: "Week 04: Quantitative Analysis III & IV"
 subtitle: "Descriptive Statistics, Probability, Hypothesis Testing, and Regression"
 author:
   - name: SSPS4403 Research Methods
@@ -62,49 +62,55 @@ Remember from Week 03:
 
 ## Today's Datasets
 
-We'll use real data from your textbook examples:
+**For demonstrations (instructor-led):**
 
-::: {.incremental}
 1. **GSS 2014 - Religion:** Religious affiliation in the US (n=2,521)
 2. **African American Homeownership:** Percentage of homeownership 1985-2014 (n=19)
 3. **GSS 2014 - Education & Politics:** Education, race, party affiliation, union membership (n=602)
 4. **Government Assistance:** State-level support for assistance vs. unemployment (n=21)
-:::
+
+**For hands-on activities (your turn!):**
+
+- **V-Dem v16:** Democracy indicators for countries over time
+- **File:** `V-Dem-v16-12variables.csv`
+- **Codebook:** `V-Dem-v16-12variables-codebook.pdf`
 
 **All data files available on Canvas (Week 4 module)**
-
-::: {.callout-note}
-### Data Source
-Examples and datasets are from Kellstedt, P. M., Whitten, G. D., & Tuch, S. A. (2022). *An R Companion for The Fundamentals of Social Research.* Cambridge: Cambridge University Press.
-:::
 
 ## Dataset Details
 
 :::: {.columns}
 ::: {.column width="50%"}
-### Dataset 1 & 2
+### Demo Datasets (Small)
 **GSS 2014 - Religion**
-- Source: General Social Survey 2014
-- Variables: RELIG (numeric), Religion_Label (text)
-- Used for: Categorical descriptives
+- Variables: RELIG, Religion_Label
+- Use: Categorical descriptives
 
 **African American Homeownership**
-- Source: US Census/HUD 1985-2014
 - Variables: Year, Pct_Own_Home
-- Used for: Continuous descriptives, CIs
+- Use: Continuous descriptives, CIs
+
+**GSS 2014 - Education & Politics**
+- Variables: EDUC, Race, Party_Label, Union_Label
+- Use: t-test, chi-square
+
+**Government Assistance**
+- Variables: GovtAsst (%), Unempl (%)
+- Use: Correlation, regression
 :::
 
 ::: {.column width="50%"}
-### Dataset 3 & 4
-**GSS 2014 - Education & Politics**
-- Source: General Social Survey 2014
-- Variables: EDUC, Race, Party_Label, Union_Label
-- Used for: t-test, chi-square
+### V-Dem Dataset (Hands-On)
+**Key Variables:**
+- v2x_polyarchy: Electoral democracy (0-1)
+- v2x_gender: Women's empowerment (0-1)
+- v2x_freexp: Freedom of expression (0-1)
+- v2mecenefi: Internet censorship (0-4)
+- e_gdp: GDP per capita
+- e_regionpol_6C: World region (1-6)
+- v2exhoshog: Presidential (1) vs. Parliamentary (0)
 
-**Government Assistance**
-- Source: State-level aggregated data
-- Variables: GovtAsst (%), Unempl (%)
-- Used for: Correlation, regression
+**Always refer to codebook for details!**
 :::
 ::::
 
@@ -264,38 +270,33 @@ ggplot(data, aes(x = value, fill = sd_group, color = sd_group)) +
 
 ### Example 1: Categorical Variable - Religion
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 8 minutes
-:::
 
 **Dataset:** `gss2014_religion.csv`
 
 **Steps in JASP:**
 
-1. Open file → Descriptive Statistics → Tables and ✓ Frequency Tables
+1. Open file → Descriptives → Descriptive Statistics → Tables and ✓ Frequency Tables
 2. Move `Religion_Label` to Variables
 3. Check: Display frequency tables
-4. Plots → Distribution plots
+4. Basic Plots and ✓ Distribution plots
 5. Interpret: Which religion is most common? (Mode)
 
 ## Live JASP Demo {background-color="#1a355e"}
 
 ### Example 2: Continuous Variable - Homeownership
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
 
 **Dataset:** `african_american_homeownership.csv`
 
 **Steps in JASP:**
 
-1. Open file → Descriptive Statistics → Descriptive Statistics
+1. Open file → Descriptive → Descriptive Statistics
 2. Move `Pct_Own_Home` to Variables
-3. Check: Mean, Median, SD, Variance, Range, Minimum, Maximum
-4. Plots → Distribution plots (Histogram), Box plots
-5. Interpret:
-   - What's the typical homeownership rate? (Mean ≈ 43.5%)
+3. Check: Mean, Median, SD, Variance, Range, Minimum, Maximum (select under Dispersion)
+4. Basic Plots → Distribution plots (a.k.a. *histogram*)
+5. Customizable Plots → Boxplots
+6. Interpret:
+   - What's the homeownership rate in a *typical* year? (Mean ≈ 43.5%)
    - How much variation? (SD ≈ 4.8%)
    - Any outliers?
 
@@ -303,19 +304,33 @@ ggplot(data, aes(x = value, fill = sd_group, color = sd_group)) +
 
 ### Describing Your Data
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
-:::
+**Dataset:** `V-Dem-v16-12variables.csv` (refer to codebook)
 
 **In pairs:**
 
-1. Choose **3-4 key variables** from the dataset
-2. Generate complete descriptive statistics
-3. Create **2+ visualizations**
-4. Write **2-3 sentences** describing each variable
-5. Identify any **outliers** or **data quality concerns**
+1. Pick **3-4 variables** from V-Dem dataset
+2. For **continuous variables** (v2x_polyarchy, v2x_gender, e_gdp): descriptives + distribution plots
+3. For **categorical variables** (e_regionpol_6C, v2exhoshog): frequency tables + categorical plots
+4. Discuss findings
 
-**Complete the worksheet provided**
+**Suggested variables:** v2x_polyarchy, v2x_gender, e_gdp, e_regionpol_6C
+
+- Refer to the codebook for the variable description. 
+
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 15,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
 
 # Probability & Inference {background-color="#e64626"}
 
@@ -422,18 +437,15 @@ Wider CI = More uncertainty; Narrower CI = More precision
 
 ### Computing Confidence Intervals
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 10 minutes
-:::
-
 **Dataset:** `african_american_homeownership.csv`
 
 **Steps in JASP:**
 
-1. Descriptive Statistics → Descriptive Statistics
+1. Descriptive → Descriptive Statistics
 2. Move `Pct_Own_Home` to Variables
-3. Statistics: Check "Mean" and "95% Confidence Interval"
-4. Observe output
+3. Statistics: Check "Mean" (under "Central tendency") and "Confidence interval for the arithmetic mean" (under "Dispersion")
+4. Plot: Select "Interval plots" in "Basic Plots"
+5. Observe output
 
 **Interpretation practice:**
 
@@ -462,7 +474,7 @@ Wider CI = More uncertainty; Narrower CI = More precision
 
 ::: {.incremental}
 - **p < 0.05:** "Statistically significant" (conventional threshold)
-- **p = 0.03:** Only 3% chance of these results if no real relationship
+- **p = 0.03:** Only 3% chance of observing these results if no real relationship
 - **p = 0.40:** 40% chance - quite possible under null hypothesis
 :::
 
@@ -578,7 +590,7 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 - **p-value:** Is correlation significantly different from 0?
 :::
 
-## Visualizing Relationships
+## Visualising Relationships
 
 **Scatter plots** show correlation visually:
 
@@ -590,13 +602,90 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 - **Weak r:** Points widely scattered
 :::
 
+---
+
+```{r}
+#| echo: false
+#| fig-width: 12
+#| fig-height: 8
+library(ggplot2)
+library(dplyr)
+library(patchwork)
+
+set.seed(123)
+n <- 100
+
+# Create different correlation patterns
+data_strong_pos <- data.frame(
+  x = rnorm(n),
+  y = rnorm(n)
+) %>%
+  mutate(y = 0.9 * x + 0.3 * y)
+
+data_weak_pos <- data.frame(
+  x = rnorm(n),
+  y = rnorm(n)
+) %>%
+  mutate(y = 0.3 * x + 0.9 * y)
+
+data_strong_neg <- data.frame(
+  x = rnorm(n),
+  y = rnorm(n)
+) %>%
+  mutate(y = -0.9 * x + 0.3 * y)
+
+data_no_corr <- data.frame(
+  x = rnorm(n),
+  y = rnorm(n)
+)
+
+# Calculate correlations
+r1 <- round(cor(data_strong_pos$x, data_strong_pos$y), 2)
+r2 <- round(cor(data_weak_pos$x, data_weak_pos$y), 2)
+r3 <- round(cor(data_strong_neg$x, data_strong_neg$y), 2)
+r4 <- round(cor(data_no_corr$x, data_no_corr$y), 2)
+
+# Create plots
+p1 <- ggplot(data_strong_pos, aes(x = x, y = y)) +
+  geom_point(color = "#e64626", size = 2, alpha = 0.6) +
+  geom_smooth(method = "lm", se = FALSE, color = "#1a355e", linewidth = 1.5) +
+  labs(title = paste0("Strong Positive (r = ", r1, ")"),
+       x = "X", y = "Y") +
+  theme_minimal(base_size = 14) +
+  theme(plot.title = element_text(face = "bold", hjust = 0.5))
+
+p2 <- ggplot(data_weak_pos, aes(x = x, y = y)) +
+  geom_point(color = "#e64626", size = 2, alpha = 0.6) +
+  geom_smooth(method = "lm", se = FALSE, color = "#1a355e", linewidth = 1.5) +
+  labs(title = paste0("Weak Positive (r = ", r2, ")"),
+       x = "X", y = "Y") +
+  theme_minimal(base_size = 14) +
+  theme(plot.title = element_text(face = "bold", hjust = 0.5))
+
+p3 <- ggplot(data_strong_neg, aes(x = x, y = y)) +
+  geom_point(color = "#e64626", size = 2, alpha = 0.6) +
+  geom_smooth(method = "lm", se = FALSE, color = "#1a355e", linewidth = 1.5) +
+  labs(title = paste0("Strong Negative (r = ", r3, ")"),
+       x = "X", y = "Y") +
+  theme_minimal(base_size = 14) +
+  theme(plot.title = element_text(face = "bold", hjust = 0.5))
+
+p4 <- ggplot(data_no_corr, aes(x = x, y = y)) +
+  geom_point(color = "#e64626", size = 2, alpha = 0.6) +
+  geom_smooth(method = "lm", se = FALSE, color = "#1a355e", linewidth = 1.5) +
+  labs(title = paste0("No Correlation (r ≈ ", r4, ")"),
+       x = "X", y = "Y") +
+  theme_minimal(base_size = 14) +
+  theme(plot.title = element_text(face = "bold", hjust = 0.5))
+
+# Combine plots
+(p1 | p2) / (p3 | p4)
+```
+
 ## Live JASP Demo {background-color="#1a355e"}
 
 ### Example 1: Independent Samples t-test
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 8 minutes
-:::
 
 **Research question:** Do White and Black respondents differ in education levels?
 
@@ -618,9 +707,6 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 
 ### Example 2: Chi-Square Test
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 8 minutes
-:::
 
 **Research question:** Is party affiliation related to union membership?
 
@@ -642,9 +728,6 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 
 ### Example 3: Correlation
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 8 minutes
-:::
 
 **Research question:** Is unemployment rate correlated with support for government assistance?
 
@@ -654,33 +737,43 @@ $$d = \frac{\bar{y}_1 - \bar{y}_2}{SD_{pooled}}$$
 
 1. Regression → Correlation Matrix
 2. Variables: `GovtAsst` and `Unempl`
-3. Check: Pearson correlation, Display pairwise (show p-values)
+3. Check: Pearson's r, Display pairwise and report significance (show p-values)
 4. Plots → Correlation plots (scatter plots)
 5. Interpret:
-   - Correlation coefficient r (≈ 0.73)
+   - Correlation coefficient r (≈ 0.389)
    - Direction (positive)
-   - Statistical significance (p < 0.001)
-   - Strength (strong positive correlation)
+   - Statistical significance (p < 0.082, not significant)
+   - Strength (weak correlation)
 
 ## Hands-On Activity {background-color="#1a355e"}
 
 ### Your Hypothesis Test
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
-:::
 
-**In pairs:**
+**Dataset:** `V-Dem-v16-12variables.csv` (refer to codebook)
 
-1. Formulate a **research question** about a relationship
-2. Identify **which test** is appropriate
-3. **Run the test** in JASP
-4. **Interpret results:**
-   - Is relationship statistically significant? (p-value)
-   - What is the effect size?
-   - What does it mean substantively?
+**Choose ONE exercise:**
 
-**Complete worksheet provided**
+- **Option A - T-Test:** Presidential vs. parliamentary systems on democracy (v2x_polyarchy ~ v2exhoshog)
+- **Option B - Correlation:** Internet censorship & freedom of expression (v2mecenefi & v2clacfree)
+- **Option C - ANOVA:** Women's empowerment by region (v2x_gender ~ e_regionpol_6C)
+
+**Interpret:** p-value, effect size, substantive meaning
+
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 15,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
 
 # Regression Analysis {background-color="#e64626"}
 
@@ -804,13 +897,9 @@ Regression shows **covariation** (hurdle 3), not causation!
   - Need **multiple regression** (Chapter 11)
 :::
 
-## Live JASP Demo {background-color="#1a355e"}
+## Live JASP Demo /1 {background-color="#1a355e"}
 
 ### Example: Simple Linear Regression
-
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 15 minutes
-:::
 
 **Research question:** Does unemployment rate predict support for government assistance?
 
@@ -825,37 +914,66 @@ Regression shows **covariation** (hurdle 3), not causation!
 5. Plots: Residuals vs. predicted, Q-Q plot
 6. Additional: Regression line plot
 
+---
+
+## Live JASP Demo /2 {background-color="#1a355e"}
+
 **Interpret:**
 
-- **Intercept** (≈ 35.6): Predicted support when unemployment = 0%
-- **Slope** (≈ 1.04): For each 1% increase in unemployment, support increases by 1.04%
+- **Intercept** (≈ 11): Predicted support when unemployment = 0%
+- **Slope** (≈ 1.035): For each 1% increase in unemployment, support increases by 1.035%
 - **p-value**: Is slope significantly different from zero?
-- **R²** (≈ 0.54): Unemployment explains 54% of variance in support
+- **R²** (≈ 0.151): Unemployment explains ≈15% of variance in support
 - **Assumptions**: Check residual plots for linearity and homoscedasticity
 
 ## Hands-On Activity {background-color="#1a355e"}
 
 ### Your Regression Analysis
 
-::: {style="position: absolute; top: 10px; right: 10px; font-size: 2em; color: #e64626; font-weight: bold;"}
-⏱ 20 minutes
-:::
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 15,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
 
-**In pairs:**
+**Dataset:** `V-Dem-v16-12variables.csv` (refer to codebook)
 
-1. Formulate a **research question** (think causally!)
-2. Identify **dependent and independent variables**
-3. **Run regression** in JASP
-4. Create **scatter plot with line**
-5. **Interpret:**
-   - Slope: direction, magnitude, significance
-   - R²: variance explained
-   - Practical meaning
-6. **Critical reflection:**
-   - What causal hurdles remain unaddressed?
-   - What confounders might exist?
+**Research Question:** What does predict democratic quality?
 
-**Use structured worksheet**
+- **DV:** v2x_polyarchy (Electoral democracy index)
+- **IV:** ???
+
+**Tasks:**
+
+0. Identify a variable that could explain and predict democratic quality
+1. Run regression in JASP
+2. Interpret slope, R², p-value
+3. **Critical reflection on causal hurdles:**
+   - Mechanism? Reverse causation? Confounders?
+   
+```{r}
+#| echo: false
+library(countdown)
+countdown(
+  minutes = 20,
+  color_background = "#003366",
+  color_text = "#FFD100",
+  color_running_background = "#003366",
+  color_running_text = "#FFD100",
+  color_finished_background = "#FF0000",
+  color_finished_text = "white",
+  font_size = "3em"
+)
+```
 
 # Integration & Application {background-color="#e64626"}
 
@@ -996,7 +1114,7 @@ Regression shows **covariation** (hurdle 3), not causation!
 2. **Think causally** - always consider the four hurdles
 3. **Read critically** - evaluate claims in published research
 4. **Apply to your projects** - what analyses do you need?
-5. **Learn more:** Multiple regression, advanced methods (later in course)
+5. **Learn more:** Multiple regression, advanced methods
 :::
 
 ## Resources for Continued Learning
@@ -1025,6 +1143,7 @@ Regression shows **covariation** (hurdle 3), not causation!
 ::: {.callout-tip}
 ### The Goal
 Not to become statisticians, but to be **informed researchers** who can:
+
 - Design good studies
 - Analyze data appropriately
 - Interpret results critically
@@ -1045,20 +1164,6 @@ Not to become statisticians, but to be **informed researchers** who can:
 **Think-pair-share:** Discuss with your neighbor, then share with class
 
 # Thanks! {background-color="#424242"}
-
-## See you next week!
-
-**Today's key message:**
-
-> [Statistics are powerful tools for understanding the social world—use them wisely, critically, and always in service of answering meaningful research questions.]{style="color:#e64626"}
-
-**Keep practicing with JASP!**
-
-**Resources:**
-
-- @kellstedt_Fundamentals_2022 [Chapters 7-10]
-- JASP: jasp-stats.org
-- Office hours for individual support
 
 ## References
 

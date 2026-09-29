@@ -1,0 +1,2625 @@
+Evaluating Causal Relationships
+Modern sociology fundamentally revolves around establishing whether
+there are causal relationships between important concepts. This is rarely
+straightforward, however, and serves as the basis for almost all scientific
+controversies. How do we know, for example, if intergroup contact causes
+racial tolerance, or if racial tolerance causes intergroup contact (in the
+sense that tolerant people seek out contact with racial others), or both, or
+neither? To speak more generally, if we wish to evaluate whether or not
+some X causes some Y, we need to cross four causal hurdles: (1) Is there
+a credible causal mechanism that connects X to Y? (2) Can we eliminate
+the possibility that Y causes X? (3) Is there covariation between X and Y?
+(4) Have we controlled for all confounding variables Z that might make the
+association between X and Y spurious? Many people make the mistake that
+crossing just the third causal hurdle - observing that X and Y covary -— is
+tantamount to crossing all four. In short, finding a relationship is not the
+same as finding a causal relationship, and causality is what we care about
+as social scientists.
+I would rather discover one causal law than be King of Persia
+—Democritus (quoted in Pearl, 2000)
+] CAUSALITY AND EVERYDAY LANGUAGE
+Like that of most sciences, the discipline of sociology fundamentally
+revolves around evaluating causal claims. Our theories — which may be
+right or may be wrong - typically specify that some independent variable
+causes some dependent variable. We then endeavor to find appropriate
+empirical evidence to evaluate the degree to which this theory is or is
+not supported. But how do we go about evaluating causal claims? In
+3.1 Causality and Everyday Language
+this chapter and the next, we discuss some principles for doing this. We
+focus in this chapter on the logic of causality and on several criteria for
+establishing with some confidence the degree to which a causal connection
+exists between two variables. Then, in Chapter 4, we discuss various ways
+to design research that help us to investigate causal claims. As we pursue
+answers to questions about causal relationships, keep our “rules of the
+road” from Chapter 1 in your mind, in particular the admonition to
+consider only empirical evidence along the way.
+It is important to recognize a distinction between the nature of most
+scientific theories and the way the world seems to be ordered. Most of our
+theories are limited to descriptions of relationships between a single cause
+(the independent variable) and a single effect (the dependent variable). Such
+theories, in this sense, are very simplistic representations of reality, and
+necessarily so. In fact, as we noted at the end of Chapter 1, theories of this
+sort are laudable in one respect: They are parsimonious, the equivalent of
+bite-sized, digestible pieces of information. We cannot emphasize strongly
+enough that almost all of our theories about social and political phenomena
+are bivariate — that is, involving just two variables.
+But social reality is mot bivariate; it is multivariate, in the sense that
+any interesting dependent variable is caused by more than one factor.
+(“Multivariate” simply means “many variables,” by which we mean
+involving more than two variables.) So although our theories describe the
+proposed relationship between some cause and some effect, we always have
+to keep in the forefront of our minds that the phenomenon we are trying to
+explain surely has many other possible causes. And when it comes time to
+design research to test our theoretical ideas —- which is the topic of Chapter
+4 — we have to try to account for, or “control for,” those other causes.
+If we don’t, then our causal inferences about whether our pet theory is
+right - whether X causes Y — may very well be wrong.! In this chapter
+we lay out some practical principles for evaluating whether or not, indeed,
+some X does cause Y. You also can apply these criteria when evaluating the
+causal claims made by others — be they a journalist, a candidate for office,
+a sociologist, a fellow classmate, a friend, or just about anyone else.
+Nearly everyone, nearly every day, uses the language of causality -
+some of the time formally, but far more often in a very informal manner.
+Whenever we speak of how some event changes the course of subsequent
+events, we invoke causal reasoning. Even the word “because” implies that a
+1 Throughout this book, in the text as well as in the figures, we will use arrows as a
+shorthand for “causality.” For example, the text “X — Y” should be read as “X causes
+Y.” Oftentimes, especially in figures, these arrows will have question marks over them,
+indicating that the existence of a causal connection between the concepts is uncertain.
+3 Evaluating Causal Relationships
+causal process is in operation.” Yet, despite the ubiquitous use of the words
+“because,” “affects,” “impacts,” “causes,” and “causality,” the meanings
+of these words are not exactly clear. Philosophers of science have long had
+vigorous debates over competing formulations of “causality. if:
+Although our goal here is not to wade too deeply into these debates,
+there is one feature of the discussions about causality that deserves brief
+mention. Most of the philosophy of science debates originate from the
+world of the physical sciences. The notions of causality that come to mind
+in these disciplines mostly involve deterministic relationships — that is,
+relationships such that if some cause occurs, then the effect will occur with
+certainty. In contrast, though, the world of human interactions consists
+of probabilistic relationships — such that increases in X are associated
+with increases (or decreases) in the probability of Y occurring, but those
+probabilities are not certainties. Whereas physical laws like Newton’s laws
+of motion are deterministic — think of the law of gravity here — the
+social sciences (including sociology) more closely resemble probabilistic
+causation like that in Darwin’s theory of natural selection, in which random
+mutations make an organism more or less fit to survive and reproduce.*
+What does it mean to say that, in social science, our conceptions of
+causality must be probabilistic in nature? When we theorize, for example,
+that an individual’s level of wealth causes her opinions on optimal tax
+policy, we do not at all mean that every wealthy person will want lower
+taxes, and every poor person will prefer higher taxes. Consider what would
+happen if we found a single rich person who favors high taxes or a single
+poor person who favors low taxes. (Perhaps you are, or know, such a
+person.) One case alone does not decrease our confidence in the theory.
+In this sense, the relationship is probabilistic, not deterministic. Instead
+of saying deterministically that “wealthy people will prefer lower taxes,
+and poorer people will prefer higher taxes,” we say, probabilistically, that
+“wealthy people are more likely to prefer lower taxes, whereas poorer
+individuals are more likely to prefer higher taxes.”
+Take another example: Scholars of international conflict have noticed
+that there is a statistical relationship between the type of regime a country
+has and the likelihood of that country going to war. To be more precise, in
+* This use of terms was brought to our attention by Brady (2002).
+> You can find an excellent account of the vigor of these debates in a 2003 book by
+David Edmonds and John Eidinow titled Wittgenstein’s Poker: The Story of a Ten-Minute
+Argument Between Two Great Philosophers.
+4 Nevertheless, in reviewing three prominent attempts within the philosophy of science to
+elaborate on the probabilistic nature of causality, the philosopher Wesley Salmon (1993,
+p. 137) notes that “In the vast philosophical literature on causality [probabilistic notions of
+causality] are largely ignored.” We borrow the helpful comparison of probabilistic social
+science to Darwinian natural selection from Brady (2004).
+3.2 Four Hurdles along the Route to Relationships 49
+a series of studies widely referred to as the “democratic peace” literature,
+many researchers have noticed that wars are much less likely to break out
+between two regimes that are democracies than pairs of countries where
+at least one is a nondemocracy. To be perfectly clear, the literature does
+not suggest that democracies do not engage in warfare at all, but that
+democracies don’t fight other democracies. A variety of mechanisms have
+been suggested to explain this correlation, but the point here is that, if two
+democracies start a war with one another next year, it would be a mistake
+to discard the theory. A deterministic theory would say that “democracies
+don’t go to war with one another,” but a more sensible probabilistic theory
+would say that “democracies are highly unlikely to go to war with one
+another.”
+In sociology there will always be exceptions because’ human beings
+are not deterministic robots whose behaviors always conform to lawlike
+statements. In other sciences in which the subjects of study do not have
+free will, it may make more sense to speak of laws that describe behavior.
+Consider the study of planetary orbits, in which scientists can precisely
+predict the movement of celestial bodies hundreds of years in advance. The
+social world, in contrast, is extremely difficult to predict. As a result, most
+of the time we are happy to be able to make statements about probabilistic
+causal relationships.
+What all of this boils down to is that the entire notion of what it
+means for something “to cause” something else is far from a settled matter.
+In the face of this, should social scientists abandon the search for causal
+connections? Not at all. What it means is that we should proceed cautiously
+and with an open mind, rather than in some exceedingly rigid fashion.
+, FOUR HURDLES ALONG THE ROUTE TO ESTABLISHING
+CAUSAL RELATIONSHIPS
+If we wish to investigate whether some independent variable, which we
+will call X, “causes” some dependent variable, which we will call Y, what
+procedures must we follow before we can express our degree of confidence
+that a causal relationship does or does not exist? Finding some sort of
+covariation (or, equivalently, correlation) between X and Y is not sufficient
+for such a conclusion.
+We encourage you to bear in mind that establishing causal relationships
+between variables is not at all akin to hunting for DNA evidence
+like some episode from a television crime drama. Social reality does not
+lend itself to such simple, cut-and-dried answers. In light of the preceding
+discussion about the nature of causality itself, consider what follows to
+3 Evaluating Causal Relationships
+be guidelines as to what constitutes “best practice” in sociology. With any
+theory about a causal relationship between X and Y, we should carefully
+consider the answers to the following four questions:
+1. Is there a credible causal mechanism that connects X to Y?
+2. Can we rule out the possibility that Y could cause X?
+3. Is there covariation between X and Y?
+4, Have we controlled for all confounding variables Z that might make the
+association between X and Y spurious?°
+First, we must consider whether it is plausible to claim that X could
+cause Y. In effect, this hurdle represents an effort to answer the “how”
+and “why” questions about causal relationships. To do this, we need to go
+through a thought exercise in which we evaluate the mechanics of how X
+would cause Y. What is the process or mechanism that, logically speaking,
+suggests that X might be a cause of Y? In other words, what is it specifically
+about having more (or less) of X that will in all probability lead to more
+(or less) of Y? The more outlandish these mechanics would have to be, the
+less confident we are that our theory has cleared this first hurdle. Failure to
+clear this first hurdle is a very serious matter, the result being that either our
+theory needs to be thrown out altogether, or we need to revise it after some
+careful rethinking of the underlying mechanisms through which it works.
+It is worth proceeding to the second question only once we have a © “yes”
+answer to this question.
+Second, and perhaps with greater difficulty, we must ask whether it
+is possible (or even likely) that Y might cause X. As you will learn from
+the discussion of the various strategies for assessing causal connections in
+Chapter 4, this poses thorny problems for some forms of social science
+research, but is less problematic for others. Occasionally, this causal hurdle
+can be crossed logically. For example, when considering whether a person’s
+gender (X) causes him or her to have particular attitudes about abortion
+policy (Y), it is a rock-solid certainty that the reverse-causal scenario can
+be dismissed: A person’s attitudes about abortion do not “cause” them to
+have a particular gender identity. If our theory does not clear this particular
+hurdle, the race is not lost. Under these circumstances, we should proceed
+to the next question, while keeping in mind the possibility that our causal
+arrow might be reversed.
+Throughout our consideration of the first two causal hurdles, we were
+concerned with only two variables, X and Y. The third causal hurdle can
+> A “confounding variable” is simply a variable that is correlated with both the independent
+and dependent variables and which somehow alters the relationship between those two
+variables. “Spurious” means “not what it appears to be” or “coincidental” or “false.”
+3.2.1
+3.2 Four Hurdles along the Route to Relationships 54
+involve a third variable Z, and the fourth hurdle always does. Often it is
+the case that there are several Z variables.
+For the third causal hurdle, we must consider whether X and Y covary
+(or, equivalently, whether they are correlated or associated). Generally
+speaking, for X to cause Y, there must be some form of measurable
+association between X and Y, such as “more of X is associated with more
+of Y,” or “more of X is associated with less of Y.” Demonstrating a simple
+bivariate connection between two variables is a relatively straightforward
+matter, and we will cover various methods for doing so in Chapters 9
+and 10. Of course, you may be familiar with the dictum “Correlation does
+not prove causality,” and we wholeheartedly agree. It is worth noting,
+though, that correlation is normally an essential component of causality.
+But be careful. It is possible for a causal relationship to exist between X
+and Y even if there is no bivariate association between X and Y. Thus,
+even if we fail to clear this hurdle, we should not throw out our causal
+claim entirely. Instead, we should consider the possibility that there exists
+some confounding variable Z that we need to “control for” before we see
+a relationship between X and Y. In such a case we say that Z “suppressed”
+the relationship between X and Y. Thus, whether or not we find a bivariate
+relationship between X and Y, we should proceed to our fourth and final
+hurdle.
+Fourth, in establishing causal connections between X and Y, we must
+face up to the reality that, as we noted at the outset of this chapter, we live in
+a world in which most of the interesting dependent variables are caused by
+more than one — often many more than one — independent variable. What
+problems does this pose for social science? It means that, when trying to
+establish whether a particular X causes a particular Y, we need to “control
+for” the effects of other causes of Y (and we call those other effects Z). If
+we fail to control for the effects of Z, we are quite likely to misunderstand
+the relationship between X and Y and make the wrong inference about
+whether X causes Y. This is the most serious mistake a social scientist can
+make. If we find that X and Y are correlated, but that, when we control
+for the effects of Z on both X and Y, the association between X and Y
+disappears, then the relationship between X and Y is said to be spurious.
+Putting It All Together —- Adding Up the Answers to Our Four
+Questions
+As we have just seen, the process for evaluating a theoretical claim that X
+causes Y is complicated. Taken one at a time, each of the four questions
+in the introduction to this section can be difficult to answer with great
+clarity. But the challenge of evaluating a claim that X causes Y involves
+3.2.2
+3 Evaluating Causal Relationships
+summing the answers to all four of these questions to determine our overall
+confidence about whether X causes Y. To understand this, think about the
+analogy that we have been using by calling these questions “hurdles.” In
+track events that feature hurdles, runners must do their best to try to clear
+each hurdle as they make their way toward the finish line. Occasionally
+even the most experienced hurdler will knock over a hurdle. Although this
+slows them down and diminishes their chances of winning the race, all is
+not lost. If we think about putting a theory through the four hurdles posed
+by the preceding questions, there is no doubt our confidence will be greatest
+when we are able to answer all four questions the right way (“yes,” “yes,”
+“yes,” “yes”) and without reservation. As we described in the introduction
+to this section, failure to clear the first hurdle should make us stop and
+rethink our theory. This is also the case if we find our relationship to
+be spurious. For the second and third hurdles, however, failure to clear
+them completely does not mean that we should discard the causal claim in
+question. Figure 3.1 provides a summary of this process. In the subsections
+that follow, we will go through the process described in Figure 3.1 with a
+series of examples.
+As we go through this process of answering the four questions, we
+will keep a causal hurdles scorecard as a shorthand for summarizing the
+answers to these four questions in square brackets. For now, we will limit
+our answers to “y” for “yes,” > 66 “nz” for “no,” ? and “m” for “maybe.” If a
+theory has cleared all four hurdles, the scorecard would read [y y y y] and
+the causal claim behind it would be strongly supported. As we described
+above, these hurdles are not all the same in terms of their impact on our
+assessments of causality. So, for instance, a causal claim for which the scorecard
+reads [” y y y] could be thrown out instantly. But, a claim for which it
+reads [y ” y y] would have a reasonable level of evidence in its favor.
+Identifying Causal Claims Is an Essential Thinking Skill
+We want to emphasize that the logic just presented does not apply merely
+to sociological research examples. Whenever you see a story in the news,
+or hear a speech by a candidate for public office, or, yes, read a research
+article in a sociology class, it is almost always the case that some form of
+causal claim is embedded in the story, speech, or article. Sometimes those
+causal claims are explicit - indented and italicized so that you just can’t miss
+them. Quite often, though, they are harder to spot, and most of the time
+not because the speaker or writer is trying to confuse you. What we want to
+emphasize is that spotting and identifying causal claims is a thinking skill.
+It does not come naturally to most people, but it can be practiced.
+3.2 Four Hurdles along the Route to Relationships
+1. Is there a credible causal
+mechanism that connects X to Y?
+Yes oe
+2. Can we eliminate Stop and reformulate your
+the possibility that Y theory until the answer is
+causes X?
+3. Is there covariation Proceed with
+between X and Y? caution to hurdle 3.
+Yes No
+4. Have we controlled for all
+confounding variables Z that
+Think about confounding
+variables before moving
+might make the association to hurdle 4.
+between X and Y spurious?
+Maybe No
+Yes
+Control for
+Proceed with confounding Stop and reformulate
+confidence and variables until your your causal
+summarize your answer is "yes" or explanation.
+findings. "no."
+Figure 3.1 The path to evaluating a causal relationship
+In our daily lives, we are often presented with causal claims by
+people trying to persuade us to adopt their point of view. Advocacy
+and attempts at persuasion, of course, are healthy features of a vibrant
+democracy. The health of public debate, though, will be further enhanced
+when citizens actively scrutinize the claims with which they are presented.
+Take, for example, debates in the media about the merits of private school
+choice programs, which have been implemented in several school districts.
+Among the arguments in favor of such programs is that the programs will
+improve student performance on standardized tests. Media reports about
+the successes and failures of programs like this are quite common. For
+example, an article in the Washington Post discusses a study that makes
+the argument that:
+3 Evaluating Causal Relationships
+African American students in the District [of Columbia] and two other
+cities have moved ahead of their public school classmates since they
+transferred to private schools with the help of vouchers, according to
+a new study.... The study showed that those moving to private schools
+scored 6 percentile points higher than those who stayed in public schools
+in New York City, Dayton, Ohio, and the District. The effect was biggest
+in the District, where students with vouchers moved 9 percentile points
+ahead of public school peers.® .
+Notice the causal claim here, which is: Participation (or not) in
+the school choice program (X) causes a child’s test scores (Y) to vary.
+Often, the reader is presented with a bar chart of some sort in support
+of the argument. The reader is encouraged to think, sometimes subtly,
+that the differing heights of the bars, representing different average test
+scores for school choice children and public school children, mean that the
+program caused the school choice children to earn higher scores. When we
+take such information in, we might take that nugget of evidence and be
+tempted to jump to the conclusion that a causal relationship exists. The
+key lesson here is that this is a premature conclusion.
+Let’s be clear: School choice programs may indeed cause students to
+do better on standardized tests. Our objective here is not to wade into
+that debate, but rather to sensitize you to the thinking skills required to
+evaluate the causal claim made in public by advocates such as those who
+support or oppose school choice programs. Evidence that students in school
+choice programs score higher on tests than do public school students is one
+piece of the causal puzzle —- namely, it satisfies crossing hurdle 3 above, that
+there is covariation between X and Y. At this point in our evaluation, our
+scorecard reads [?? y ?]. And thus, before we conclude that school choice
+does (or does not) cause student performance, we need to subject that claim
+to all four of the causal hurdles, not just the third one.
+So let’s apply all four causal hurdles to the question at hand. First, is
+there a mechanism that we can use to explain how and why attending a
+particular type of school — public or a voucher-sponsored private school —
+might affect a student’s test scores? Certainly. Many private schools that
+participate in voucher programs have smaller class sizes (among other
+benefits), and smaller class sizes can translate to more learning and higher
+test scores. The answer to the first question is “yes” [y ? y 2]. Second,
+is it possible that the causal arrow might be reversed — that is, can we
+rule out the possibility that test scores cause a person to participate or
+not participate in a school choice program? Since the test scores occur
+° Mathews, Jay. 2000. “Scores Improve for D.C. Pupils With Vouchers.” Washington Post,
+August 28. Page Al.
+3.2 Four Hurdles along the Route to Relationships 55
+months or even years after the person chooses a school to attend, this is
+not possible. The answer to the second question is “yes” [y y y 2]. Third,
+is there a correlation between participation in the program and test scores?
+The article quoted above just noted that, in the three cities considered,
+there is — voucher school students scored higher on standardized tests
+than their public school peers. The answer to the third question is “yes”
+[yyy ?]. Finally, have we controlled for all confounding variables that
+might make the association between participation in the program and test
+scores spurious? Remember, a potentially confounding variable is simply
+a variable that is related to the independent variable and is also a cause
+of the dependent variable. So, can we think of something that is both
+related to the type of school a child attends and is also a likely cause
+of that child’s test scores? Sure. The variable “parental involvement” is
+a natural candidate to be a Z variable in this instance. Some children have
+highly involved parents — parents who read to their children, help them with
+homework, and take an active role in their education — while other children
+have parents who are much less involved. Highly involved parents are more
+likely than their uninvolved counterparts to learn about the existence of
+school choice programs in their cities, and are more likely to apply for such
+programs. (So Z is almost surely related to X.) And highly involved parents
+are more likely to create high expectations among their children, and to
+instill in their children a sense that achievement in school is important,
+all of which probably translates into having children who score better on
+standardized tests. (So Z is likely to be a cause of Y.) The key question then
+becomes: Did the study in question manage to control for those effects?
+We're a little ahead of the game here, because we haven’t yet talked
+about the methods that researchers employ to control for the effects of
+potentially confounding variables. (That task comes in Chapter 4.) But we
+hope you can see why controlling for the effects of parental involvement
+is so key in this particular situation (and in general): If our comparison
+of school choice children and public school children basically amounts to
+a comparison between the children of highly motivated parents and the
+children of poorly motivated parents, then it becomes very problematic to
+conclude that the difference between the groups’ test scores was caused
+by the program. Without a control for parental involvement (Z), in other
+words, the relationship between school type (X) and test scores (Y) might
+be spurious. So, until we see evidence that this important Z has been
+controlled for, our scorecard for this causal claim is [y y y n] and we should
+be highly suspicious of the study’s findings. More informally, without such
+a control, the comparison between those sets of test scores is an unfair one,
+because the groups would be so different in the first place. As it happens,
+the article from the Washington Post that we mentioned did include a
+3.2.3
+3 Evaluating Causal Relationships
+control for parental involvement, because the students were chosen for the
+program by a random lottery. We’ll wait until Chapter 4 to describe exactly
+why this makes such a big difference, but it does.
+The same process can be applied to a wide variety of causal claims
+and questions that we encounter in our daily lives. Does drinking red wine
+cause a reduction in heart disease? Does psychotherapy help people with
+emotional and relational problems? Do increases in government spending
+spur or retard economic growth? In each of these and many other examples,
+we might be tempted to observe a correlation between two variables and
+conclude that the relationship is causal. It is important for us to resist that
+temptation, and subject each of these claims to the more rigorous criteria
+that we are suggesting here. If we think about such evidence on its own in
+terms of our causal hurdles scorecard, what we have is [? ? y ?]. This is a
+reasonable start to the evaluation of a causal claim, but a pretty poor place
+to stop and draw definitive conclusions. Thinking in terms of the hurdles
+depicted in the scorecard, whenever someone presents us with a causal
+claim but fails to address each of the hurdles, we will naturally ask further
+questions and, when we do that, we will be much smarter consumers of
+information in our everyday lives.
+An important part of taking a scientific approach to the study of
+society is that we turn the same skeptical logic loose on scholarly claims
+about causal relationships. Before we can evaluate a causal theory, we
+need to consider how well the available evidence answers each of the four
+questions about X, Y, and Z. Once we have answered each of these four
+questions, one at a time, we then think about the overall level of confidence
+that we have in the claim that X causes Y.
+What Are the Consequences of Failing to Control for Other
+Possible Causes?
+When it comes to any causal claim, as we have just noted, the fourth
+causal hurdle often trips us up, and not just for evaluating stories in the
+news media. This is true for scrutinizing scientific research as well. In
+fact, a substantial portion of disagreements between scholars boils down to
+this fourth causal hurdle. When one scholar is evaluating another’s work,
+perhaps the most frequent objection is that the researcher “failed to control
+for” some potentially important cause of the dependent variable.
+What happens when we fail to control for some plausible other cause
+of our dependent variable of interest? Quite simply, it means that we have
+failed to cross our fourth causal hurdle. So long as a reasonable case can
+be made that some uncontrolled-for Z might be related to both X and Y,
+we cannot conclude with full confidence that X indeed causes Y. Because
+3.3.1
+3.3 Why Is Studying Causality So Important?
+the main goal of science is to establish whether causal connections between
+variables exist, then failing to control for other causes of Y is a potentially
+serious problem.
+One of the themes of this book is that statistical analysis should
+not be disconnected from issues of research design — such as controlling
+for as many causes of the dependent variable as possible. When we
+discuss multiple regression (in Chapter 11), which is the most common
+statistical technique that sociologists use in their research, the entire
+point of that chapter is to learn how to control for other possible
+causes of the dependent variable. We will see that failures of research
+design, such as failing to control for all relevant causes of the dependent
+variable, have statistical implications, and the implications are always
+bad. Failures of research design produce problems for statistical analysis,
+but hold this thought. What is important to realize for now is that
+good research design will make statistical analysis more credible, whereas
+poor research design will make it harder for any statistical analysis to be
+conclusive about causal connections.
+WHY IS STUDYING CAUSALITY SO IMPORTANT? THREE
+EXAMPLES FROM SOCIOLOGY
+Our emphasis on causal connections should be clear. We turn now to
+several active controversies within the discipline of sociology, showing
+how debates about causality lie at the heart of precisely the kinds of
+controversies that got you (and most of us) interested in sociology in the
+first place.
+Intergroup Contact and Racial Tolerance
+One of the enduring controversies in the sociological study of race and
+ethnicity is the relationship between intergroup contact and tolerance. As
+attested to by six decades of social science research, perhaps no strategy
+for reducing racial animus has received more attention than personal
+contact between members of different races. What, if anything, is the causal
+connection between these two concepts?
+According to the classic statements of the “contact hypothesis” by
+sociologist Gordon Allport and colleagues (1954) and social psychologist
+Muzafer Sherif and colleagues (1961), close interracial contact (X) tends,
+under certain circumstances at least,’ to promote positive intergroup
+7 Experimental studies have established that favorable attitude change is likely only when
+contact links people of more or less equal status, involves cooperation rather than
+3.3.2
+3 Evaluating Causal Relationships
+attitudes (Y) by providing members of different races with first-hand exposure
+to, and accurate information about, one another’s values, lifestyles,
+and experiences. If we think through the first of the four questions for
+establishing causal relationships, we can see that there is a credible causal
+mechanism that connects X to Y — if intergroup contact exposes people of
+different races to each other under favorable circumstances, racial tolerance
+is likely to result. The answer to our first question is “yes” [y ? ? ?]. Moving
+on to our second question: Can we: eliminate the possibility that racial
+tolerance (Y) is what causes intergroup contact (X)? We cannot. It is very
+easy to conceive of a causal mechanism in which those who are racially
+tolerant seek out members of different races while those who are intolerant
+actively avoid such contact. The answer to our second question is “no”
+[y 2 2? 2]. We now turn to the third question. Sociologist Thomas Pettigrew
+(1998) has reviewed the voluminous empirical literature on the contact
+hypothesis and concluded that the hypothesis’s predictions are generally
+supported, both across a wide variety of racial and ethnic groups as well
+as in many different societies. That is, contact and tolerance do indeed
+covary, with people who report greater amounts of intergroup contact also
+expressing more positive racial attitudes. Conversely, those who report less
+contact with racial others tend to harbor more negative racial outlooks. The
+answer to our third question is “yes” [y n y ?]. With respect to the fourth
+question, it is easy to imagine a myriad of other factors (Zs) that might lead
+to heightened (or reduced) racial animus, including region of residence,
+the size of one’s place of primary childhood socialization, educational
+attainment, and many others. Whether or not studies of intergroup contact
+have done an adequate job of controlling for those other factors is the
+subject of considerable scholarly debate. The answer to our fourth question
+is “maybe” [y n y m]. The literature on the contact hypothesis has
+satisfactorily answered questions 1 and 3, but it is the answers to questions
+2 and 4 that have given skeptics reason to doubt the causal claim underlying
+the hypothesis.
+Race and Political Participation in the U.S.
+Political participation — the extent to which individual citizens engage in
+voluntary political activity, such as voting, working for a campaign, or
+making a campaign contribution — represents one of the most frequently
+studied facets of mass political behavior, especially in the U.S. And with
+good reason: Participation in democratic societies is viewed by some as
+competition in the pursuit of common goals, and is sanctioned by authority figures -
+conditions that often do not hold in the real world (Desforges et al., 1991).
+3.3 Why Is Studying Causality So Important? 59
+one measure of the health of a democracy. After decades of studying
+the variation in Americans’ rates of participation, several demographic
+characteristics consistently stood out as being correlated with participation,
+including an individual’s racial classification. Anglos, surveys consistently
+showed, have participated in politics considerably more frequently than
+either Latinos or African Americans. A comprehensive survey, for example,
+shows that during a typical election cycle, Anglos engaged in 2.22
+“participatory acts” — such as voting, working for a campaign, making a
+campaign contribution, attending a protest or demonstration, and similar
+such activities - whereas comparable rates for African Americans and
+Latino citizens were 1.90 and 1.41 activities (see Verba et al., 1993,
+figure 1).
+Is the relationship between an individual’s race (X) and the amount
+that the individual participates in politics (Y) a causal one? Before we
+accept the evidence above as conclusively demonstrating a causal relationship,
+we need to subject it to the four causal hurdles. Is there a reasonable
+mechanism that answers the “how” and “why” questions connecting race
+and political participation? There may be reason to think so. For long
+portions of American history, after all, some formal and many informal
+barriers existed prohibiting or discouraging the participation of non-
+Anglos. The notion that there might be residual effects of such barriers,
+even decades after they have been eradicated, is entirely reasonable. The
+answer to our first question is “yes” [y???]. Can we eliminate the
+possibility that varying rates of participation cause an individual’s racial
+classification? Obviously, yes. The answer to our second question is “yes”
+[y y ? 2]. Is there a correlation between an individual’s race and their level of
+participation in the U.S.? The data above about the number of participatory
+acts among Anglos, African Americans, and Latinos clearly shows that
+there is a relationship; Anglos participate the most. The answer to our third
+question is “yes” [yy y 2].
+Finally, have we controlled for all possible confounding variables Z
+that are related to both race (X) and participation (Y) that might make
+the relationship spurious? Verba and his colleagues (1993) suggest that
+there might be just such a confounding variable: socio-economic status.
+Less so today than in the past, socio-economic status (Z) is nevertheless
+still correlated with race (X). And unsurprisingly, socio-economic status (Z)
+is also a cause of political participation (Y); wealthy people donate more,
+volunteer more, and the like, than their less-wealthy counterparts. Once
+controlling for socio-economic status, the aforementioned relationship
+between race and political participation entirely vanishes (see Verba et al.,
+1993, table 8). In short, the correlation that we observe between race and
+political participation is spurious, or illusory; it is not a function of race,
+3.3.3
+3 Evaluating Causal Relationships
+but instead a function of the disparities in wealth between Anglos and those
+of other races. Once we control for those socio-economic differences, the
+connection between race and participation goes away. The answer to our
+fourth question is “no”.
+In this case, the effort to answer the fourth question actually changed
+our answer to the third question, moving our scorecard from [y y y ?] to
+[y y nn]. This is one of the important ways in which our conclusions about
+relationships can change when we move from a bivariate analysis in which
+we measure the relationship between one independent variable, X, and our
+dependent variable, Y, to a multiple-variable analysis in which we measure
+the relationship between X and Y controlling for a second independent
+variable, Z. It is also possible for a lot of other things to happen when we
+move to controlling for Z. For instance, it is also possible for our scorecard
+to change from [y yz] to [yy y y].
+Evaluating Whether Head Start Is Effective
+In the 1960s, as part of the War on Poverty, President Lyndon Johnson
+initiated the program Head Start to give economically underprivileged
+children a preschool experience that — the program hoped — would increase
+the chances that these poor children would succeed once they reached
+kindergarten and beyond. The program is clearly well intended, but, of
+course, that alone does not make it effective. Simply put: Does Head Start
+work? In this case, “work” would mean that Head Start could increase
+the chances that participants in the program would have better educational
+outcomes than nonparticipants.
+It would be tempting, in this case, to simply compare some standardized
+test scores of the children who participated in Head Start with
+those who did not. If Head Start participants scored higher, then — voila! -
+case closed; the program works. If not, then not. But, as before, we need
+to stay focused on all four causal hurdles. First, is there some credible
+causal mechanism that would answer the “how” and “why” questions that
+connect Head Start participation (X) to educational outcomes (Y)? Yes. The
+theory behind the program is that exposure to a preschool environment
+that anticipates the actual school setting helps prepare children for what
+they will encounter in kindergarten and beyond. Head Start, in this sense,
+might help reduce discipline problems, and prepare students for reading
+and counting, among other skills. The answer to our first question is “yes”
+[y ? ? 2]. Is it possible, secondly, that the causal arrow might be reversed —
+in other words, can we rule out the possibility that educational outcomes
+(Y) could cause participation in Head Start (X)? Because testing would
+take place years after participation in the program, yes. The answer to
+3.4 Wrapping Up
+our second question is “yes” [yy ? 2]. Is there an association between
+participation in the program and learning outcomes? Study after study
+has shown that Head Start participants fare better when tested, and have
+fewer instances of repeating a grade, than those who have no preschool
+experience. For example, a widely cited study shows that Head Start
+children do better on a vocabulary test suitable for young children than do
+students who have no preschool experience (Currie and Thomas, 1995).
+The answer to our third question is “yes” [y y y ?].
+But, as was the case with the school voucher example discussed
+previously, a potentially confounding variable — parental involvement (Z) —
+lurks nearby. Highly involved parents (Z) are more likely to seek out, be
+aware of, and enroll their children (X) in programs like Head Start that
+might benefit their children. Parents who are less involved in their children’s
+lives are less likely to avail themselves of the potential opportunities that
+Head Start creates. And, as before, highly involved parents (Z) are likely
+to have positive effects on their children’s educational outcomes. The
+key question, then, becomes: Do parental effects (Z) make the relationship
+between Head Start and later educational outcomes spurious? The
+aforementioned study by Currie and Thomas (1995) uses both statistical
+controls as well as controls in the design of their research to account for
+parental factors, and they find that Head Start has lasting educational
+effects only for Anglo children, but not for African American children (see
+their table 4). Again, that phrase “statistical controls” may not be quite
+as transparent as it will be later on in this book. For now, suffice it to
+say that these researchers used all of the techniques available to them to
+show that Head Start does, indeed, have positive effects for some, but not
+all, children. The answer to our fourth question is a highly qualified “yes”
+yyy y].
+” WRAPPING UP
+Learning the thinking skills required to evaluate causal claims as conclusively
+as possible requires practice. They are intellectual habits that, like a
+good knife, will sharpen with use.
+Translating these thinking skills into actively designing new research
+that helps to address causal questions is the subject of Chapter 4. All of the
+“research designs” that you will learn in that chapter are strongly linked
+to issues of evaluating causal claims. Keeping the lessons of this chapter
+in mind as we move forward is essential to making you a better consumer
+of information, as well as edging you forward toward being a producer of
+research.
+3 Evaluating Causal Relationships
+CONCEPTS INTRODUCED IN THIS CHAPTER
+oen ee e
+¢ bivariate — involving just two variables
+¢ causal hurdles scorecard — a shorthand for summarizing evidence about
+whether an independent variable causes a dependent variable
+® confounding variable — a variable that is both correlated with both
+the independent and dependent variables and that somehow alters the
+relationship between those two variables
+e deterministic relationship — if some cause occurs, then the effect will
+occur with certainty
+¢ multivariate — involving more than two variables
+¢ probabilistic relationship — increases in X are associated with increases
+(or decreases) in the probability of Y occurring, but those probabilities
+are not certainties
+* spurious — not what it appears to be, or coincidental, or false
+EXERCISES
+1. Think back to your introduction to sociology class in which you learned
+about the “causes” of a particular societal event (for instance, the civil
+rights movement, racial/ethnic residential segregation, or changing racial/ethnic
+intergroup attitudes). How well does each causal claim perform when you try
+to answer the four questions for establishing causal relationships?
+2. Go to your local newspaper’s website (if it has one; if not, pick the website
+of any media outlet you visit frequently). In the site’s “Search” box, type the
+words “research cause” (without quotes). (Hint: You may need to limit the
+search time frame, depending on the site you visit.) From the search results,
+find two articles that make claims about causal relationships. Print them out,
+and include a brief synopsis of the causal claim embedded in the article.
+For each of the following examples, imagine that some researcher has found the
+reported pattern of covariation between X and Y. Can you think of a variable
+Z that might make the relationship between X and Y spurious?
+(a) The more firefighters (X) that go to a house fire, the greater property
+damage that occurs (Y).
+(b) The more money spent by an incumbent member of Congress’s campaign
+(X), the lower their percentage of vote (Y).
+(c) Increased consumption of coffee (X) reduces the risk of depression among
+women (Y).
+(d) The higher the salaries of Presbyterian ministers (X), the higher the price of
+rum in Havana, Cuba (Y).
+3.4 Wrapping Up 63
+4. For each of the following pairs of independent and dependent variables, write
+both a probabilistic and a deterministic account of the likely relationship:
+(a) A person’s education (X) and her/his racial/ethnic tolerance (Y).
+(b) A person’s gender (X) and her/his income (Y).
+(c) A state’s percentage of rural dwellers (X) and the political leanings of its
+citizens (Y).
+5. Take a look at the codebook for the data set “GSS 2018” (which is available
+on the textbook’s website at www.cambridge.org/fsr) and write about your
+answers to the following items:
+(a) Develop a causal theory about the relationship between an independent
+variable (X) and a dependent variable (Y) from this data set. Is it the
+credible causal mechanism that connects X to Y? Explain your answer.
+(b) Could Y cause X? Explain your answer.
+(c) What other variables (Z) would you like to control for in your tests of this
+theory?
+6. Imagine causal claims for which the scorecards are listed below. Which of these
+claims —- (a), (b), or (c) - would you evaluate as most strongly supported?
+Explain your answer.
+(a) lynyy]
+(b) yyy 7]
+(c) Imyyy]
+7. Researcher A and researcher B are having a scientific debate. What are they
+arguing about if their argument is focused on:
+(a) causal hurdle 1?
+(b) causal hurdle 2?
+(c) causal hurdle 3?
+(d) causal hurdle 4?
+®. Find a social science journal article of interest to you, and of which your
+instructor approves, and answer the following items (be sure to provide a full
+citation to the chosen article with your answers):
+(a) Briefly describe the causal theory that connects the independent and
+dependent variables.
+(b) Create a causal hurdles scorecard for this theory and write an explanation
+for each of your entries in the scorecard.
+3 Evaluating Causal Relationships
+%. Consider the following possible causal relationships. Following causal hurdle
+4, come up with a list of some potentially confounding variables (Z) that we
+would need to attempt to control for in order to successfully cross hurdle 4 and
+be confident in our conclusion about whether or not X causes Y.
+(a) The relationship between urban (versus suburban or rural) residence (X)
+and racial/ethnic tolerance (Y).
+(b) The relationship between a person’s educational attainment (X) and his/her
+attitudes toward the Black Lives Matter movement (Y).
+Research Design
+Given our focus on causality, what research strategies do sociologists
+use to investigate causal relationships? Generally speaking, the controlled
+experiment is the foundation for scientific research. And some sociologists
+use experiments in their work. However, owing to the nature of our subject
+matter, most sociologists adopt one of two types of “observational” research
+designs that are intended to mimic experiments. The cross-sectional observational
+study focuses on variation across individual units (like people or
+cities or countries). The time-series observational study focuses on variation
+in aggregate quantities (like poverty rates) over time. What is an
+“experiment” and why is it so useful? How do observational studies try to
+mimic experimental designs? Most importantly, what are the strengths and
+weaknesses of each of these three research designs in establishing whether
+or not causal relationships exist between concepts? That is, how does each
+one help us to get across the four causal hurdles identified in Chapter 3?
+Relatedly, we introduce issues concerning the selection of samples of cases
+to study in which we are not able to study the entire population of cases to
+which our theory applies. This is a subject that will feature prominently in
+many of the subsequent chapters.
+COMPARISON AS THE KEY TO ESTABLISHING CAUSAL
+RELATIONSHIPS
+So far, you have learned that sociologists care about causal relationships.
+You have learned that most phenomena we are interested in explaining
+have multiple causes, but our theories typically deal with only one of them
+while ignoring the others. In some of the research examples in the previous
+chapters, we have noted that the multivariate nature of the world can make
+our first glances at evidence misleading. In the example dealing with race
+4 Research Design
+and political participation, at first it appeared that race might be causally
+related to participation rates, with Anglos participating more than those
+of other races. But, we argued, in this particular case, the first glance was
+potentially quite misleading.
+Why? Because what appeared to be straightforward comparisons
+between three groups — participation rates between Anglos, Latinos, and
+African Americans — ended up being far from simple. On some very
+important factors, our different groupings for our independent variable X
+were far from equal. That is, people of different racial groupings (X) had
+differing socio-economic statuses (Z), which are correlated with race (X)
+and also affected their levels of participation (Y). As convincing as those
+bivariate comparisons might have been, they would likely be misleading.
+Comparisons are at the heart of science. If we are evaluating a theory
+about the relationship between some X and some Y, the scientist’s job is to
+do everything possible to make sure that no other influences (Z) interfere
+with the comparisons that we will rely on to make our inferences about a
+possible causal relationship between X and Y.
+The obstacles to causal inference that we described in Chapter 3 are
+substantial, but surmountable. We don’t know whether, in reality, X causes
+Y. We may be armed with a theory that suggests that X does, indeed,
+cause Y, but theories can be (and often are) wrong or incomplete. So
+how do scientists generally, and sociologists in particular, go about testing
+whether X causes Y? There are several strategies, or research designs, that
+researchers can use toward that end. The goal of all types of research
+designs is to help us evaluate how well a theory fares as it makes its way
+over the four causal hurdles — that is, to answer as conclusively as is possible
+the question about whether X causes Y. In the next two sections we focus
+on the two strategies that sociologists use most commonly and effectively:
+experiments and (especially) observational studies.!
+| EXPERIMENTAL RESEARCH DESIGNS
+Suppose your state legislature is considering a bill to decriminalize the
+recreational use of marijuana, a bill that you support. You’d like to mobilize
+your fellow students to join you in a grassroots effort to encourage state
+lawmakers to pass the bill, but you are unsure about how best to convince
+others of the virtue of your position. One possibility, you hypothesize,
+might be to produce a short documentary that compares the health effects
+of marijuana with those of such drugs as alcohol and cocaine. But before
+' Throughout this book, we will use the term “experiment” in the same way that researchers
+in medical science use the term “randomized control trial.”
+4.2 Experimental Research Designs 67
+embarking on your campaign, you’d like to know if your idea is worth
+pursuing or not. The bottom-line question is, “Will the documentary
+work?” That is, will marshaling scientific evidence that the long-term health
+effects of marijuana seem to be less serious than those of alcohol and
+cocaine be effective in convincing others to support the bill to legalize
+recreational use of marijuana?
+We hope that you’re becoming accustomed to spotting the causal
+questions embedded in this scenario: Exposure to the documentary (X)
+may, or may not, affect one’s view of the bill (Y). And it is important to
+add here that the causal claim has a particular directional component to it:
+that is, exposure to the documentary will increase the chances that a person
+will support the bill.
+How might researchers in the social sciences evaluate such a causal
+claim? Perhaps one idea that occurs to you is to organize a focus group
+to see how some of your classmates react to the documentary. And that’s
+not a bad idea. Let’s informally define a focus group as a group of
+subjects selected to be exposed to some idea (like a new kitchen knife,
+or a documentary comparing the health effects of marijuana, alcohol, and
+cocaine), and try to gather the subjects’ responses to the idea. There’s a
+problem with the focus group, though, particularly in the case at hand of
+the documentary: What would the subjects have said about the bill had
+they not been exposed to the documentary? There’s nothing to use as a
+basis for comparison.
+It is very important, and not at all surprising, to realize that others may
+either support or not support your position for a variety of reasons (Zs) that
+have nothing to do with exposure to the documentary — varying religious
+convictions, varying ideologies, and political party identifications can all
+cause people to favor or oppose the legalization of marijuana. So how can
+we establish whether, among these other influences (Z), the documentary
+(X) also causes others to support the bill (Y)?
+Can we do better than the focus group? What would a more scientific
+approach look like? As the introduction to this chapter highlights, we
+will need a comparison of some kind, and we will want that comparison
+to isolate any potentially different effects that the documentary has on a
+person’s likelihood of supporting the bill.
+The standard approach to a situation like this in the physical and
+medical sciences is that we would need to conduct an experiment. Because
+the word “experiment” has such common usage, its scientific meaning
+is frequently misunderstood. An experiment is not simply any kind of
+analysis that is quantitative in nature; neither is it exclusively the domain of
+laboratories and white-coated scientists with pocket protectors. We define
+an experiment as follows: An experiment is a research design in which the
+4 Research Design
+researcher both controls and randomly assigns values of the independent
+variable to the participants.
+Notice the twin components of the definition of the experiment:
+That the researcher both controls values of the independent variable -
+or X, as we have called it — as well as randomly assigns those values to
+the participants in the experiment. Together, these two features form a
+complete definition of an experiment, which means that there are no other
+essential features of an experiment beside these two.
+What does it mean to say that a researcher “controls” the value
+of the independent variable that the participants receive? It means, most
+importantly, that the values of the independent variable that the participants
+receive are ot determined either by the participants themselves or
+by nature. In our example of the documentary, this requirement means
+that we cannot compare people who, by their own choice, already have
+chosen to expose themselves to the documentary (not an issue in this case
+because the documentary has yet to be produced). It means that we, the
+researchers, have to decide which of our experimental participants will see
+the documentary and which ones will not.
+But the definition of an experiment has one other essential component
+as well: We, the researchers, must not only control the values of the
+independent variable, but we must also assign those values to participants
+randomly. In the context of our marijuana example, this means that
+we must toss coins, draw numbers out of a hat, use a random-number
+generator, or some other such mechanism to divide our participants into a
+treatment group (who will see the documentary) and a control group (who
+will not see the documentary, but will instead watch something innocuous,
+in a social science parallel to a placebo).
+What’s the big deal here? Why is randomly assigning subjects to
+treatment groups important? What scientific benefits arise from the random
+assignment of people to treatment and control groups? To see why this
+is so crucial, recall that we have emphasized that all science is about
+comparisons and also that every interesting phenomenon worth exploring —
+every interesting dependent variable — is caused by many factors, not just
+one. Random assignment to treatment groups ensures that the comparison
+we make between the treatment group and the control group is as pure as
+possible, and that some other cause (Z) of the dependent variable will not
+pollute that comparison. By first taking a group of participants and then
+randomly splitting them into two groups on the basis of a coin flip, what
+we have ensured is that the participants will not be systematically different
+from one another. Indeed, provided that the participant pool is reasonably
+large, randomly assigning participants to treatment and control groups
+ensures that the groups, as a whole, are identical. If the two groups are
+4.2 Experimental Research Designs
+identical, save for the coin flip, then we can be certain that any differences
+we observe in the groups must be because of the independent variable that
+we have assigned to them.
+Return to our marijuana bill example. An experiment involving our
+documentary would involve finding a group of people — however obtained —
+and then randomly assigning them to view either the documentary or
+something that is unrelated to it (like a cartoon or a public service
+announcement). We fully realize that there are other causes of people’s
+views on the legalization of marijuana and that our experiment does not
+negate those factors. In fact, our experiment will have nothing whatsoever
+to say about those other causes. What it will do, and do well, is to
+determine whether our documentary had a positive or negative effect, or
+no effect at all, on students’ positions on the pending bill.
+Contrast the comparison that results from an experiment with a comparison
+that arises from a non-experiment. (We’ll discuss non-experimental
+designs in the next section.) Suppose that we don’t do an experiment and
+just send our fellow students a link to the documentary inviting them to
+view it online, and then conduct a survey asking them if they’ve seen
+our documentary and whether they support (or not) the bill to legalize
+recreational marijuana. Let’s even assume that, in conducting our survey,
+we obtain a random sample of students at the university. If we analyze the
+results of the survey and discover that, as hoped, the people who say that
+they have seen our documentary are more likely to support the bill than
+people who say they have not seen the documentary, does that mean that
+the documentary caused — see that word again? — people’s opinions to shift
+in our favor? No. Why not? Because the people who saw our documentary
+and the people who did not see our documentary might be systematically
+different from one another. What does that mean? It means that those who
+voluntarily chose to watch the documentary might be more interested in
+the process of legislation than those who chose not to watch it. In this case,
+a person’s level of interest in the legislative process could be an important
+Z variable. Interest in the legislative process could very well be associated
+with a person’s likelihood to support the pending bill.
+What this means is that the simple comparison in a non-experiment
+between those who do and those who do not see the documentary is
+potentially misleading because it is confounded by other factors, like
+interest in the legislative process. Is the higher support for the bill the result
+of the documentary, or is it the result of the fact that people likely to see the
+documentary in the first place are people with higher interest in the process
+of legislation? Because this particular non-experimental research design
+does not answer that question, it does not clear our fourth causal hurdle.
+It is impossible to know whether it was the documentary that caused the
+4 Research Design
+Exposure to
+documentary ene
+of supporting
+the marijuana
+legislation bill
+Interest in the
+legislative process
+Figure 4.1 The possibly confounding effects of interest in the legislative process-bill
+support relationship
+voters to support the bill. Because there are other factors that influence
+support for the bill — and, critically, because these factors are also related
+to whether or not people will see the documentary — it is very difficult to say
+conclusively that the independent variable (documentary exposure) causes
+the dependent variable (support, or not, of the bill). Figure 4.1 shows this
+graphically.
+Here is where experiments differ so drastically from any other kind
+of research design. What experimental research designs accomplish by way
+of random assignment to treatment groups, then, is to decontaminate the
+comparison between the treatment and control groups of all other influences.
+Before any stimulus (like a treatment or placebo) is administered,
+all of the participants are in the same pool. Researchers divide them by
+using some random factor like a coin flip, and that difference is the only
+difference between the two groups.
+Think of it another way. The way that the confounding variables in
+Figure 4.1 are correlated with the independent variable is highly improbable
+in an experiment. Why? Because if X is determined by randomness,
+like a coin flip, then (by the very definition of randomness) it is exceedingly
+unlikely to be correlated with anything (including confounding variables
+Z). When researchers control and assign values of X randomly, the
+comparison between the different groups will not be affected by the fact
+that other factors certainly do cause Y, the dependent variable. In an
+experiment, then, because X is only caused by randomness, it means that
+we can erase the connection between Z and X in Figure 4.1. And, recalling
+our definition of a confounding variable, if Z is not correlated with X, it
+cannot confound the relationship between X and Y.
+Connect this back to our discussion from Chapter 3 about how
+researchers attempt to cross four hurdles in their efforts to establish
+whether some X causes Y. As we will see, experiments are not the only
+method that help researchers cross the four causal hurdles, but they are
+4.2 Experimental Research Designs
+uniquely capable in accomplishing important parts of that task. Consider
+each hurdle in turn. First, we should evaluate whether there is a credible
+causal mechanism before we decide to run the experiment. It is worth
+noting that the crossing of this causal hurdle is neither easier nor harder
+in experiments than in non-experiments. Coming up with a credible causal
+scenario that links X to Y heightens our dependence on theory, not on data
+or research design.
+Second, in an experiment, it is impossible for Y to cause X — the second
+causal hurdle — for two reasons. First, assigning X occurs in time before Y is
+measured, which makes it impossible for Y to cause X. More importantly,
+though, as previously noted, if X is generated by randomness alone, then
+nothing (including Y) can cause it. So, in Figure 4.1, we could eliminate
+any possible reverse-causal arrow flowing from Y to X.
+Establishing, third, whether X and Y are correlated is similarly easy
+regardless of the chosen research design, experimental or non-experimental
+(as we will see in Chapter 9). What about our fourth causal hurdle?
+Have we controlled for all confounding variables Z that might make the
+association between X and Y spurious? Experiments are uniquely well
+equipped to help us answer this question definitively. An experiment does
+not, in any way, eliminate the possibility that a variety of other variables
+(that we call Z) might also affect Y (as well as X). What the experiment
+does, through the process of randomly assigning subjects to different values
+of X, is to equate the treatment and control groups on all possible factors.
+On every possible variable, whether or not it is related to X, or to Y, or to
+both, or to neither, the treatment and control groups should, in theory,
+be identical. That makes the comparison between the two values of X
+unpolluted by any possible Z variables because we expect the groups to
+be equivalent on all values of Z.
+Remarkably, the experimental ability to control for the effects of outside
+variables (Z) applies to all possible confounding variables, regardless
+of whether we, the researchers, are aware of them. Let’s make the example
+downright preposterous. Let’s say that, twenty years from now, another
+team of scientists discovers that having attached (as opposed to detached)
+earlobes causes people to have different views on the legalization of
+marijuana. Does that possibility threaten the inference that we draw from
+our experiment about our documentary? No, not at all. Why not? Because,
+whether or not we are aware of it, the random assignment of participants
+to treatment groups means that, whether we are paying attention to it or
+not, we would expect our treatment and control groups to have equal
+numbers of people with attached earlobes, and for both groups to have
+equal numbers of people with detached earlobes. The key element of an
+experimental research design — randomly assigning subjects to different
+4.2.1
+4 Research Design
+values of X, the independent variable — controls for every Z in the universe,
+whether or not we are aware of that Z.
+In summary, if we think back to the causal hurdles scorecard from
+the previous chapter, all properly set-up experiments start out with a
+scorecard reading [? y ? y]. The ability of experimental designs to cleanly
+and definitively answer “yes” to the fourth hurdle question — Have we
+controlled for all confounding variables Z that might make the association
+between X and Y spurious? — is a massive advantage.” All that remains for
+establishing a causal relationship is the answers to clear the first hurdle — Is
+there a credible causal mechanism that connects X to Y? - and hurdle 3 -
+Is there covariation between X and Y? The difficulty of clearing hurdle 1
+is unchanged, but hurdle 3 is much easier because we need only to make a
+statistical evaluation of the relationship between X and Y. As we will see
+in Chapter 9, such evaluations are pretty straightforward, especially when
+compared to statistical tests that involve controlling for other variables (Z).
+Together, all of this means that experiments bring with them a
+particularly strong confidence in the causal inferences drawn from the
+analysis. In scientific parlance, this is called internal validity. If a research
+design produces high levels of confidence in the conclusions about causality,
+it is said to have high internal validity. Conversely, research designs that do
+not allow for particularly definitive conclusions about whether X causes Y
+are said to have low degrees of internal validity.
+“Random Assignment” versus ‘Random Sampling”
+It is critical that you do not confuse the experimental process of randomly
+assigning subjects to treatment groups, on the one hand, with the process
+of randomly sampling subjects for participation, on the other hand. They
+are entirely different, and in fact have nothing more in common than that
+six-letter word “random.” They are, however, quite often confused for
+one another. Random assignment to treatment and control groups occurs
+when the participants for an experiment are assigned randomly to one
+of several possible values of X, the independent variable. Importantly,
+this definition says nothing at all about how the subjects were selected
+for participation. But random sampling is, at its very heart, about how
+researchers select people for participation in a study — they are selected at
+random, which means that every member of the underlying population has
+> After all, even the best-designed and best-executed non-experimental designs must remain
+open to the possibility that, somewhere out there, there is a Z variable that has not yet
+been considered and controlled for.
+4.2.2
+4.2 Experimental Research Designs
+an equal probability of being selected. (This is common in survey research,
+for example.)
+Mixing up these two critical concepts will produce a good bit of confusion.
+In particular, confusing random sampling with random assignment
+to treatment groups will mean that the distinction between experiments
+and non-experiments has been lost, and this difference is among the more
+important ones in all of science. To understand how science works, keep
+these two very important concepts separate from one another.
+Varieties of Experiments and Near-Experiments
+Not all experiments take place in a laboratory with scientists wearing
+white lab coats. Some experiments in the social sciences are conducted by
+surveys that do use random samples (see above). Since 1990 or so, there
+has been a growing movement in the field of survey research — which has
+traditionally used random samples of the population — to use computers
+in the interviewing process that includes experimental randomization of
+variations in survey questions, in a technique called a survey experiment.
+Such designs are intended to reap the benefits of both random assignment
+to treatment groups, and hence have high internal validity, as well as the
+benefits of a random sample, and hence have high external validity.? Survey
+experiments may be conducted over the phone or, increasingly, over the
+Internet. We discuss survey experiments in more detail in Chapter S.
+Another setting for an experiment is out in the natural world. A field
+experiment is one that occurs in the natural setting where the subjects
+normally lead their lives. Random assignment to treatment groups has
+enabled researchers in the social sciences to study subjects that seemed
+beyond the reach of experimentation. Economists have long sought conclusive
+evidence about the effectiveness (or the lack thereof) of economic
+development policies. For example, do government fertilizer subsidies (X)
+affect agricultural output (Y)? Duflo, Kremer, and Robinson (2011) report
+the results of an experiment in a region in Western Kenya in which a subsidy
+of free delivery of fertilizer was offered only to randomly chosen farmers,
+but not to others.
+Field experiments can also take place in public policy settings, sometimes
+with understandable controversy. Does the police officer’s decision
+whether or not to arrest the male at a domestic violence call (X) affect
+the incidence of repeat violence at the same address in the subsequent
+months (Y)? Sherman and Berk (1984) conducted a field experiment in
+3 See Piazza, Sniderman, and Tetlock (1990) and Sniderman and Piazza (1993).
+4.2.3
+4 Research Design
+Minneapolis, randomizing whether or not the male in the household would
+automatically (or not) be arrested when police arrived at the house.
+On occasion, situations in nature that are not properly defined as
+experiments — because the values of X have not been controlled and
+assigned by the researcher — nevertheless resemble experiments in key
+ways. In a natural experiment — which, we emphasize, does not meet
+our definition of an experiment — values of the independent variable arise
+naturally in such a way as to make it-seem as if true random assignment by
+a researcher has occurred. For example, does the size of an ethnic group
+within a population (X) affect intergroup conflict or cooperation (Y)?
+Posner (2004) investigates why the Chewa and Tumbuka peoples are allies
+in Zambia but are adversaries in Malawi. Because the sizes of the groups
+in the different countries seem to have arisen randomly, the comparison is
+treated as if the sizes of the respective populations were assigned randomly
+by the researcher, when (of course) they were not.
+Are There Drawbacks to Experimental Research Designs?
+Experiments, as we have seen, have a unique ability to get social scientists
+across our hurdles needed to establish whether X causes Y. But that does
+not mean they are without disadvantages. Many of these disadvantages are
+related to the differences between medical and physical sciences, on the one
+hand, and the social sciences, on the other. We now discuss four drawbacks
+to experimentation.
+First, especially in the social sciences, not every independent variable
+(X) is controllable and subject to experimental manipulation. Suppose,
+for example, that we wish to study the effects of gender on support for
+same-sex marriage. Are women more or less likely than men to favor
+laws that legalize same-sex marriages, or do men and women not differ
+on this issue? There are a variety of non-experimental ways to study this
+relationship, but it is impossible to experimentally manipulate a subject’s
+gender. Recall that the definition of an experiment is that the researcher
+both controls and randomly assigns the values of the independent variable.
+In this case, the presumed cause (the independent variable) is a person’s
+gender. Compared with drugs versus placebos, assigning a participant’s
+gender is another matter entirely. It is, to put it mildly, impossible. People
+show up at an experiment either male or female, and it is not within the
+experimenter’s power to “randomly assign” a participant to be male or
+female.
+This is true in many, many social science examples. There are simply
+a myriad of substantive problems that are impossible to study in an
+4.2 Experimental Research Designs 75
+experimental fashion. How does a person’s political party (X) affect his
+views of race-conscious college admissions (Y)? How does a person’s
+income level (X) affect her views of the causes of poverty (Y)? How does
+a country’s level of democratization (X) affect its openness to international
+trade (Y)? How does the level of military spending in India (X) affect
+the level of military spending in Pakistan (Y) — and, for that matter, vice
+versa? How does media coverage (X) in an election campaign influence
+voters’ priorities (Y)? In each of these examples that intrigue social
+scientists, the independent variable is simply not subject to experimental
+manipulation. Social scientists cannot, in any meaningful sense, “assign”
+people a party identification or an income, “assign” a country a level of
+democratization or a level of military spending, or “assign” a campaign a
+specific amount of media coverage. These variables simply exist in nature,
+and we cannot control exposure to them and randomly assign different
+values to different cases (that is, individual people or countries). And yet,
+social scientists feel compelled to study these phenomena, which means
+that, in those circumstances, we must turn to a non-experimental research
+design.
+A second potential disadvantage of experimental research designs is
+that experiments often suffer from low degrees of external validity. We
+have noted that the key strength of experiments is that they typically have
+high levels of internal validity. That is, we can be quite confident that the
+conclusions about causality reached in the analysis are not confounded by
+other variables. External validity, in a sense, is the other side of the coin,
+as it represents the degree to which we can be confident that the results of
+our analysis apply not only to the participants in the study, but also to the
+population more broadly construed.
+There are actually two types of concerns with respect to external
+validity. The first is the external validity of the sample itself. Recall
+that there is nothing whatsoever in our definition of an experiment that
+describes how researchers recruit or select people to participate in the
+experiment. To reiterate: It is absolutely not the case that experiments
+require a random sample of the target population. Indeed, it is extremely
+rare for experiments to draw a random sample from a population. In
+drug-trial experiments, for example, it is common to place advertisements
+in newspapers or on the radio to invite participation, usually involving
+some form of compensation to the participants. Clearly, people who see
+and respond to advertisements like this are not a random sample of
+the population of interest, which is typically thought of as all potential
+recipients of the drug. Similarly, when professors “recruit” people from
+their (or their colleagues’) classes, the participants are not a random sample
+4 Research Design
+of any population.* The participant pool in this case represents what
+we would call a sample of convenience, which is to say, this is more
+or less the group of people we could beg, coerce, entice, or cajole to
+participate.
+With a sample of convenience, it is simply unclear how, if at all, the
+results of the experiment generalize to a broader population. As we will
+learn in Chapter 8, this is a critical issue in the social sciences. Because
+most experiments make use of such samples of convenience, with any
+single experiment, it is difficult to know whether the results of that analysis
+are in any way typical of what we would find in a different sample.
+With experimental designs, then, scientists learn about how their results
+apply to a broader population through the process of replication, in which
+researchers implement the same procedures repeatedly in identical form to
+see if the relationships hold in a consistent fashion.
+There is a second external validity concern with experiments that is
+more subtle, but perhaps just as important. It concerns the external validity
+of the stimulus. To continue our example of whether the documentary
+affects views on the legalization of marijuana, if we were to run an
+experiment to address this question, what would we do? First, we would
+need to obtain a sample of volunteer subjects somehow. (Remember, they
+need not be a random sample.) Second, we would divide them, on a random
+basis, into experimental and control groups. We would then sit them in a
+lab in front of computers, and show the documentary to the experimental
+group, and show something innocuous to the control group. Then we
+would ask the subjects from both groups their views on the legalization
+of marijuana, and make a comparison between our groups. Just as we
+might have concerns about how externally valid our sample is, because
+they may not be representative of the underlying population, we should
+also be concerned about how externally valid our stimulus is. What do
+we mean here? The stimulus is the X variable. In this case, it is the act of
+sitting the experimental and control subjects down and having them watch
+(different) video messages on the computer screens. How similar is that
+stimulus to one that a person experiences in his or her home — that is,
+in their more natural environment? In some respects it is quite different.
+In our hypothetical experiment, the individual does not choose what he
+or she sees. The exposure to the documentary is forced (once the subject
+consents to participate in the experiment). At home? People who don’t
+* Think about that for a moment. Experiments in undergraduate psychology or sociology
+classes are not a random sample of eighteen- to twenty-two-year-olds, or even a random
+sample of undergraduate students, or even a random sample of students from your college
+or university. Your psychology or sociology class is populated with people more interested
+in the social sciences than in the physical sciences or engineering or the humanities.
+4.3 Observational Studies (in Two Flavors)
+want to be exposed to documentaries can avoid them rather easily if they
+so choose, simply by not watching particular channels or programs, or by
+not watching TV at all, or by flipping the channel when a documentary
+starts up. But the comparison in our hypothetical experiment is entirely
+insensitive to this key difference between the experimental environment and
+the subject’s more natural environment. To the extent that an experiment
+creates an entirely artificial environment, we might be concerned whether
+the results of that experiment will be found in a more real-world context.°
+A third potential drawback of experimental research designs is that,
+when interpreting the results of an experiment, we sometimes make
+mistakes of emphasis. If an experiment produces a finding that some X
+does indeed cause Y, that does not mean that that particular X is the most
+prominent cause of Y. As we have emphasized repeatedly, a variety of
+independent variables are causally related to every interesting dependent
+variable in the social sciences. Experimental research designs often do not
+help to sort out which causes of the dependent variable have the largest
+effects and which ones have smaller effects.
+A final possible problem with experimental research designs, as we
+discussed in Chapter 1, is that they can create special ethical dilemmas for
+the researcher.
+OBSERVATIONAL STUDIES (IN TWO FLAVORS)
+Taken together, the drawbacks of experiments mean that, for any given
+sociological research situation, implementing an experiment often proves to
+be unworkable, and sometimes downright impossible. As a result, experimentation
+is not the most common research design used by sociologists.
+The experiment, for many researchers and for varying reasons, remains a
+tool that is not applicable to many of the phenomena that we seek to study.
+Does this mean that researchers have to shrug their shoulders and
+abandon their search for causal connections before they even begin? Not at
+all. But what options do scholars have when they cannot control exposure
+to different values of the independent variables? In such cases, the only
+choice is to take the world as it already exists and make the comparison
+between either individual units — like people, organizations, or countries —
+or an aggregate quantity that varies over time. These represent two variants
+of what is most commonly called an observational study. Observational
+5 For a substantive application where the issues of external validity of the stimulus are
+pivotal in determining the results of the experiment, see Arceneaux and Johnson (2011).
+See also Morton and Williams (2010, p. 264), who refer to this problem as one of
+“ecological validity.”
+4 Research Design
+studies are not experiments, but they seek to emulate them. They are known
+as observational studies because, unlike the controlled and somewhat
+artificial nature of most experiments, in these research designs researchers
+simply take reality as it is and “observe” it, attempting to sort out causal
+connections without the benefit of randomly assigning participants to
+treatment groups. Instead, different values of the independent variable
+already exist in the world, and what scientists do is observe them and then
+evaluate their theoretical claims by putting them through the same four
+causal hurdles to discover whether X causes Y.
+This leads to the definition of an observational study: An observational
+study is a research design in which the researcher does not have control
+over values of the independent variable, which occur naturally. However,
+it is necessary that there be some degree of variability in the independent
+variable across cases, as well as variation in the dependent variable.
+Because there is no random assignment to treatment groups, as
+in experiments, some scholars claim that it is impossible to speak of
+causality in observational studies, and therefore sometimes refer to them as
+correlational studies. Along with most social scientists, we do not share this
+view. Certainly experiments produce higher degrees of confidence about
+causal matters than do observational studies. However, in observational
+studies, if sufficient attention is paid to accounting for all of the other
+possible causes of the dependent variable that are suggested by current
+understanding, then we can make informed evaluations of our confidence
+that the independent variable does cause the dependent variable.
+Observational studies, as this discussion implies, face exactly the same
+four causal hurdles as do experiments. (Recall that those hurdles are present
+in any research design.) So how, in observational studies, do we cross these
+hurdles? The first causal hurdle - Is there a credible mechanism connecting
+X and Y? — is identical in experimental and observational studies.
+In an observational study, however, crossing the second causal hurdle —
+Can we eliminate the possibility that Y causes X? - can sometimes be
+problematic. For example, do countries with higher levels of economic
+development (X) have, as a consequence, more stable democratic regimes
+(Y)? Crossing the second causal hurdle, in this case, is a rather dicey matter.
+It is clearly plausible that having a stable democratic government makes
+economic prosperity more likely, which is the reverse-causal scenario. After
+all, investors are probably more comfortable taking risks with their money
+in democratic regimes than in autocratic ones. Those risks, in turn, likely
+produce greater degrees of economic prosperity. It is possible, of course,
+that X and Y are mutually reinforcing — that is, X causes Y, and Y causes X.
+The third hurdle - Is there covariation between X and Y? - is,
+as we mentioned, no more difficult for an observational study than for
+4.3.1
+4.3 Observational Studies (in Two Flavors)
+an experiment. (The techniques for examining relationships between two
+variables are straightforward, and you will learn them in Chapters 9 and
+10.) But, unlike in an experimental setting, if we fail to find covariation
+between X and Y in an observational setting, we should still proceed to the
+fourth hurdle because the possibility remains that we will find covariation
+between X and Y once we control for some variable Z.
+The most pointed comparison between experiments and observational
+studies, though, occurs with respect to the fourth causal hurdle. The
+near-magic that happens in experiments because of random assignment
+to treatment groups — which enables researchers to know that no other
+factors interfere in the relationship between X and Y — is not present in an
+observational study. So, in an observational study, the comparison between
+groups with different values of the independent variable may very well be
+polluted by other factors, interfering with our ability to make conclusive
+statements about whether X causes Y.
+Within observational studies, there are two pure types: cross-sectional
+observational studies, which focus on variation across units of analysis
+(such as people) at a single point in time; and time-series observational
+studies, which focus on variation within a single unit of analysis over
+multiple time points. There are, in addition, hybrid designs, but for the
+sake of simplicity we will focus on the pure types.° Before we get into the
+two types of observational studies, we need to provide a brief introduction
+to observational data.
+Datum, Data, Data Set
+The word “data” is one of the most grammatically misused words in the
+English language. Why? Because most people use this word as though it
+were a singular word when it is, in fact, plural. Any time you read “the data
+is,” you have found a grammatical error. Instead, when describing data, the
+phrasing should be “the data are.” Get used to it: You are now one of the
+foot soldiers in the crusade to get people to use this word appropriately. It
+will be a long and uphill battle.
+The singular form of the word data is “datum.” Together, a collection
+of datum produces data or a “data set.” We define observational data
+sets by the variables that they contain and the units of analysis and time
+frames over which they are measured. Sociologists use data measured on
+a variety of different units of analysis. For instance, in survey research,
+the unit of analysis is the individual survey respondent. In comparative
+6 The classic statements of observational studies appeared in 1963 in Donald Campbell
+and Julian Stanley’s seminal work Experimental and Quasi-Experimental Designs for
+Research.
+4.3.2
+4.3.3
+4 Research Design
+U.S. state studies, the unit of analysis is the U.S. state. In comparative
+international studies, the unit of analysis is usually the nation. Commonly
+studied time units are months, quarters, and years. It is also common to
+refer to the spatial and time units that define data sets as the data set
+dimensions.
+Cross-Sectional Observational Studies
+As the name implies, a cross-sectional observational study examines a
+cross-section of social reality, focusing on variation between individual
+units of analysis — again, like people, states, or countries — and explaining
+the variation in the dependent variable across them.
+For example, what, if anything, is the connection between the preferences
+of the voters from a district (X) and a representative’s voting behavior
+(Y)? In a cross-sectional observational study, the strategy that a researcher
+would pursue in answering this question involves comparing the aggregated
+preferences of voters from a variety of districts (X) with the voting records
+of their representatives (Y). Such an analysis, of course, would have to
+be observational, instead of experimental, because this particular X is not
+subject to experimental manipulation.
+Bear in mind, of course, that observational studies have to cross the
+same four causal hurdles as do experiments. And we have noted that,
+unlike experiments, with their random assignment to treatment groups,
+observational studies will often get stuck on our fourth hurdle. That might
+indeed be the case here. Assuming the other three hurdles can be cleared,
+consider the possibility that there are confounding variables that cause Y
+and are also correlated with X, which make the X-Y connection spurious.
+(Can you think of any such factors?) How do cross-sectional observational
+studies deal with this critical issue? The answer is that, in most cases, this
+can be accomplished through a series of rather straightforward statistical
+controls. In particular, beginning in Chapter 11, you will learn the most
+common social science research tool for “controlling for” other possible
+causes of Y, namely the multiple regression model. What you will learn
+there is that multiple regression can allow researchers to see how, if at all,
+controlling for another variable (like Z) affects the relationship between X
+and Y.
+Time-Series Observational Studies
+The other major variant of observational studies is the time-series observational
+study, which has, at its heart, a comparison over time within a
+single spatial unit. Unlike in the cross-sectional variety, which examines
+4.3.4
+4.3 Observational Studies (in Two Flavors) 31
+relationships between variables across individual units typically at a single
+time point, in the time-series observational study, sociologists typically
+examine the variation within one spatial unit over time.’
+For example, how, if at all, do changes in media coverage about crime
+(X) affect public concern about crime (Y)? To be a bit more specific, when
+the media spend more time talking about crime, does the public show
+more concern about it, and when the media spend less time on the subject
+of crime, does public concern about crime wane? We can measure these
+variables in aggregate terms that vary over time. For example, how many
+stories about crime make it onto the nightly news in a given month? It
+is almost certain that that quantity will not be the same each and every
+month. And how much concern does the public show (through opinion
+polls, for example) about crime in a given month? Again, the percentage of
+people who identify crime as a pressing problem will almost certainly vary
+from month to month.
+Of course, as with its cross-sectional cousin, the time-series observational
+study will require us to focus hard on that fourth causal hurdle.
+Have we controlled for all confounding variables (Z) that are related to
+the varying volume of news coverage about crime (X) and public concern
+about crime (Y)? (Exercise 5 at the end of this chapter will ask for your
+thoughts on this subject.) If we can identify any other possible causes of
+why the public is sometimes more concerned about crime, and why they
+are sometimes less concerned about it, then we will need to control for
+those factors in our analysis.
+The Major Difficulty with Observational Studies
+We noted that experimental research designs carry some drawbacks with
+them. So, too, do observational studies. Here, we focus only on one, but
+it is a big one. As the preceding examples demonstrate, when we need to
+control for the other possible causes of Y to cross the fourth causal hurdle,
+we need to control for all of them, not just one.® But how do we know
+whether we have controlled for all of the other possible causes of Y? In
+many cases, we don’t know that for certain. We need to try, of course, to
+control statistically for all other possible causes that we can, which involves
+carefully considering the previous research on the subject and gathering as
+much data on those other causes as is possible. But in many cases, we will
+simply be unable to do this perfectly.
+”? The spatial units analyzed in time-series observational studies are usually aggregated.
+8 As we will see in Chapter 11, technically we need to control only for the factors that might
+affect Y and are also related to X. In practice, though, that is a very difficult distinction
+to make.
+4 Research Design
+What all of this means, in our view, is that observational analysis
+must be a bit more tentative in its pronouncements about causality. Indeed,
+if we have done the very best we can to control for as many causes of
+Y, then the most sensible conclusion we can reach, in many cases, is
+that X causes Y. But in practice, our conclusions are rarely definitive,
+and subsequent research can modify them. That can be frustrating, we
+know, for students to come to grips with — and it can be frustrating for
+researchers, too. But the fact that conclusive answers are difficult to come
+by should only make us work harder to identify other causes of Y. An
+important part of being a scientist is that we very rarely can make definitive
+conclusions about causality; we must remain open to the possibility that
+some previously unconsidered (Z) variable will surface and render our
+previously found relationships to be spurious. This is especially the case
+in observational designs.
+_ SUMMARY
+For almost every phenomenon of interest to sociologists, there is more than
+one form of research design that they could implement to address questions
+of causal relationships. Before starting a project, researchers need to decide
+whether to use experimental or observational methods; and if they opt for
+the latter, as is common, they have to decide what type of observational
+study to use. And sometimes researchers choose more than one type of
+design.
+Different research designs help shed light on different questions. Focus,
+for the moment, on a simple matter like the public’s preferences for a more
+liberal or conservative government policy. Cross-sectional and time-series
+approaches are both useful in this respect. They simply address different
+types of substantive questions. Cross-sectional approaches look to see why
+some individuals prefer more liberal government policies, and why some
+other individuals prefer more conservative government policies. That is
+a perfectly worthwhile undertaking for a sociologist: What causes some
+people to be liberals and others to be conservatives? But consider the timeseries
+approach, which focuses on why the public as an aggregated whole
+prefers a more liberal or a more conservative government at different points
+in time. That is simply a different question. Neither approach is inherently
+better or worse than the other, but they both shed light on different aspects
+of social reality. Which design researchers should choose depends on what
+type of question they intend to ask and answer.
+4.4 Summary 83
+CONCEPTS INTRODUCED IN THIS CHAPTER
+aggregate — a quantity that is created by combining the values of many
+individual cases
+control group — in an experiment, the subset of cases that is not exposed
+to the main causal stimulus under investigation
+correlational studies — synonymous with “observational studies”
+cross-sectional observational studies — a research design which focuses
+on variation across spatial units at a single time unit
+data set — a collection of variable values for at least two observations;
+synonym for “data”
+data set dimensions — the spatial and time units that define a data set
+datum - the singular form of the word “data”
+experiments — research designs in which the researcher both controls and
+randomly assigns values of the independent variable to the participants
+external validity — the degree to which we can be confident that the results
+of our analysis apply not only to the participants and circumstances in
+the study, but also to the population more broadly construed
+field experiment — an experimental study that occurs in the natural setting
+where the subjects normally lead their lives
+focus group — a group of people brought together to engage in discussions
+of a topic of interest to a researcher, such as views of political candidates
+or policies toward undocumented immigrants
+internal validity — the degree to which a study produces high levels of
+confidence about whether the independent variable causes the dependent
+variable
+natural experiment — situations in nature that are not properly defined
+as experiments but the values of the independent variable arise naturally
+in such a way as to make it seem as if true random assignment by a
+researcher has occurred
+observational studies — research designs in which the researcher does
+not have control over values of the independent variable, which occur
+naturally; it is necessary that there be some degree of variability in the
+independent variable across cases, as well as variation in the dependent
+variable
+placebo — in an experiment, an innocuous stimulus given to the control
+group
+population — the entire set of cases to which our theory applies
+random assignment — when the participants for an experiment are
+assigned randomly to one of several possible values of X, the independent
+variable
+4 Research Design
+¢ random sampling - a method for selecting individual cases for a study
+in which every member of the underlying population has an equal
+probability of being selected
+¢ replication — a scientific process in which researchers implement the same
+procedures repeatedly in identical form to see if the relationships hold in
+a consistent fashion
+* research designs — the strategies that a researcher employs to make
+comparisons with the goal of evaluating causal claims
+e sample of convenience — a sample of cases from the underlying population
+in which the mechanism for selecting cases is not random
+¢ survey experiment — a survey research technique in which the interviewing
+process includes experimental randomization in the survey stimulus
+* time-series observational studies — a research design which focuses on
+variation within a single spatial unit over multiple time units
+® treatment group — in an experiment, the subset of cases that is exposed
+to the main causal stimulus under investigation
+EXERCISES
+i. Consider the following proposed relationships between an independent and
+a dependent variable. In each case, would it be realistic for a researcher to
+perform an experiment to test the theory? If yes, briefly describe what would
+be randomly assigned in the experiment; if no, briefly explain why not.
+(a) An individual’s level of religiosity (X) and his or her attitudes toward
+interracial marriage (Y).
+(b) Exposure to negative political ads (X) and political apathy (Y).
+(c) Military service (X) and attitudes toward foreign policy (Y).
+(d) A speaker’s personal characteristics (X) and persuasiveness (Y).
+2. Consider the relationship between education level (X) and voting turnout (Y).
+How would the design of a cross-sectional observational study differ from that
+of a time-series observational study?
+3. In the previous chapter (specifically, Section 3.3 titled “Why Is Studying
+Causality So Important? Three Examples from Sociology”), we gave examples
+of research problems. For each of these examples, identify the spatial unit(s)
+and time unit(s). For each, say whether the study was an experiment, a crosssectional
+observational study, or a time-series observational study.
+4. The beating of Rodney King by Los Angeles police officers on March 3,
+1991 precipitated widespread demonstrations against police brutality. By
+happenstance, the 1991 General Social Survey (GSS) was being administered
+4.4 Summary
+at the time of the beating. Almost half (44 percent) of respondents were
+interviewed prior to the Rodney King incident, the remainder (56 percent) after
+it. Describe a research design using these data that would allow you to examine
+the effect of the beating on citizens’ attitudes toward police. What Z variables
+would you include in your research?
+5. In Section 4.3.3 on time-series observational studies, we introduced the idea
+of how varying levels of media coverage of crime (X) might cause variation in
+public concern about crime (Y). Can you think of any relevant Z variables that
+we will need to control for, statistically, in such an analysis to be reasonably
+confident that the relationship between X and Y is causal?
+. Survey Research
+As you know by now, this book focuses on the use of statistical techniques
+in analyzing potentially causal relationships between variables in the social
+sciences. But where do the data that allow us to examine such relationships
+come from? In this chapter we discuss an especially important tool
+commonly used by sociologists and other social scientists for collecting
+data - survey research. From the voluminous literature on surveys, we
+selected several issues that are especially relevant for current purposes:
+modes of survey administration — face-to-face, self-administered, telephone,
+and web-based administrations; the use of already existing survey data
+sets — the General Social Survey, the American National Election Study,
+the International Social Survey Programme, and the World Values Survey;
+survey-based experiments; and types of probability sampling.
+WHY SURVEYS?
+Surveys are ubiquitous in social life. We typically read about (or listen to)
+the findings of one or more surveys every day — in newspapers; on broadcast
+media; in reports from local, state, or federal agencies; and, of course, in the
+social science research literature (Tourangeau, 2004). Political candidate
+preference polls, for instance, are commonplace, especially during election
+cycles. Surveys soliciting the public’s views on a wide variety of important
+issues of the day — race and ethnic relations, immigration, religious beliefs,
+criminal justice, and LGBTQ rights, among many others — are also fielded
+quite often by a variety of survey research organizations. Indeed, many of
+the organizations that specialize in conducting social science surveys have
+become, if not exactly household names, at least recognizable — the Roper
+Center for Public Opinion Research, the Pew Research Center, the Public
+Religion Research Institute, and the National Opinion Research Center,
+6.2.1
+5.2 Modes of Survey Administration
+among many others. The Roper Center’s mission statement, as stated on its
+website, is typical of most such organizations: “Our mission is to collect,
+preserve, and disseminate public opinion data; to serve as a resource to help
+improve the practice of survey research; and to broaden the understanding
+of public opinion through the use of survey data in the United States and
+around the world.”! Most (like those mentioned here) are nonpartisan. The
+strengths of such surveys lie in their ability to collect detailed information
+from large numbers of respondents on a range of topics and, assuming
+a probability sampling design, to allow users of the surveys to generalize
+findings from the sample of respondents to the population from which the
+sample was drawn using inferential statistics (see Section 5.3 below). As a
+result, surveys are especially important research tools of social scientists.
+MODES OF SURVEY ADMINISTRATION
+Surveys are very flexible data-gathering tools. When you think of a survey
+you might envision a self-administered paper-and-pencil questionnaire
+hand-delivered by a researcher to respondents at their workplaces, residences,
+or other locations (including classrooms), or sent through the (snail)
+mail. In practice, most modern social surveys are administered in a variety
+of formats, including face-to-face interviews, computer-assisted telephone
+interviews, and, increasingly, web-based administration, in addition to selfadministered
+questionnaires. Each survey type has its own strengths and
+weaknesses, as we review next.
+Face-to-Face In-Person Interviews
+The face-to-face interview format has been the gold standard for social
+surveys going back as far as the 1940s (Yeager et al., 2011). Compared
+to other methods of fielding surveys, face-to-face interviews have long
+been considered the most adept at yielding high-quality information from
+probability samples of respondents. Numerous studies have shown that
+the data from face-to-face interviews compare favorably with the data
+yielded by self-administered questionnaires and telephone and web-based
+interviews on most — though not all — dimensions. Compared to other
+modes of administration, for instance, the face-to-face interview format
+is especially adept at administering longer questionnaires; at allowing more
+complex questions; at encouraging interviewees to respond to open-ended
+1 Roper Center for Public Opinion Research: https://ropercenter.cornell.edu/. The websites
+for the other organizations mentioned are: https://pewresearch.org; https://prri.org; and
+http://norc.org.
+5.2.2
+5.2.3
+5 Survey Research
+questions; and at increasing overall survey (as opposed to item) response
+rates. On other characteristics, however, such as the ability of the interviewer
+to control question order, minimize item nonresponse, and avoid
+contamination by nonrespondents (for example, significant others who
+may be at home while the respondent is being interviewed), research
+shows that face-to-face interviews and telephone interviews are on a par;
+and on still other factors, such as avoiding socially desirable responses,
+race-of-interviewer effects, and per-interview costs, self-administered and,
+especially, web-based surveys have an advantage. Overall, however, most
+studies have found face-to-face interviews to be the most advantageous
+(Berrens et al., 2003; Chang and Krosnick, 2009; Dillman, 2011; Marsden
+and Wright, 2010; Yeager et al., 2011).7
+Unfortunately, the skyrocketing financial costs of face-to-face interviewing
+have rendered this mode of survey administration less and less
+feasible over time. Today, with the exception of government-sponsored surveys,
+face-to-face interviewing of large probability samples of respondents
+is more the exception than the rule (Yeager et al., 2011).°
+Self-Administered Questionnaires
+As we noted above, self-administered survey questionnaires are often
+mailed to a sample of respondents, who then answer the questions and
+(hopefully!) mail the completed questionnaire back to the researcher in
+the provided self-addressed, postage-paid envelope. Response rates to selfadministered
+surveys are often quite low; as a result, systematic follow-up
+by the researcher in the form of contacting nonrespondents is the key to
+increasing the likelihood of participation (Dillman, 2011).
+An alternative to mailing the questionnaire to selected respondents is
+to conduct what is referred to as “group interviews” in which the researcher
+distributes questionnaires to a group of respondents, such as a classroom
+of students. As a captive audience, response rates to group interviews are
+usually quite high. In practical terms, however, such captive audiences are
+rare, rendering group interviews much less common than other modes of
+survey administration.
+Telephone Interviews
+Telephone interviews gained prominence as a mode of survey data collection
+in the 1970s, for a variety of reasons. First, a large majority of U.S.
+? In their comparison of findings yielded by full-probability face-to-face interviews with
+non-full-probability web-based surveys, however, Simmons and Bobo (2015) found more
+similarities than differences across these two modes of survey administration.
+3 See Section 5.4 below for exceptions.
+5.2.4
+5.2 Modes of Survey Administration
+households, over 90 percent, had landline telephones by 1970, a figure that
+increased to approximately 96 to 97 percent by the early 2000s (Blumberg
+and Luke, 2021). Second, the development of random digit dialing (RDD)
+telephone technology meant that every household with a landline telephone
+had a chance of being included in a sample, making lists of housing units
+unnecessary and improving sample representativeness. Third, advances in
+computer-assisted telephone interviewing (CATI) allowed survey questionnaires
+to be formatted on an interviewer’s computer and the database to be
+compiled simultaneously with the interview, reducing the time, labor, and
+cost involved in administering telephone surveys. Finally, by the 1970s the
+logistical limitations of self-administered questionnaires, and the skyrocketing
+costs of face-to-face interviewing, combined to substantially increase
+the popularity of telephone interviewing as a cost-effective alternative mode
+of survey data collection.
+Since the early 2000s, however, the terrain has changed dramatically,
+and telephone interviewing has fallen on difficult times (Couper and
+Bosnjak, 2010). The portion of U.S. households with landline telephones
+has steadily declined as cell phone use has become widespread; by 2021,
+68 percent of adults lived in wireless-only households (Blumberg and Luke,
+2021). The impact of this change on telephone interviewing as a mode of
+survey data collection has been tremendous. Diminishing rates of landline
+telephone use, increased rates of cellular use, and declining response rates to
+both has meant that RDD telephone samples of U.S. households are now
+infrequently used as the sole method of survey data collection (Lavrakas
+et al., 2017). Instead, the trend is now toward mixed-mode surveys that
+combine two or more modes of data collection (Olson et al., 2021).
+Web-Based Surveys
+Web-based surveys are the most recent innovation in survey data collection.
+This mode of administration has experienced a substantial surge
+in popularity among social scientists over the past two decades. There
+are now several professional survey research firms and organizations that
+specialize in conducting web-based surveys for their clients, who may
+include academic, government, media, and/or private sector practitioners.
+The best of these firms combine probability sampling methods with the
+reach and capabilities of the Internet to yield samples of respondents
+more quickly and affordably than other modes of survey administration,
+especially face-to-face interviews (Dillman, Smyth, and Christian, 2014).
+One example among many of the kind of social science research that
+can be conducted using a web-based survey is a study by Weitzer and Tuch
+(2006) in which they contracted with the survey research firm Knowledge
+5.2.5
+5 Survey Research
+Networks, Inc. (hereafter, KN) to survey a national sample of African
+American, Latino, and white respondents in an analysis of racial and ethnic
+differences in experiences with policing.4 KN used a two-stage process of
+sample selection: first, they selected an RDD sample of households from
+a sampling frame consisting of the entire U.S. telephone population;> and
+second, they contacted the sampled households to solicit their participation
+in KN’s “KnowledgePanel” of households. Any household with a landline
+telephone had a chance of being selected for the KN panel, including
+computer users and nonusers alike.® At the time of the study KN had a
+web-enabled panel of more than 25,000 households from which adults
+were randomly selected to respond to a maximum of four surveys a month
+for a period of two to three years, after which they were rotated off
+the panel. In essence, national probability samples of respondents were
+readily available to participate in online interviewing, which drastically
+reduced the time and cost required to collect data from large, representative
+samples of respondents. The data yielded by KN closely mirrored the U.S.
+population at the time on key demographic, geographic, economic, and
+social characteristics.’
+Given their popularity and advantages, are web-based surveys likely
+to replace other modes of survey data collection anytime soon? We agree
+with the conclusion of Couper and Bosnjak (2010) that, for the foreseeable
+future at least, web-based surveys are likely to remain one, but not the only,
+data collection tool available to survey researchers.®
+Survey-Based Experiments
+In Chapter 4 (Section 4.2.2) we briefly mentioned survey-based experiments.
+In this section we delve a bit deeper into this increasingly common
+4 Knowledge Networks, Inc. was founded in 1998. Between 1998 and 2011, when it
+became part of the global market research firm GfK (which stands for “Growth for
+Knowledge”), KN was one of the preeminent web-based survey research firms in the U.S.
+Other organizations that specialize in probability panels include NORC’s AmeriSpeak,
+Gallup, and Pew.
+5° The survey was fielded in 2002, before the widespread popularity of cell phones.
+® Households without computers were provided hardware and connectivity by KN.
+7 It is important to note that, when using panels for survey research, sample bias can occur
+at different stages. First, respondents consent to become panel members; this is referred
+to as the panel acceptance rate. At the time of the study, KN’s panel acceptance rate was
+40 percent, calculated by standards established by the American Association for Public
+Opinion Research (Olson et al., 2021). Second, the within-survey completion rate - or
+percentage of panel members who completed the questionnaire among those who received
+it — was 67 percent. The margin of sampling error for parameter estimates was +2 percent
+for the total sample and +4 percent for each racial/ethnic group. See Weitzer and Tuch
+(2006) for a full discussion of the sample design.
+See Couper (2017) for an excellent review of recent changes in, and challenges facing,
+survey research.
+co
+5.2 Modes of Survey Administration 94
+method of combining the best of survey and experimental designs — the high
+external validity of surveys and the high internal validity of experiments —
+in order to increase confidence in our causal inferences.
+As we saw in Chapter 4, surveys that are based on probability
+sampling have the major advantage of being able to generalize findings
+from the sample to the population from which the sample was drawn.
+Experiments, on the other hand, typically do not use probability sampling
+methods to generate pools of subjects and so suffer from low external
+validity. Conversely, experiments are much stronger than surveys on
+internal validity, i.e., the ability to clearly identify cause and effect, due
+to the randomization of respondents to experimental conditions. Surveybased
+experiments are designed to maximize both internal and external
+validity. Such population-based survey experiments — as they are often
+referred to because the samples analyzed are drawn from a population — are
+viewed by many social scientists as one of the most consequential changes
+in survey research methodology in decades (Sniderman and Druckman,
+2011, page 102).
+How might a survey-based experiment actually be designed and
+implemented? Let’s consider an example. Hanson (2006) examined the
+effects of race and gender on young African American and white women’s
+perceptions of discrimination in high-school STEM (Science, Technology,
+Engineering, and Math) classrooms. Using a web-based, nationally representative
+survey, she embedded a series of four randomly assigned vignettes
+in the questionnaire that allowed her to isolate the effects of race and
+gender on perceived barriers in science education. Three of the vignettes
+were narrated by a young African American woman and the fourth was
+narrated by a young white woman. Respondents clicked on the narrator’s
+picture to hear her vignette story. Both the race of the narrator and the
+content of her vignette, focusing either on race- or gender-based barriers
+in the science classroom, were varied. Thus, in one vignette the narrator
+identified race as the key obstacle to her pursuit of science education; in
+one she identified gender; and in one both race and gender were identified
+as problems. There was also a race- and gender-neutral vignette that served
+as the comparison group. The vignettes were then randomly assigned to
+young African American and white women survey respondents, with each
+respondent assigned a single vignette. This design allowed the researcher to
+isolate the effects of race and gender on young African American and white
+women’s evaluations of science experiences.
+The results of Hanson’s study showed that young African American
+women were more likely than young white women to report both race and
+gender as inhibiting factors in their high-school science class experiences.
+They were also more likely to view race as opposed to gender as the more
+5.3.1
+5 Survey Research
+important problem. Moreover, African American women were more likely
+to mention race as a problem for young women in the science classroom
+when they were asked about the narrator in the vignette than when they
+were asked about their own experiences. A traditional survey format could
+not have as effectively teased out the complex interplay of race and gender
+in shaping the science education experiences of young African American
+women.
+__ ALREADY EXISTING SURVEY DATA SETS
+In practice, the decision as to which mode of administration a survey
+researcher employs reflects, in substantial part, the availability of resources.
+Due to the prohibitive costs involved, individual researchers are rarely
+in a position to field large, representative surveys — whether face-toface,
+telephone, or web-based — without substantial external funding.
+Fortunately, a number of very high-quality existing survey data sets are
+available that allow social scientists to pursue their research interests. Such
+data sets are often referred to as secondary data because they are not
+collected by an individual researcher her- or himself, in which case the
+methodology would be referred to as primary data collection.” Below, we
+review several of the most widely analyzed of these.
+General Social Survey (GSS)
+The GSS is based on a full-probability sampling design and is representative
+of the noninstitutionalized adult (eighteen years of age and older) population
+of the United States. The GSS has been fielded yearly between 1972
+and 1993 and biennially since 1994 by the National Opinion Research
+Center (NORC) at the University of Chicago.!? Sample sizes are large,
+averaging approximately 1500 respondents per year in the 1972 through
+1993 surveys and 2500 respondents per year in the 1994 through 2018
+surveys. The GSS is one of the most highly respected and widely analyzed
+omnibus surveys in the social sciences.!! It includes questions on a broad
+range of topics — attitudes, values, beliefs, and demographics, among many
+others — of interest to sociologists, political scientists, social psychologists,
+and other social scientists.
+? Data collection in which the researcher constructs the questionnaire and contracts with
+a professional survey research firm (such as GfK) to administer the survey qualifies as
+primary data collection.
+10 There was no GSS in 1979, 1981, or 1992.
+'l For a complete discussion of sampling methodology in the GSS, see Smith et al. (2019).
+5.3.2
+5.3.3
+5.3 Already Existing Survey Data Sets
+American National Election Study (ANES)
+The ANES is a survey fielded biennially by the University of Michigan
+to a nationally representative sample of the noninstitutionalized adult
+population of the United States. The ANES has been conducted in every
+presidential and midterm election year since 1948, mostly by face-to-face
+interviews; since 2012 the ANES has employed both face-to-face and webbased
+modes of administration.!* In presidential election years, both a preelection
+and a post-election interview are administered; in midterm election
+years, only a post-election interview is fielded. Panel studies are also
+periodically administered by the ANES. The ANES is a highly respected
+source of survey data on elections and voter behavior as well as public
+Opinion on important issues of the day, including topics that are not
+directly related to elections (for instance, immigration, race, and ethnicity).
+Information on the data and sampling methodology can be found in ANES
+(2021) at www.electionstudies.org.
+International Social Survey Programme (ISSP)
+The ISSP has fielded annual surveys since 1985 in a growing number
+of countries worldwide (currently, 43). The surveys are administered
+to national probability samples of adult respondents by professional
+survey research organizations in each participating nation either by selfadministered
+supplements to regular annual surveys or by stand-alone mail
+surveys, depending on the country and the year.!° The ISSP is a source of
+high-quality secondary data especially useful for social science researchers
+interested in comparative/international studies. Unlike the GSS, which (as
+noted above) includes a few questions about a vast array of issues, the
+ISSP is a topical or “modular” data set. Each ISSP survey focuses on a
+single substantive issue such as the environment, inequality, gender roles,
+health and healthcare, and the role of government, among many others.
+By focusing on one rather than a multitude of areas, ISSP data provide
+more in-depth coverage on that topic than a traditional survey is able to
+do. Moreover, the ISSP topical modules are replicated periodically so that
+researchers can analyze change over time. Of the eleven different topical
+modules that have been fielded since the inaugural ISSP survey in 1985,
+all but two have been replicated at least once, with several having been
+12 Originally known as the Michigan Election Studies, the “ANES” moniker came into being
+in 1977 when the National Science Foundation began funding the data collection. For
+a detailed comparison of face-to-face and web-based modes of survey administration,
+including an analysis of mode differences in findings, see Guggenheim et al. (2019).
+13 For full details on the survey methodology of the ISSP, see ISSP (2016).
+5.3.4
+5 Survey Research
+replicated multiple times. The advantages of replicated administrations are
+that they allow for a richer, more nuanced study of the topic at hand
+because of the sheer number of questions asked and the fact that they allow
+for analysis of over-time trends. The disadvantage is that if we have no
+scholarly interest in the topic of a particular module, that year — as well
+as all of the years in which the module was replicated — is lost to us as a
+source of data.
+World Values Survey (WVS)
+The WVS (Inglehart et al., 2014) is the product of an international network
+of social scientists. First fielded in 1981, the surveys explore changing
+cultural values; attitudes about family, gender roles, and religion; tolerance;
+and a range of other issues among respondents in nearly 100 countries
+using representative samples of adults in each participating nation. Data
+are collected in waves: wave 1 data were collected in 1981-84, wave 2 in
+1989-93, wave 3 in 1994-98, wave 4 in 1999-2004, wave S in 2005-09,
+wave 6 in 2010-15, and wave 7 in 2017-19.'4 Samples are representative
+of all people aged eighteen years and older who are residing in private
+households in each country, regardless of their nationality, citizenship, or
+language.
+_ PROBABILITY SAMPLING
+We conclude our treatment of survey research with an overview of the various
+kinds of probability sampling plans that are part of the methodological
+toolkits of social scientists.
+The primary distinction in sampling methodology is between probability
+and nonprobability sampling. Consistent with our focus on inferential
+statistical methods in this book, we discuss probability sampling only. This
+is not to say that nonprobability samples have no place in social science
+research, nor that quantitative research is the only “good” kind of research.
+It is to say, however, that probability sampling is a necessary prerequisite
+for yielding representative samples.
+The distinguishing feature of probability sampling is that every element
+— often, though not necessarily, people — in the population to which
+we want to generalize our findings has a known, nonzero probability of
+being included in the sample.!° Because it is rarely if ever possible for an
+'4 At the time of this writing, wave 7 data collection was still ongoing.
+'S Contrast this with nonprobability sampling plans. If we stand on a street corner asking
+passersby to participate in a survey, only those people who happen to be walking by at
+5.4.1
+5.4.2
+5.4 Probability Sampling 95
+individual researcher to collect data from all subjects in a large population,
+sampling is an essential part of survey design. Indeed, much of empirical
+social science depends upon meticulously planned and executed sampling
+plans in order to assure that the data we collect, and which we use to test
+our causal explanations, are unbiased. Otherwise, the generalizability of
+our findings will be unacceptably low.
+Simple Random Samples
+Simple random samples (SRS) are the most basic kinds of EPSEM samples
+(equal probability of selection method). In an SRS not only does every
+member of the population have a known, nonzero probability of being
+included in the sample, the probabilities of selection are all equal. For
+instance, say you wish to learn how the 2000 freshmen at your university
+are adjusting to college life. Lacking the time and financial resources
+necessary to interview all 2000 members of the population, you decide
+instead to take an SRS of 250 students to whom a self-administered
+questionnaire will subsequently be sent. You first obtain a comprehensive
+list of all freshman (the sampling frame), number the list from 1 to 2000,
+and then consult a table of random numbers, selecting for inclusion in
+the sample the first 250 students whose numbers appear in the table.
+This procedure yields a simple random sample of freshmen in which each
+student in the population has the same probability of being included in the
+sample, 250/2000, or 0.125.
+Systematic Random Samples
+When the population from which a sample is to be drawn is large,
+constructing a simple random sample can be quite tedious and timeconsuming.
+A commonly used alternative to an SRS that requires less effort
+in sample selection is referred to as systematic random sampling. In this
+method the researcher selects for inclusion in the sample every nth case
+after a random start. Returning to our example above, in order to draw a
+systematic random sample of 250 freshmen from our population of 2000,
+we would randomly choose a number between 1 and 8 (2000/250, which
+is the sampling fraction) to identify the first student selected for the sample
+and then choose every eighth student thereafter. So, for example, if we
+began with student #3, the second student selected would be #11, followed
+by #19, etc., until we reach the sample size of 250.
+the time we are soliciting participants for our study have any chance of being included in
+our sample.
+5.4.3
+5.4.4
+5 Survey Research
+Strictly speaking, systematic random samples do not meet the EPSEM
+equal probability of selection requirement because after the first student is
+randomly chosen for inclusion in the sample, the remaining students do
+not all have the same probability of being selected; rather, only students
+who are separated by eight cases have a nonzero probability of inclusion.
+Nevertheless, if there is no periodicity in the list of population elements,
+systematic random sampling and simple random sampling are essentially
+the same.
+Stratified Random Sampling
+It is oftentimes the case that researchers possess information about the
+population from which they plan to sample. If, for instance, we wish to
+study differences among urban, suburban, and rural dwellers on attitudes
+toward capital punishment, information about the share of the population
+each of these three groups represent could be used to improve the accuracy
+of our sample. Let’s say we know that 45 percent of the population
+resides in urban areas, 40 percent in suburban areas, and 15 percent in
+rural areas. Armed with this information we would stratify, i.e., divide,
+the population into three groups according to residence type and then
+randomly sample individuals from each group, being sure to include in
+the sample 45 percent urban dwellers, 40 percent suburban dwellers,
+and 15 percent rural dwellers. This kind of sampling plan, known as
+proportionate stratified random sampling, eliminates sampling error on
+the place of residence variable because each group’s representation in the
+sample is exactly proportional to its population share. Most large surveys
+incorporate stratified random sampling.
+Multistage Cluster Sampling
+Each of the sampling plans discussed above requires a sampling frame — a
+listing of population elements from which the sample is to be drawn. In the
+case of large-scale social surveys, however, such listings do not typically
+exist. In such instances a cluster sample is the appropriate alternative.
+Clusters are usually geographic units such as counties or metropolitan
+areas or city blocks, all of which cam be enumerated. The first stage of a
+multistage cluster sample consists of a random sample of clusters, which are
+referred to as the primary sampling units, or PSUs. In many large surveys
+the PSUs are metropolitan areas; block groups within the PSUs are often the
+second stage; individual blocks are sampled at the third stage; households at
+the fourth stage; and, ultimately, randomly chosen individuals from within
+the selected households.
+5.4 Probability Sampling
+Multistage cluster sampling is a common method of generating representative
+samples from large populations. Its primary disadvantage is that
+sampling error exists at each stage of the process — the selected clusters
+are representative of all clusters within a margin of sampling error, as
+are, analogously, the selected block groups, households, and individuals.
+On balance, though, multistage cluster sampling is an accepted method of
+sampling from large, geographically dispersed populations.
+CONCEPTS INTRODUCED IN THIS CHAPTER
+computer-assisted telephone interviewing (CATI) — a method of administering
+telephone surveys in which interviewers ask questions of respondents
+and enter their answers into a preprogramed questionnaire, substantially
+reducing the labor and cost of data collection compared to
+face-to-face interviewing
+EPSEM samples — samples of respondents collected by equal probability
+of selection methods that assure every element in the population has a
+known, nonzero probability of being included in the sample
+face-to-face interview — a mode of survey data collection in which the
+interviewer and respondent are in the same physical space while conducting
+the interview, often though not necessarily the respondent’s home
+multistage cluster samples — a sampling design used in surveys of large
+populations when a listing of population elements to be sampled from is
+not feasible
+primary data collection — data that are collected by the individual
+researcher him- or herself
+secondary data — data that are collected by entities other than the
+individual researcher, such as government or nonprofit organizations,
+that are subsequently made available to researchers so they can conduct
+their studies
+self-administered survey questionnaires — paper-and-pencil questionnaires
+that are mailed or hand-delivered to respondents to fill out and
+return to the researcher
+simple random samples — samples in which each element in the
+population has the same probability of being included in the sample
+stratified random samples — samples that use demographic information
+about the population in order to stratify, or divide, the population into
+homogeneous subgroups from which to sample in an effort to reduce the
+sampling error of the sample and thereby improve representativeness
+survey-based experiments — surveys that embed random assignment to
+conditions in the context of a probability sample survey in order to
+maximize both the internal and external validity of a study
+5 Survey Research
+° survey research — a commonly used method of collecting information
+from large numbers of respondents who are usually selected by
+probability sampling plans
+® systematic random samples — a method of random sampling that reduces
+the effort involved in selecting elements from the population to be
+included in the sample by selecting every mth case after a random start
+* web-based surveys - a mode of survey administration that combines
+probability sampling with the reach and availability of the Internet in
+order to yield large representative samples of respondents at less cost
+than most other methods of survey data collection
+EXERCISES
+i. Surveys are very flexible data gathering tools. What features of surveys justify
+this statement?
+Surveys are often used to measure public opinion. Discuss the ways in which
+surveys are likely to be more optimal than experiments in this context.
+». Surveys tend to be high on external validity but low on internal validity.
+Conversely, experiments tend to be low on external validity but high on internal
+validity. Discuss what these terms mean, and their implications for research
+design in the social sciences.
+“. Discuss how survey-based experiments address the issues raised in Exercise 3.
+How do survey-based experiments increase the likelihood of identifying cause
+and effect between independent and dependent variables?
+5. Describe a research question that you might be interested in examining using
+either the GSS or ANES data sets. Then describe how that research question
+could be expanded by using either the ISSP or WVS data sets.
+6. Select an area of research interest to you. How would you create a surveybased
+experiment that might provide some special insights into your research
+question?
+7. Survey research is normally done using probability samples. Under what
+circumstances would you be justified in analyzing data from a non-probability
+sample?
+Measuring Concepts of Interest
+Although what social scientists care about is discovering whether causal
+relationships exist between concepts, what we actually examine is statistical
+associations between variables. Therefore it is critical that we have a
+clear understanding of the concepts that we care about so we can measure
+them in a valid and reliable way. In this chapter we focus on one of the
+critical tasks in the process of evaluating causal theories: measurement.
+As we discuss the importance of measurement, we use several examples
+from the sociological literature, such as the concept of racial tolerance. We
+know that racial tolerance and intolerance is a “real” thing — that it exists to
+varying degrees in the hearts and minds of people. But how do we go about
+measuring it?
+I know it when I see it
+—Associate Justice of the United States Supreme Court Potter Stewart,
+in an attempt to define “obscenity” in a concurring opinion in Jacobellis
+v. Ohio (1964)
+GETTING TO KNOW YOUR DATA: EVALUATING MEASUREMENT
+We have emphasized the role of theory in social science. That is, we care
+about causal relationships between concepts that interest us as sociologists.
+At this point, you are hopefully starting to develop theories of your own
+about society. If these original theories are in line with the rules of the
+road that we laid out in Chapter 1, they will be causal, general, and
+parsimonious. They may even be elegant and clever.
+But at this point, it is worth pausing and thinking about what a theory
+really is and is not. To help us in this process, take a look back at Figure 1.2.
+A theory, as we have said, is merely a conjecture about the possible causal
+6 Measuring Concepts of Interest
+relationship between two or more concepts. As scientists, we must always
+resist the temptation to view our theories as somehow supported until
+we have evaluated evidence from the real world, and until we have done
+everything we can with empirical evidence to evaluate how well our theory
+does through the four causal hurdles we identified in Chapter 3. In other
+words, we cannot evaluate a theory until we have gone through the rest of
+the process depicted in Figure 1.2. The first part of this chapter deals with
+operationalization, or the movement of variables from the rather abstract
+conceptual level to the very real measured level. We can conduct hypothesis
+tests and make reasonable evaluations of our theories only after we have
+gone carefully through this important process with all of our variables.
+If our theories are statements about relationships between concepts,
+when we look for evidence to test our theories, we are immediately
+confronted with the reality that we do not actually observe those concepts.
+Many of the concepts that we care about in sociology, as we will see shortly,
+are inherently elusive and downright impossible to observe empirically in
+a direct way, and sometimes incredibly difficult to measure quantitatively.
+For this reason, we need to think very carefully about the data that we
+choose to evaluate our theories.
+Until now, we have seen many examples of data, but we have not
+discussed the process of obtaining data and putting them to work. If
+we think back to Figure 1.2, we are now at the stage where we want
+to move from the theoretical-conceptual level to the empirical-measured
+level. For every theoretical concept, there are multiple operationalization
+or measurement strategies. As we discussed in the Chapter 4, one of the
+first major decisions that one needs to make is whether to conduct an
+experiment or some form of observational test. In this chapter, we assume
+that you have a theory and that you are going to conduct an observational
+test of your theory.
+A useful exercise, once you have developed an original theory, is to
+draw your version of Figure 1.2 and to think about what would be the
+ideal setup for testing your theory. What would be the best setup, a crosssectional
+design or a time-series design? Once you have answered this
+question and have your ideal time and spatial dimensions in hand, what
+would be the ideal measure of your independent and dependent variables?
+Having gone through the exercise of thinking about the ideal data, the
+first instinct of most students is to collect their own data, perhaps even to
+do so through a survey.! In our experience, beginning researchers almost
+' A survey is a particularly cumbersome choice because, at least at most universities, you
+would need to have approval for conducting your survey from the Human Subjects
+Research Committee.
+6.2 Measurement: Challenges of Quantifying Humanity
+always underestimate the difficulties and the costs (in terms of both time
+and money) of collecting one’s own data. We strongly recommend that you
+look to see what data are already available for you to use.
+For a social science researcher, one of the great things about the era
+in which we live is that there is a nearly endless supply of data that are
+available from websites and other easily accessible resources.* But a few
+words of caution: Just because data are easily available on the Web does
+not mean that these data will be perfectly suitable to the particular needs
+of your hypothesis test. What follows in the rest of this chapter is a set
+of considerations that you should have in mind to help you determine
+whether or not a particular set of data that you have found is appropriate
+for your purposes, and to help you to get to know your data once you have
+loaded them into a statistical program. We begin with the all-important
+topic of variable measurement. We describe the problems of measurement
+and the importance of measuring the concepts in which we are interested
+as precisely as possible. During this process, you will learn some thinking
+skills for evaluating the measurement strategies of scholarship that you
+read, as well as learn about evaluating the usefulness of measures that you
+are considering using to test your hypotheses.
+We begin the section on measurement in the social sciences generally.
+We focus on examples from economics and psychology, two social sciences
+that are at rather different levels of agreement about the measurement of
+their major variables. In sociology, we have a complete range of variables in
+terms of the levels of agreement about how they should be measured. We
+discuss the core concepts of measurement and give some examples from
+sociological research. Throughout our discussion of these core concepts,
+we focus on the measurements of variables that take on a numeric range
+of values we feel comfortable treating the way that we normally treat
+numeric values. Toward the end of the chapter, when we discuss the basics
+of getting to know your data with a software program, we will discuss this
+further and focus on some variable types that can take different types of
+nonnumeric values.
+| SOCIAL SCIENCE MEASUREMENT: THE VARYING CHALLENGES
+OF QUANTIFYING HUMANITY
+Measurement is a “problem” in all sciences — from the physical sciences
+of physics and chemistry to the social sciences of sociology, economics,
+2 One resource that is often overlooked is your school’s library. While libraries may seem oldfashioned,
+your school’s library may have purchased access to data sources and librarians
+are often experts in the location of data from the Web.
+6 Measuring Concepts of Interest
+political science, psychology, and the rest. But in the physical sciences, the
+problem of measurement is often reduced to a problem of instrumentation,
+in which scientists develop well-specified protocols for measuring, say, the
+amount of gas released in a chemical reaction or the amount of light given
+off by a star. The social sciences, by contrast, are younger sciences, and
+scientific consensus on how to measure our important concepts is rare.
+Perhaps more crucial, though, is the fact that the social sciences deal with
+an inherently difficult-to-predict subject matter: human beings.
+The problem of measurement exists in all of the social sciences. It
+would be wrong, though, to say that it is equally problematic in all of
+the social science disciplines. Some disciplines pay comparatively little heed
+to issues of measurement, whereas others are mired nearly constantly in
+measurement controversies and difficulties.
+Consider the subject matter in much research in economics: dollars (or
+euros, or yen, or what have you). If the concept of interest is “economic
+output” (or “Gross Domestic Product,” GDP), which is commonly defined
+as the total sum of goods and services produced by labor and property in a
+given time period, then it is a relatively straightforward matter to obtain an
+empirical observation that is consistent with the concept of interest.? Such
+measures will not be controversial among the vast majority of scholars.
+To the contrary, once economists agree on a measure of economic output,
+they can move on to the next (and more interesting) step in the scientific
+process — to argue about what forces cause greater or less growth in
+economic output. (That’s where the agreement among economists ends.)
+Not every concept in economics is measured with such ease, however.
+Many economists are concerned with poverty: Why are some individuals
+poor whereas others are not? What forces cause poverty to rise or fall over
+time? Despite the fact that we all know that poverty is a very real thing,
+measuring who is poor and who is not poor turns out to be a bit tricky.
+The federal government defines the concept of poverty as “a set of income
+cutoffs adjusted for household size, the age of the head of the household,
+and the number of children under age 18.”4 The intent of the cutoffs is to
+describe “minimally decent levels of consumption.”> There are difficulties
+in obtaining empirical observations of poverty, though. Among them,
+consider the reality that most Western democracies (including the United
+3 For details about how the federal government measures GDP, see www.bea.gov.
+4 See www.census.gov/hhes/www/poverty/poverty.html.
+* Note a problem right off the bat: What is “minimally decent”? Do you suspect that what
+qualified as “minimally decent” in 1950 or 1985 would be considered “minimally decent”
+today? This immediately raises issues of how sensible it is to compare the poverty rates
+from the past with those of today. If the floor of what is considered minimally decent
+continues to rise, then the comparison is problematic at best, and meaningless at worst.
+6.2 Measurement: Challenges of Quantifying Humanity 403
+States) have welfare states that provide transfer payments — in the form
+of cash payments, food stamps, or services like subsidized healthcare — to
+their citizens below some income threshold. Such programs, of course, are
+designed to minimize or eliminate the problems that afflict the poor. When
+economists seek to measure a person’s income level to determine whether
+or not he is poor, should they use a “pretransfer” definition of income —
+a person’s or family’s income level before receiving any transfer payments
+from the government — or a “posttransfer” definition? Either choice carries
+some negative consequences. Choosing a pretransfer definition of income
+gives a sense of how much the private sector of the economy is failing.
+On the other hand, a posttransfer definition gives a sense of how much
+welfare-state programs are falling short and how people are actually living.
+As the “Baby Boom” generation in the United States continues to age,
+though, more and more people are retiring from work. Using a pretransfer
+measure of poverty means that researchers will not consider Social Security
+payments — the U.S.’s largest source of transfer payments by far — and
+therefore the (pretransfer) poverty rate should grow rather steadily over
+the next few decades, regardless of the health of the overall economy. This
+might not accurately represent what we mean by “poverty” (Danziger and
+Gottschalk, 1983).
+If, owing to their subject matter, economists rarely (but occasionally)
+have measurement obstacles, the opposite end of the spectrum would be
+the discipline of psychology. The subject matter of psychology - human
+behavior, cognition, and emotion — is rife with concepts that are extremely
+difficult to measure. Consider a few examples. We all know that the concept
+of “depression” is a real thing; some individuals are depressed, and others
+are not. Some individuals who are depressed today will not be depressed as
+time passes, and some who are not depressed today will become depressed.
+Yet how is it possible to assess scientifically whether a person is or is not
+depressed?® Why does it matter if we measure depression accurately? Recall
+the scientific stakes described at the beginning of this chapter: If we don’t
+measure depression well, how can we know whether remedies like clinical
+therapy or chemical antidepressants are effective?” Psychology deals with a
+variety of other concepts that are notoriously slippery, such as the clinical
+6 Since 1952, the American Psychological Association has published the Diagnostic and
+Statistical Manual of Mental Disorders, now in its fifth edition (called DSM 5), which
+diagnoses depression by focusing on four sets of symptoms that indicate depression: mood,
+behavioral symptoms such as withdrawal, cognitive symptoms such as concentration, and
+somatic symptoms such as insomnia.
+7 In fact, the effectiveness of clinical “talk” therapy is a matter of some contention among
+psychologists. See “Married with Problems? Therapy May Not Help,” The New York
+Times, April 19, 2005.
+6.3.1
+6 Measuring Concepts of Interest
+focus on “anxiety,” or the social-psychological focus on concepts such as
+“stereotyping” or “prejudice” (which, of course, are also of concern to
+sociologists).
+Sociology, in our view, lies somewhere between the extremes of
+economics and psychology in terms of how frequently we encounter serious
+measurement problems. In Section 6.4 we describe the measurement controversies
+surrounding a concept that is especially important to sociology —
+racial/ethnic tolerance. But first, in the next section, we describe some key
+issues that social scientists need to grapple with when measuring their
+concepts of interest.
+PROBLEMS IN MEASURING CONCEPTS OF INTEREST
+We can summarize the problems of measuring concepts of interest in
+preparation for hypothesis testing as follows: First, you need to make
+sure that you have conceptual clarity. Next, settle on a reasonable level of
+measurement. Finally, ensure that your measure is both valid and reliable.
+After you repeat this process for each variable in your theory, you are ready
+to test your hypothesis.
+Unfortunately, there is no clear map to follow as we go through these
+steps with our variables. Some variables are very easy to measure, whereas
+others, because of the nature of what we are trying to measure, will always
+be elusive. As we will see, debates over issues of measurement are at the
+core of many interesting fields of study in sociology.
+Conceptual Clarity
+The first step in measuring any phenomenon of interest to sociologists is
+to have a clear sense of what the concept is that we are trying to measure.
+In some cases, like the ones we subsequently discuss, this is an exceedingly
+revealing and difficult task. It requires considerably disciplined thought to
+ferret out precisely what we mean by the concepts about which we are
+theorizing. But even in some seemingly easy examples, this is more difficult
+than might appear at first glance.
+Consider a survey in which we needed to measure a person’s income.
+That would seem easy enough. Once we draw our sample of adults,
+why not just ask each respondent, “What is your income?” and offer
+a range of values, perhaps in increments of $10,000 or so, on which
+respondents could place themselves. What could be the problem with such
+a measure? Imagine a nineteen-year-old college student whose parents are
+very wealthy, but who has never worked herself, answering such a question.
+6.3.2
+6.3 Problems in Measuring Concepts of Interest
+How much income has that person earned in the last year? Zero. In such
+a circumstance, this is the true answer to such a question. But it is not
+a particularly valid measure of her income. We likely want a measure of
+income that reflects the fact that her parents earn a good deal of money,
+which affords her the luxury of not having to work her way through
+school as many other students do. That measure should place the daughter
+of wealthy parents ahead of a relatively poor student who works forty
+hours a week and carries a full load just to pay her tuition. Therefore, we
+might reconsider our seemingly simple question and ask instead, “What
+is the total amount of income earned in the most recently completed tax
+year by you and any other adults in your household, including all sources
+of income?” This measure puts the nonworking child of wealthy parents
+ahead of the student from the less-well-off family. And, for most social
+science purposes, this is the measure of “income” that we would find most
+theoretically useful.®
+At this point, it is worth highlighting that the best measure of income —
+as well as that of most other concepts — depends on what our theoretical
+objectives are. The best measure of something as simple as a respondent’s
+income depends on what we intend to relate that measure to in our
+hypothesis testing.
+Reliability
+An operational measure of a concept is said to be reliable to the extent
+that it is repeatable or consistent; that is, applying the same measurement
+rules to the same case or observation will produce identical results. An
+unreliable measure, by contrast, would produce inconsistent results for the
+same observation. For obvious reasons, all scientists want their measures
+to be reliable.
+Perhaps the most simple example to help you understand this is your
+bathroom scale. Say you step up on the scale one morning and the scale
+tells you that you weigh 150 pounds. You step down off the scale and
+it returns to zero. But have you ever not trusted that scale reading, and
+thought to yourself, “Maybe if I hop back up on the scale, ’ll get a number
+I like better”? That is a reliability check. If you (immediately) step back on
+the scale, and it tells you that you now weigh 146 pounds, your scale is
+unreliable, because repeated measures of the same case — your body at that
+particular point in time — produced different results.
+8 The same issues would arise in assessing the income of retired people who no longer
+participate in the workforce.
+6.3.3
+6 Measuring Concepts of Interest
+To take our bathroom scale example to the extreme, we should not
+confuse over-time variability with unreliability. If you wake up one week
+later and weigh 157 instead of 150 pounds, that does not necessarily mean
+that your scale is unreliable (though that might be true). Perhaps you
+substituted french fries for salads at dinner in the intervening week, and
+perhaps you exercised less vigorously or less often.
+Reliability is often an important issue when scholars need to code
+events or text for quantitative analysis. For example, if a researcher was
+trying to code the text of news coverage that was favorable or unfavorable
+toward the legalization of medical marijuana, he would develop some
+specific coding rules to apply to the text — in effect, to count certain
+references as either “pro” or “con” with respect to legalization. Suppose
+that, for the coding, the researcher employs a group of students to code the
+text — a practice that is common in this kind of research. A reliable set of
+coding rules would imply that, when one student applies the rules to the
+text, the results would be the same as when another student takes the rules
+and applies them to the same text. An unreliable set of coding rules would
+imply the opposite, namely, that when two different coders try to apply the
+same rules to the same news articles, they reach different conclusions.” The
+same issues arise when one codes things such as events by using newspaper
+coverage. 10
+Measurement Bias and Reliability
+One of the concerns that comes up with any measurement technique
+is measurement bias, which is the systematic over-reporting or underreporting
+of values for a variable. Although measurement bias is a serious
+problem for anyone who wants to know the “true” values of variables
+for particular cases, it is less of a problem than you might think for
+theory-testing purposes. To better understand this, imagine that we have
+to choose between two different operationalizations of the same variable.
+Operationalization A is biased but reliable, and Operationalization B is
+unbiased but unreliable. For theory-testing purposes we would greatly
+prefer the biased but reliable Operationalization A!
+You will be better able to see why this is the case once you have an
+understanding of statistical hypothesis testing from Chapter 9 and beyond.
+For now, though, keep in mind that as we test our theories we are looking
+for general patterns between two variables. For instance, with higher values
+? Of course, it is possible that the coding scheme is perfectly reliable, but the coders
+themselves are not.
+10 There are a variety of tools for assessing reliability, many of which are beyond the scope
+of this discussion.
+6.3.4
+6.3 Problems in Measuring Concepts of Interest
+of X, do we tend to see higher values of Y, or with higher values of X, do we
+tend to see lower values of Y? If the measurement of X was biased upward,
+the same general pattern of association with Y would be visible. But if
+the measurement of X was unreliable, it would obscure the underlying
+relationship between X and Y.
+Validity
+The most important feature of a measure is that it is valid. A valid measure
+accurately represents the concept that it is supposed to measure, whereas
+an invalid measure measures something other than what was originally
+intended. All of this might sound a bit circular, we realize.
+Perhaps it is useful to think of some important concepts that represent
+thorny measurement examples in the social sciences. In sociology, social
+psychology, and political science, the study of the concept of prejudice
+has been particularly important. Among individuals, the level of prejudice
+can vary, from vanishingly small amounts to very high levels. Measuring
+prejudice can be important in social-psychological terms, so we can try
+to determine what factors cause some people to be prejudiced whereas
+other factors do not. In sociology, in particular, we are often interested
+in what the attitudinal and behavioral consequences of prejudice might
+be. Assuming that some form of truth serum is unavailable, how can we
+obtain a quantitative measure of prejudice that can tell us who harbors
+large amounts of prejudice, who harbors some, and who harbors little or
+none? It would be easy enough to ask respondents to do a survey if they
+were prejudiced or not. For example, we could ask respondents: “With
+respect to people who have a different race or ethnicity than you, would
+you say that you are extremely prejudiced, somewhat prejudiced, mildly
+prejudiced, or not at all prejudiced toward them?” But we would have clear
+reasons to doubt the validity of their answers — whether their measured
+responses accurately reflected their true levels of prejudice.
+There are a variety of ways to assess a measure’s validity, though it is
+critical to note that all of them are theoretical and subject to large degrees
+of disagreement. There is no simple formula to check for a measure’s
+validity on a scale of 0 to 100, unfortunately. Instead, we rely on several
+overlapping ways to determine a measure’s validity. First, and most simply,
+we can examine a measure’s face validity. When examining a measurement
+strategy, we can first ask whether or not, on its face, the measure appears to
+be measuring what it purports to be measuring. This is face validity. Second,
+and a bit more advanced, we can scrutinize a measure’s content validity.
+What is the concept to be measured? What are all of the essential elements
+to that concept and the features that define it? And have you excluded all
+6.3.5
+6 Measuring Concepts of Interest
+of the things that are not it? For example, the concept of prejudice surely
+contains the element of “a sense of group position” (Blumer, 1958), but
+it also must incorporate more than mere group position, because group
+position is also a component of the racial thinking of minority group
+members. What else must be in a valid measure of prejudice? (More on
+this notion later on.) Basically, content validation is a rigorous process that
+forces the researcher to come up with a list of all of the critical elements
+that, as a group, define the concept we wish to measure.!! Finally, we can
+examine a measure’s construct validity: the degree to which the measure
+is related to other measures that theory requires them to be related to.
+That is, if we have a theory that connects prejudice and views about what
+causes racial inequality, then a measure of causal attributions of inequality
+that is related to a measure of prejudice (as our theory requires) serves
+simultaneously to confirm the theory and also to validate the measure of
+prejudice. Of course, one difficulty with this approach is what happens
+when the expected association is not present. Is it because our measure
+of prejudice is invalid or because the theory is misguided? There is no
+conclusive way to tell.
+The Relationship between Validity and Reliability
+What is the connection between validity and reliability? Is it possible to
+have a valid but unreliable measure? And is it possible to have a reliable but
+invalid measure? With respect to the second question, some scientific debate
+exists; there are some who believe that it is possible to have a reliable but
+invalid measure. In our view, that is possible in abstract terms. But because
+we are interested in measuring concepts in the interest of evaluating causal
+theories, we believe that, in all practical terms, any conceivable measures
+that are reliable but invalid will not be useful in evaluating causal theories.
+Similarly, it is theoretically possible to have valid but unreliable
+measures, But those measures also will be problematic for evaluating causal
+theories, because we will have no confidence in the hypothesis tests that
+we conduct. We present the relationship between reliability and validity in
+Figure 6.1, where we show that, if a measure is unreliable, there is little
+point in evaluating its validity. Once we have established that a measure is
+reliable, we can assess its validity, and only reliable and valid measures are
+useful for evaluating causal theories.
+11 A further complication is that, in some instances, scholars disagree as to what content
+areas define a concept’s domain.
+6.4 Controversy: Measuring Racial Tolerance 109
+Reliability?
+Validity?
+Unreliable measures
+lead to unreliable
+hypothesis tests.
+Measures that are An invalid measure,
+both reliable and despite reliability,
+valid can be used cannot be used
+to test hypotheses. meaningfully in
+hypothesis testing.
+Figure 6.1 Reliability, validity, and hypothesis testing
+CONTROVERSY: MEASURING RACIAL TOLERANCE
+We know that some continuum exists in which, on the one end, some
+individuals are extremely “tolerant” and, on the other end, other individuals
+are extremely “intolerant.” In other words, racial tolerance and
+intolerance, at the conceptual level, are real things. Some individuals have
+more tolerance and others have less. It is easy to imagine why sociologists
+and other social scientists would be interested in racial tolerance and
+intolerance. Are there systematic factors that cause some people to be
+tolerant and others to be intolerant?
+Measuring racial tolerance, on the other hand, is far from easy.
+Tolerance is not like cholesterol, for which a simple blood test can tell us
+how much of the good and how much of the bad we have inside of us. The
+naive approach to measuring political tolerance — conducting a survey and
+asking people directly “Are you tolerant or intolerant?” — seems silly right
+off the bat. Any such survey question would surely produce extremely high
+rates of “tolerance,” because presumably very few people — even intolerant
+people — think of themselves as intolerant. Even those who are aware of
+their own intolerance are unlikely to admit that fact to a pollster. Given
+this situation, how have social scientists tackled this problem?
+A topic of long-standing interest among sociologists, political scientists,
+and others who study racial attitudes is the gap between whites’
+support for principles of racial equality, on the one hand, and their
+intransigence on policies designed to reduce inequality, on the other. Much
+has been written on possible explanations of this “principle-policy gap”
+ah Ch 6 Measuring Concepts of Interest
+and what the gap reveals about the state of race relations today. If,
+as many have argued, President Obama’s election as our nation’s first
+African American president is evidence that racial animus is waning, we
+would expect to find a decrease over time in opposition to policies that
+are intended to reduce racial disadvantage, from preferences in hiring
+and promotion of blacks to spending on programs to improve African
+Americans’ social and economic conditions to ensuring racial fairness in
+jobs. In fact, however, no such trend has occurred. The question is why.
+Several explanations of the sources of the principle-policy gap have
+been proposed in the social science literature. One explanation that has
+received considerable attention is referred to as “racial resentment.” Proponents
+of this explanation argue that “old-fashioned” biological racism
+has been replaced by a “modern” version of anti-black affect that is rooted
+in early racial socialization experiences and in the beliefs of many whites
+that African Americans violate such traditional values as self-reliance, hard
+work, and individualism. According to this account, racial resentment is
+the principal factor shaping whites’ racial policy views; in other words,
+whites are not in favor of racial policies because they believe that blacks
+are undeserving of them (Kinder and Sanders, 1996; Hughes, 1997).
+Others, however, have argued that the measure of racial resentment is
+so flawed as to render the concept suspect at best (Carmines, Sniderman,
+and Easter, 2011; Schuman, 2000). As we discussed earlier in this chapter,
+in order for our theories to do a good job of explaining social phenomena,
+there must be reliable and valid measures of the concepts that constitute
+the theories. The questions typically used as measures of racial resentment
+are the following:
+1. “Irish, Italians, Jews, and many other minorities overcame prejudice and
+worked their way up. Blacks should do the same without any special
+favors.”
+2. “Over the past few years blacks have gotten less than they deserve.”
+3. “Generations of slavery and discrimination have created conditions that
+make it difficult for blacks to work their way out of the lower class.”
+4. “It’s really a matter of some people not trying hard enough; if blacks
+would only try harder they could be just as well off as whites.”
+In their review of the racial resentment literature, Huddy and Feldman
+(2009, page 426) summarize the criticisms of these measures as follows:
+“From a measurement perspective, [racial resentment] questions remain
+ambiguous indicators of racial prejudice because they ask white Americans
+to agree with complex statements that could garner support for reasons
+other than racial prejudice” [emphasis added]. In the language of social
+6.6 Conclusions 411
+science measurement, these authors are questioning the validity of the racial
+resentment measures.
+Our goal in relating this controversy is to highlight the critical
+importance of measurement in sociology and other social sciences. Like all
+theories in the social sciences, the racial resentment theoretical framework
+is only as good as the quality of the measures that we employ to represent it.
+ARE THERE CONSEQUENCES TO POOR MEASUREMENT?
+What happens when we fail to measure the key concepts in our theory
+in a way that is both valid and reliable? Refer back to Figure 1.2, which
+highlights the distinction between the abstract concepts of theoretical
+interest and the variables we observe in the real world. If the variables that
+we observe in the real world do not do a good job of mirroring the abstract
+concepts, then that affects our ability to evaluate conclusively a theory’s
+empirical support. That is, how can we know if our theory is supported if
+we have done a poor job measuring the key concepts that we observe? If
+our empirical analysis is based on measures that do not capture the essence
+of the abstract concepts in our theory, then we are unlikely to have any
+confidence in the findings themselves.
+CONCLUSIONS
+How we measure the concepts that we care about matters. As we can
+see from the preceding examples, different measurement strategies can and
+sometimes do produce different conclusions about causal relationships.
+One of the take-home points of this chapter should be that measurement
+cannot take place in a theoretical vacuum. The theoretical purpose
+of the scholarly enterprise must inform the process of how we measure
+what we measure. For example, recall our previous discussion about the
+various ways to measure poverty. How we want to measure this concept
+depends on what our objective is. In the process of measuring poverty,
+if our theoretical aim is to evaluate the effectiveness of different policies
+at combating poverty, we would have different measurement issues than
+would scholars whose theoretical aim is to study how being poor influences
+a person’s political attitudes. In the former case, we would give strong
+consideration to pretransfer measures of poverty, whereas in the latter
+example, posttransfer measures would likely be more applicable. In the
+next chapter, we demonstrate how to describe a single variable, in terms of
+its typical values and its spread.
+6 Measuring Concepts of Interest
+CONCEPTS INTRODUCED IN THIS CHAPTER
+2 eS ee ———e—e——e———— eee
+° construct validity — the degree to which the measure is related to other
+measures that theory requires them to be related to
+content validity — the degree to which a measure contains all of the critical
+elements that, as a group, define the concept we wish to measure
+face validity — whether or not, on its face, the measure appears to be
+measuring what it purports to be measuring
+measurement bias — the systematic over-reporting or under-reporting of
+values for a variable
+reliability — the extent to which applying the same measurement rules to
+the same case or observation will produce identical results
+e validity — the degree to which a measure accurately represents the concept
+that it is supposed to measure
+EXERCISES
+“. Suppose that a researcher wanted to measure the federal government’s efforts
+to make the education of its citizenry a priority. The researcher proposed to
+count the government’s budget for education as a percentage of the total GDP
+and use that as the measure of the government’s commitment to education. In
+terms of validity, what are the strengths and weaknesses of such a measure?
+2. Suppose that a researcher wanted to create a measure of media coverage of
+a protest rally, and therefore created a set of coding rules to code words
+in newspaper articles as either “pro” or “con” toward the protest. Instead
+of hiring students to implement these rules, however, the researcher used a
+computer to code the text, by counting the frequency with which certain words
+were mentioned in a series of articles. What would be the reliability of such a
+computer-driven measurement strategy, and why?
+°. For each of the following concepts, identify whether there would, in measuring
+the concept, likely be a problem of measurement bias, invalidity, unreliability,
+or none of the above. Explain your answer.
+(a) Measuring the concept of the public’s approval of the President by using
+a series of survey results asking respondents whether they approve or
+disapprove of the President’s job performance.
+(b) Measuring the concept of the public’s support for racial equality by asking
+respondents whether they live in a racially diverse neighborhood.
+(c) Measuring the concept of political corruption as the percentage of politicians
+in a country in a year who are convicted of corrupt practices.
+6.6 Conclusions
+“. Download a codebook for a social science data set in which you are interested.
+(a) Describe the data set and the purpose for which it was assembled.
+(b) What are the time and space dimensions of the data set? Read the details
+of how one of the variables in which you are interested was coded. Write
+your answers to the following questions:
+i. Does this seem like a reliable method of operationalizing this variable?
+How might the reliability of this operationalization be improved?
+ii. Assess the various elements of the validity for this variable operationalization.
+How might the validity of this operationalization be improved?
+5. If you have not yet done Exercise 5 in Chapter 3, do so now. For the theory
+that you developed, evaluate the measurement of both the independent and
+dependent variables. Write about the reliability, and the various aspects of
+validity for each measure. Can you think of a better way to operationalize
+these variables to test your theory?

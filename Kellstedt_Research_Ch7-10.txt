@@ -1,0 +1,3186 @@
+Getting to Know Your Data
+Descriptive statistics and descriptive graphs are what they sound like — they
+are tools that describe variables. These tools are valuable, because they can
+summarize a tremendous amount of information in a succinct fashion. In this
+chapter we discuss some of the most commonly used descriptive statistics
+and graphs, how we should interpret them, how we should use them, and
+their limitations.
+These go to eleven
+—Nigel Tufnel (played by Christopher Guest), describing the volume knob
+on his amplifier, in the movie This Is Spinal Tap
+GETTING TO KNOW YOUR DATA STATISTICALLY
+In the previous chapter, we discussed details of the measurement of
+variables. A lot of thought and effort goes into the measurement of
+individual variables. But once a researcher has collected data and become
+familiar and satisfied with how they were measured, it is important for her
+to get a good idea of the types of values that the individual variables take
+on before moving to testing for causal connections between two or more
+variables. What do “typical” values for a variable look like? How tightly
+clustered (or widely dispersed) are these values?
+Before proceeding to test for theorized relationships between two or
+more variables, it is essential to understand the properties and characteristics
+of each variable. To put it differently, we want to learn something about
+what the values of each variable “look like.” How do we accomplish this?
+One possibility is to list all of the observed values of a measured variable.
+For example, the following are the percentages of African Americans in the
+1985-2014 General Social Surveys who reported owning a home in survey
+7.2 What Is the Variable’s Measurement Metric? 115
+years that the question was asked: 40.0, 41.5, 42.2, 36.1, 46.0, 54.9, 50.0,
+43.9, 43.4, 45.5, 46.3, 40.9, 33.8, 44.8, 48.2, 45.7, 38.4, 45.0, 41.4. We
+can see from this example that, once we get beyond a small number of
+observations, a listing of values becomes unwieldy. We will get lost in the
+trees and have no idea of the overall shape of the forest. For this reason,
+we turn to descriptive statistics and descriptive graphs, to take what would
+be a large amount of information and reduce it to bite-size chunks that
+summarize that information.
+Descriptive statistics and graphs are useful tools for helping
+researchers to get to know their data before they move to testing causal
+hypotheses. They are also sometimes helpful when writing about one’s
+research. You have to make the decision of whether or not to present
+descriptive statistics and/or graphs in the body of a paper on a case-by-case
+basis. It is scientifically important, however, that this information be made
+available to consumers of your research in some way.!
+One major way to distinguish among variables is the measurement
+metric. A variable’s measurement metric is the type of values that the
+variable takes on, and we discuss this in detail in the next section by
+describing three different variable types. We then explain that, despite
+the imperfect nature of the distinctions among these three variable types,
+we are forced to choose between two broad classifications of variables —
+categorical or continuous — when we describe them. The rest of this chapter
+discusses strategies for describing categorical variables and continuous
+variables.
+WHAT IS THE VARIABLE’S MEASUREMENT METRIC?
+There are no hard-and-fast rules for describing variables, but a major initial
+juncture that we encounter involves the metric in which we measure each
+variable. Remember from Chapter 1 that we can think of each variable
+in terms of its label and its values. The label is the description of the
+variable — such as “Gender of survey respondent” — and its values are the
+denominations in which the variable occurs — such as “Male” or “Female.”
+For treatment in most statistical analyses, we are forced to divide our
+variables into two types according to the metric in which the values of
+the variable occur: categorical or continuous. In reality, variables come in
+at least three different metric types, and there are a lot of variables that
+do not neatly fit into just one of these classifications. To help you to better
+understand each of these variable types, we will go through each with an
+1 Many researchers will present this information in an appendix unless there is something
+particularly noteworthy about the characteristics of one or more of their variables.
+7.2.1
+7.2.2
+7 Getting to Know Your Data
+example. All of the examples that we are using in these initial descriptions
+come from survey research, but the same basic principles of measurement
+metric hold regardless of the type of data being analyzed.
+Categorical Variables
+Categorical variables are variables for which cases have values that are
+either qualitatively different or the same as the values for other cases, but
+about which we cannot make any ranking distinctions.’ If we consider a
+variable that we might label “Religious Identification,” some values for this
+variable are “Catholic,” “Muslim,” “nonreligious,” and so on. Although
+these values are clearly different from each other, we cannot make ranking
+distinctions across them. More casually, with categorical variables like this
+one, it is not possible to rank order the categories from least to greatest: The
+value “Muslim” is neither greater nor less than “nonreligious” (and so on),
+for example. Instead, we are left knowing that cases with the same value
+for this variable are the same, whereas those cases with different values
+are different. The term “categorical” expresses the essence of this variable
+type; we can put individual cases into categories based on their values, but
+we cannot go any further in terms of ranking or otherwise ordering these
+values.
+9 6
+Ordinal Variables
+Like categorical variables, ordinal variables are also variables for which
+cases have values that are either different or the same as the values for
+other cases. The distinction between ordinal and categorical variables
+is that we can make ranking distinctions across the variable values for
+ordinal variables. For instance, consider the variable labeled “Satisfaction
+with Financial Situation” that has commonly been used in individual-level
+studies as one indicator of overall life satisfaction. In the 2014 GSS, this
+variable was measured by asking respondents to answer the following
+question: “We are interested in how people are getting along financially
+these days. So far as you and your family are concerned, would you say that
+you are pretty well satisfied with your present financial situation, more or
+less satisfied, or not satisfied at all?” The resulting variable was then coded
+as follows:
+1. pretty well satisfied
+2. more or less satisfied
+3. not satisfied at all
+2 We sometimes refer to these variables as “nominal variables.”
+7.2.3
+7.2 What Is the Variable’s Measurement Metric?
+This variable is pretty clearly an ordinal variable because as we go from the
+top to the bottom of the list we are moving from better to worse evaluations
+of how individuals (and their families) have been faring financially.
+As another example, consider the variable labeled “Party Identification.”
+In the 2014 GSS, researchers created this variable by using each
+respondent’s answer to the question, “Generally speaking, do you usually
+think of yourself as a Republican, a Democrat, an independent, or what?”?
+which we can code as taking on the following values:
+1. Republican
+2. Independent
+3. Democrat
+If all cases that take on the value “Independent” represent individuals
+whose views lie somewhere between “Republican” and “Democrat,” we
+can call “Party Identification” an ordinal variable. If this is not the case,
+then this variable is a categorical variable.
+Continuous Variables
+An important characteristic that ordinal variables do not have is equal unit
+differences. A variable has equal unit differences if a one-unit increase in
+the value of that variable always means the same thing. If we return to the
+examples from the previous section, we can rank order the three categories
+of “Satisfaction with Financial Situation” from 1 for the most satisfied to
+3 for the least satisfied. But we may not feel very confident working with
+these assigned values the way that we typically work with numbers. In other
+words, can we say that the difference between “not satisfied at all” and
+“more or less satisfied” (3 — 2) is the same as the difference between “more
+or less satisfied” and “pretty well satisfied” (2 — 1)? If the answer to this
+question is “yes,” then satisfaction with financial situation is a continuous
+variable. However, the answer, very likely, is “no.”
+If we ask the same question about “Party Identification,” we should
+be equally skeptical. We can rank order the three categories of “Party
+Identification,” but we cannot with great confidence assign “Republican”
+a value of 1, “Independent” a value of 2, and “Democrat” a value of
+3, and work with these values in the way that we typically work with
+>
+3 Almost all U.S. respondents put themselves into one of these three categories. For instance,
+in 2014, 2450 of the 2538 respondents (96.5 percent) responded that they were a
+Republican, a Democrat, or an independent. For our purposes, we will ignore the “or
+what” cases. Note that researchers usually present partisan identification across seven
+values ranging from “Strong Republican” to “Strong Democrat” based on follow-up
+questions that ask respondents to further characterize their positions.
+7.2.4
+7 Getting to Know Your Data
+numbers. We cannot say that the difference between an “Independent” and
+a “Republican” (2 —1) is the same as the difference between a “Democrat”
+and an “Independent” (3—2), despite the fact that both 3—2 and2—1=1.
+Certainly, we cannot say that the difference between a “Democrat” and a
+“Republican” (3 —1) is twice the difference between an “Independent” and
+a “Republican” (2 — 1), despite the fact that 2 is twice as big as 1.
+The metric in which we measure a variable has equal unit differences
+if a one-unit increase in the value. of that variable indicates the same
+amount of change across all values of that variable. Continuous variables
+are variables that do have equal unit differences.* Imagine, for instance, a
+variable labeled “Age in Years.” A one-unit increase in this variable always
+indicates an individual who is one year older; this is true when we are
+talking about a case with a value of 21 just as it is when we are talking
+about a case with a value of 5S.
+Variable Types and Statistical Analyses
+As we saw in the preceding subsections, variables do not always neatly fit
+into the three categories. When we move to the vast majority of statistical
+analyses, we must decide between treating each of our variables as though
+it is categorical or as though it is continuous. For some variables, this is
+a very straightforward choice. However, for others, this is a very difficult
+choice. If we treat an ordinal variable as though it is categorical, we are
+acting as though we know less about the values of this variable than we
+really know. On the other hand, treating an ordinal variable as though it
+is a continuous variable means that we are assuming that it has equal unit
+differences. Either way, it is critical that we be aware of our decisions. We
+can always repeat our analyses under a different assumption and see how
+robust our conclusions are to our choices.
+With all of this in mind, we present separate discussions of the
+process of describing a variable’s variation for categorical and continuous
+variables. A variable’s variation is the distribution of values that it takes
+across the cases for which it is measured. It is important that we have a
+strong knowledge of the variation in each of our variables before we can
+translate our theory into hypotheses, assess whether there is covariation
+between two variables (causal hurdle 3 from Chapter 3), and think about
+whether or not there might exist a third variable that makes any observed
+covariation between our independent and dependent variables spurious
+(hurdle 4). As we just outlined, descriptive statistics and graphs are useful
+4 We sometimes call these variables “interval variables.” A further distinction you will
+encounter with continuous variables is whether they have a substantively meaningful zero
+point. We usually describe variables that have this characteristic as “ratio” variables.
+7.4 Describing Continuous Variables 119
+summaries of the variation for individual variables. Another way in which
+we describe distributions of variables is through measures of central
+tendency. Measures of central tendency tell us about typical values for a
+particular variable at the center of its distribution.
+DESCRIBING CATEGORICAL VARIABLES
+With categorical variables, we want to understand the frequency with
+which each value of the variable occurs in our data. The simplest way
+of seeing this is to produce a frequency table in which the values of the
+categorical variable are displayed down one column and the frequency
+with which it occurs (in absolute number of cases and/or in percentage
+terms) is displayed in (an)other column(s). Table 7.1 shows such a
+table for the variable “Religious Identification”
+from the 2014 GSS survey.
+The only measure of central tendency
+that is appropriate for a categorical
+variable is the mode, which is
+Number defined as the most frequently occur-
+Category ofcases Percent :
+a ring value. In Table 7.1, the mode
+Protestant 1126 aa of the distribution is “Protestant,”
+Catholic 606 24.0
+; because there are more Protestants
+Jewish 40 1.6
+Oihar 297 3.0 than there are members of any other
+None 522 20.7 single category.
+A typical way in which nonstatisticians
+present frequency data is in a
+pie graph such as Figure 7.1. Pie graphs are one way for visualizing the
+percentage of cases that fall into particular categories. Many statisticians
+argue strongly against their use and, instead, advocate the use of bar
+graphs. Bar graphs, such as Figure 7.2, are another graphical way to
+illustrate frequencies of categorical variables. It is worth noting, however,
+that most of the information that we are able to gather from these two
+figures is very clearly and precisely presented in the columns of frequencies
+and percentages displayed in Table 7.1.
+DESCRIBING CONTINUOUS VARIABLES
+The statistics and graphs for describing continuous variables are considerably
+more complicated than those for categorical variables. This
+is because continuous variables are more mathematically complex than
+categorical variables. With continuous variables, we want to know about
+2) Protestant ~ Catholic
+- Jewish es None
+V12 2424 Other
+Figure 7.1 Pie graph of “Religious Identification,” GSS 2014
+1200
+1000
+800
+600
+oNcfua smebse r
+400
+200
+Protestant Catholic None Other Jewish
+Figure 7.2 Bar graph of “Religious Identification,” GSS 2014
+the central tendency and the spread or variation of the values around the
+central tendency. With continuous variables we also want to be on the
+lookout for outliers. Outliers are cases for which the value of the variable
+is extremely high or low relative to the rest of the values for that variable.
+When we encounter an outlier, we want to make sure that such a case is
+real and not created by some kind of error.
+Most statistical software programs have a command for getting a
+battery of descriptive statistics on continuous variables. Figure 7.3 shows
+7.4.1
+7.4 Describing Continuous Variables
+Percentiles Smallest
+1% 33.8 33.8
+10% 36.1 36.1
+25% 40.9 38.4 Obs 19
+40.0 Sum of Wgt. 19
+50% 43.9 Mean 43.58
+Std. Dev. 4.86
+Largest
+75% 46.0 46.3 Variance 23.62
+90% 50.0 48.2 Skewness ANSE
+99% 54.9 50.0 Kurtosis 873
+54.9
+Figure 7.3 Rank statistics and statistical moments from SPSS’s “frequencies” procedure
+several such statistics from an SPSS “frequencies” procedure for the
+percentage of African American respondents who reported owning a home
+in the 1985-2014 GSS surveys. The statistics on the left-hand side (the first
+three columns on the left) of the figure are what we call rank statistics,
+and the statistics on the right-hand side (the two columns on the right)
+are known as the statistical moments. Although both rank statistics and
+statistical moments are intended to describe the variation of continuous
+variables, they do so in slightly different ways and are thus quite useful
+together for getting a complete picture of the variation for a single variable.
+Rank Statistics
+The calculation of rank statistics begins with the ranking of the values of a
+continuous variable from smallest to largest, followed by the identification
+of crucial junctures along the way. Once we have our cases ranked, the
+midpoint as we count through our cases is known as the median case.
+Remember that earlier in the chapter we defined the variable in Figure 7.3
+as the percentage of African Americans in the 1985-2014 GSS surveys who
+identified themselves as homeowners. We will call this variable “African
+American Homeownership” for short. To calculate rank statistics for this
+variable, we need to first put the cases in order from the smallest to the
+largest observed value. This ordering is shown in Table 7.2. With rank
+statistics, we measure the central tendency as the median value of the
+variable. The median value is the value of the case that sits at the exact
+center of our cases when we rank them from the smallest to the largest
+observed values. In our example the median is 43.9.° This is also known
+as the value of the variable at the 50% rank. In a similar way, we can talk
+5 When we have an even number of cases, we average the values of the two centermost
+ranked cases to obtain the median value.
+7 Getting to Know Your Data
+about the value of the variable at any other percentage rank in which we
+have an interest. Other ranks that are often of interest are the 25% and
+75% ranks, which are also known as the first and third “quartile ranks”
+for a distribution. The difference between the variable value at the 25%
+and the 75% ranks is known as the “interquartile range” or “IQR” of
+the variable. In our example variable, the 25% value is 40.9 and the 75%
+value is 46.0. This makes the IQR = 46.0 — 40.9 = 5.1. In the language
+of rank statistics, the median value for a variable is a measure of its central
+tendency, whereas the IQR is a measure of the dispersion, or spread, of
+values.
+With rank statistics, we also want
+to look at the smallest and largest values
+to identify outliers. Remember that we
+defined outliers at the beginning of this
+section as “cases for which the value of
+the variable is extremely high or low
+relative to the rest of the values for
+that variable.” If we look at the highest
+values in Table 7.2, we can see that there
+is only one case that fits this description,
+54.90 in 1990. Otherwise, there seems
+to be a fairly even progression from the
+75% value up to the highest value. The
+story at the other range of values in
+Table 7.2 is similar. The value of 33.80
+in 2002 seems to meet our definition
+of an outlier. Whenever we see outliers,
+we should begin by checking whether
+we have measured the values for these
+cases accurately. Sometimes we find that
+outliers are the result of errors when
+entering data. In this case, a check of
+our data set reveals that the outlier cases
+occurred in 1990 and 2002 when the
+percentages of black homeownership
+were 54.90 and 33.80, respectively. A further check of our data indicates
+that there were no errors in entering these variables.
+Figure 7.4 presents a box—whisker plot of the rank statistics for
+our African American homeownership variable. This plot displays the
+distribution of the variable along the vertical dimension. If we start at the
+center of the box in Figure 7.4, we see the median value (or 50% rank
+value) of our variable represented as the slight gap in the center of the box.
+1
+2
+3
+4
+5
+6
+7
+8
+©)
+PPPPpOWOPP OCN oE R MPAPN
+7.4.2
+7.4 Describing Continuous Variables 123
+a oO o oS
+50.00
+45.00
+40.00
+35.00
+OAAHPfwmeorenrmicreeceira ncsnta hanig pe
+30.00
+Figure 7.4 Box-whisker plot of African American homeownership, 1985-2014
+The other two ends of the box show the values of the 25% rank and the
+75% rank of our variable. The ends of the whiskers show the lowest and
+highest nonoutlier values of our variable. Each statistical program has its
+own rules for dealing with outliers, so it is important to know whether
+your box-whisker plot is or is not set up to display outliers. These settings
+are usually adjustable within the statistical program. The calculation of
+whether an individual case is or is not an outlier in this box-whisker plot is
+fairly standard. This calculation starts with the IQR for the variable. Any
+case is defined as an outlier if its value is either 1.5 times the IQR higher
+than the 75% value or if its value is 1.5 times the IQR lower than the 25%
+value. For Figure 7.4 we have set things up so that the plot displays the
+outliers, and we can see one such value at the top and one at the bottom
+of our figure. As we already know from Table 7.2, these are the values of
+54.90 and 33.80 from the 1990 and 2002 surveys, respectively.
+Moments
+The statistical moments of a variable are a set of statistics that describe
+the central tendency for a single variable and the distribution of values
+around it. The most familiar of these statistics is known as the mean value
+or “average” value for the variable. For a variable Y, the mean value is
+depicted and calculated as
+ve wee
+n ’
+where Y, known as “Y-bar,” indicates the mean of Y, which is equal to the
+sum of all values of Y across individual cases of Y, Y;, divided by the total
+7 Getting to Know Your Data
+number of cases 7.° Although everyone is familiar with mean or average
+values, not everyone is familiar with the two characteristics of the mean
+value that make it particularly attractive to people who use statistics. The
+first is known as the “zero-sum property”:
+ld a Siar Y) =0
+peal
+which means the sum of the difference between each Y value, Y;, and the
+mean value of Y, Y, is equal to zero. The second desirable characteristic of
+the mean value is known as the “least-squares property”:
+wy, aye ee —o* vWe#Y,
+which means that the sum of the squared differences between each Y
+value, Y;, and the mean value of Y, Y, is less than the sum of the squared
+differences between each Y value, Y;, and some value c, for all (V) c values
+not equal to (4) Y. Because of these two properties, the mean value is
+also referred to as the expected value of a variable. Think of it this way: If
+someone were to ask you to guess what the value for an individual case is
+without giving you any more information than the mean value, based on
+these two properties of the mean, the mean value would be the best guess.
+The next statistical moment for a variable is the variance. We represent
+and calculate the variance as follows:
+var(Y) = vary =sypL = ead Y;ee yy
+nN —_
+5
+which means that the variance of Y is equal to the sum of the squared
+differences between each Y value, Y;, and its mean divided by the number
+of cases minus one.’ If we look through this formula, what would happen
+if we had no variation on Y at all (Y; = Y V i)? In this case, the variance
+would be equal to zero. But as individual cases are spread further and
+further from the mean, this calculation would increase. This is the logic
+of variance: It conveys the spread of the data around the mean. A more
+intuitive measure of variance is the standard deviation:
+2
+sd(Y) = sdy = sy = /var(Y) = ESO Dik
+n—1
+6 To understand formulae like this, it is helpful to read through each of the pieces of the
+formula and translate them into words, as we have done here.
+” The “minus one” in this equation is an adjustment that is made to account for the number
+of “degrees of freedom” with which this calculation was made. We will discuss degrees of
+freedom in Chapter 9.
+7.4 Describing Continuous Variables 425
+Density
+00..0086
+0.04
+0.02
+35 40 45 50
+African American Home Ownership Percentage
+Figure 7.5 Histogram of African American homeownership, 1985-2014
+Roughly speaking, this is the average difference between values of Y (Y;)
+and the mean of Y (Y). At first glance, this may not be apparent. But the
+important thing to understand about this formula is that the purpose of
+squaring each difference from the mean and then taking the square root of
+the resulting sum of squared deviations is to keep the negative and positive
+deviations from canceling each other out.®
+The variance and the standard deviation give us a numerical summary
+of the distribution of cases around the mean value for a variable.”
+We can also visually depict distributions. The idea of visually depicting
+distributions is to produce a two-dimensional figure in which the horizontal
+dimension (x axis) displays the values of the variable and the vertical
+dimension (y axis) displays the relative frequency of cases. One of the most
+popular visual depictions of a variable’s distribution is the histogram, such
+as Figure 7.5. One problem with histograms is that we (or the computer
+8 An alternative method that would produce a very similar calculation would be to calculate
+the average value of the absolute value of each difference from the mean: ()77_, |Yj—Y|)/n.
+9 The skewness and the kurtosis of a variable convey further aspects of the distribution of a
+variable. The skewness calculation indicates the symmetry of the distribution around the
+mean. If the data are symmetrically distributed around the mean, then this statistic will
+equal zero. If skewness is negative, this indicates that there are more values below the
+mean than there are above; if skewness is positive, this indicates that there are more values
+above the mean than there are below. The kurtosis indicates the steepness of the statistical
+distribution. Positive kurtosis values indicate very steep distributions, or a concentration
+of values close to the mean value, whereas negative kurtosis values indicate a flatter
+distribution, or more cases further from the mean value. For the normal distribution, which
+we will discuss in Chapter 8, skewness equals zero and kurtosis equals three.
+126 7 Getting to Know Your Data
+Density
+0000... 00013452
+35 40 45 50
+African American Home Ownership Percentage
+.
+Density
+000. .10 20.040.060.08
+40 45
+African American Home Ownership Percentage
+Figure 7.6 Histograms of African American homeownership, 1985-2014, depicted
+with two and six blocks
+program with which we are working) must choose how many rectangular
+blocks (called “bins”) are depicted in our histogram. Changing the number
+of blocks in a histogram can change our impression of the distribution of
+the variable being depicted. Figure 7.6 shows the same variable as in Figure
+7.5 with two and then six blocks. Although we generate both of the graphs
+in Figure 7.6 from the same data, they are fairly different from each other.
+Another option is the kernel density plot, as in Figure 7.7, which is
+based on a smoothed calculation of the density of cases across the range of
+values.
+When students are learning about histograms and kernel density plots,
+a frequent question that they have is, “Which is better?” We don’t have
+a definitive answer to this question. Both histograms and kernel densities
+are graphical ways for summarizing the distribution of values for one
+variable in a sample data set. As such, they both simplify reality. The
+histogram does this by dividing the different values for the variable being
+depicted into ranges called “bins” that look like the bars in a bar graph
+and then displaying the density of the number of cases within each of these
+ranges or bins. Kernel density plots, on the other hand, produce a more
+smoothed depiction of the contours of the forest of values for the variable
+being summarized. To go back to the metaphor that we started with, both
+histograms and kernel density plots are trying to summarize the broad
+shape of the forest and thus miss some of the details of individual trees.
+If you’re having difficulty choosing which one you like better, one option is
+to put them both in the same figure. Figure 7.8 is an example of this.
+7.5 Limitations of Descriptive Statistics & Graphs 127
+0.10
+Density
+30 40 50 , 60
+African American Home Ownership Percentage
+Figure 7.7 Kernel density plot of African American homeownership, 1985-2014
+00..001608
+Density
+0.04
+35 40 45 50 55
+African American Home Ownership Percentage
+Figure 7.8 Combination histogram and kernel density plot of African American
+homeownership, 1985-2014
+©) tim iTaTIONs OF DESCRIPTIVE STATISTICS AND GRAPHS
+The tools that we have presented in this chapter for describing a variable’s
+central tendency and variation are helpful for providing a first look at data,
+one variable at a time. Taking a look at your data with these tools will help
+you to better know your data and make fewer mistakes in the long run.
+if Getting to Know Your Data
+It is important, however, to note that we cannot test causal theories with a
+single variable. After all, as we have noted, a theory is a tentative statement
+about the possible causal relationship between two variables. Because we
+have discussed how to describe only a single variable, we have not yet
+begun to subject our causal theories to appropriate tests.
+CONCEPTS INTRODUCED IN THIS CHAPTER
+categorical variable — a variable for which cases have values that are
+either different from or the same as the values for other cases, but about
+which we cannot make any universally holding ranking distinctions
+central tendency — typical values for a particular variable at the center of
+its distribution
+continuous variable — a variable whose metric has equal unit differences
+such that a one-unit increase in the value of the variable indicates the
+same amount of change across all values of that variable
+dispersion — the spread or range of values of a variable
+equal unit differences — a variable has equal unit differences if a one-unit
+increase in the value of that variable always means the same thing
+expected value — a synonym for “mean value”
+histogram — a visual depiction of the distribution of a single variable that
+produces a two-dimensional figure in which the horizontal dimension (x
+axis) displays the values of the variable and the vertical dimension (y
+axis) displays the relative frequency of cases
+kernel density plot - a visual depiction of the distribution of a single
+variable based on a smooth calculation of the density of cases across the
+range of values
+kurtosis — a statistical measure indicating the steepness of the statistical
+distribution of a single variable
+least-squares property —a property of the mean value for a single variable
+Y, which means that the sum of the squared differences between each Y
+value, Y;, and the mean value of Y, Y, is less than the sum of the squared
+differences between each Y value, Y;, and some value c, for all (V) c values
+not equal to (4)Y
+mean value — the arithmetical average of a variable equal to the sum of all
+values of Y across individual cases of Y, Y;, divided by the total number
+of cases
+measurement metric — the type of values that the variable takes on
+median value — the value of the case that sits at the exact center of our
+cases when we rank the values of a single variable from the smallest to
+the largest observed values
+7.5 Limitations of Descriptive Statistics & Graphs
+© mode — the most frequently occurring value of a variable
+¢ ordinal variable — a variable for which we can make universally holding
+ranking distinctions across the variable values, but whose metric does not
+have equal unit differences
+* outlier — a case for which the value of the variable is extremely high or
+low relative to the rest of the values for that variable
+e rank statistics — a class of statistics used to describe the variation of
+continuous variables based on their ranking from lowest to highest
+observed values
+¢ skewness — a statistical measure indicating the symmetry of the distribution
+around the mean
+standard deviation — a statistical measure of the dispersion of a variable
+around its mean
+* statistical moments — a class of statistics used to describe the variation of
+continuous variables based on numerical calculations
+* variance — a statistical measure of the dispersion of a variable around its
+mean
+® variation — the distribution of values that a variable takes across the cases
+for which it is measured
+zero-sum property — a property of the mean value for a single variable
+Y, which means that the sum of the difference between each Y value, Y;
+and the mean value of Y, Y, is equal to zero
+EXERCISES
+Collecting and describing a categorical variable. Find data for a categorical
+variable in which you are interested. Get those data into a format that can be
+read by the statistical software that you are using. Produce a frequency table
+and describe what you see.
+2. Collecting and describing a continuous variable. Find data for a continuous
+variable in which you are interested. Get those data into a format that can be
+read by the statistical software that you are using. Produce a table of descriptive
+statistics and a histogram. Describe what you have found out from doing this.
+2. In Table 7.1, why would it be problematic to calculate the mean value of the
+variable “Religious Identification”?
+Moving from mathematical formulae to textual statements. Write a sentence
+that conveys what is going on in each of the following equations:
+(a) Y=3 X;=2;
+(b) Ytoral = D1 Yi = #Y.
+7 Getting to Know Your Data
+State Income State Income
+Alabama 3/502 Montana 36,202
+Alaska 56,398 Nebraska 46,587
+Arizona 45,279 Nevada 48,496
+Arkansas 36,406 New Hampshire 57,850
+California 5175312 New Jersey . 60,246
+Colorado 51,518 New Mexico 39,916
+Connecticut 56,889 New York 46,659
+Delaware 50,445 North Carolina 41,820
+Florida 42,440 North Dakota 41,362
+Georgia 44,140 Ohio 44,349
+Hawaii 58,854 Oklahoma 39,292
+Idaho 45,009 Oregon 43,262
+Illinois 48,008 Pennsylvania 45,941
+Indiana 43,091 Rhode Island 49,511
+Iowa 45,671 South Carolina 40,107
+Kansas 42,233 South Dakota 42,816
+Kentucky 36,750 Tennessee 39,376
+Louisiana 37,442 Texas 42,102
+Maine 43,317 Utah 53,693
+Maryland 59,762 Vermont 49,808
+Massachusetts 54,888 Virginia 52,383
+Michigan 44,801 Washington 51,119
+Minnesota 56,098 West Virginia. 35,467
+Mississippi 34,396 Wisconsin 45,956
+Missouri 43,266 Wyoming 45,817
+Source: www.census.gov/library/working-papers/2007/acs/2007_Webs
+ter_01.html. Accessed January 11, 2007.
+Computing means and standard deviations. Table 7.3 contains the median
+income for each of the fifty U.S. states for the years 2004-05. What is the mean
+of this distribution, and what is its standard deviation? Show all of your work.
+Probability and Statistical Inference
+Researchers aspire to draw conclusions about the entire population of
+cases that are relevant to a particular research question. However, in
+most cases, they must rely on data from only a sample of those cases to
+do so. In this chapter, we lay the foundation for how researchers make
+inferences about a population of cases while only observing a sample of
+data. This foundation rests on probability theory, which we introduce here
+with extensive references to examples. We conclude the chapter with an
+example familiar to many of you — namely, the “plus-or-minus” error figures
+in polls, showing where such figures come from, and how they illustrate the
+principles of building bridges from samples we know about with certainty
+to the underlying population of interest.
+How dare we speak of the laws of chance? Is not chance the antithesis of all
+law?
+—Bertrand Russell
+POPULATIONS AND SAMPLES
+In Chapter 6, we learned how to measure our key concepts of interest,
+and then, in Chapter 7, how to use descriptive statistics to summarize
+large amounts of information about a single variable. In particular, you
+discovered how to characterize a distribution by computing measures of
+central tendency (like the mean or median) and measures of dispersion
+(like the standard deviation or IQR). For example, you can implement these
+formulae to characterize the distribution of income in the United States, or,
+for that matter, the scores of a midterm examination your professor may
+have just handed back.
+8 Probability and Statistical Inference
+But it is time to draw a critical distinction between two types of
+data sets that social scientists might use. The first type is data about
+the population — that is, data for every possible relevant case. In your
+experience, the example of population data that might come to mind first is
+that of the U.S. Census, an attempt by the U.S. government to gather some
+critical bits of data about the entire U.S. population once every ten years.!
+It is a relatively rare occurrence that social scientists will make use of data
+pertaining to the entire population. ,
+The second type of data is drawn from a sample — a subset of cases
+that is drawn from an underlying population. Because of the proliferation
+of public opinion polls today, many of you might assume that the word
+“sample” implies a random sample.’ It does not. Researchers may draw a
+sample of data on the basis of randomness — meaning that each member of
+the population has an equal probability of being selected in the sample.
+But samples may also be nonrandom, which we refer to as samples of
+convenience.
+The vast majority of analyses undertaken by social scientists are done
+on sample data, not population data. Why make this distinction? Even
+though the overwhelming majority of social science data sets are comprised
+of a sample, not the population, it is critical to note that we are not
+interested in the properties of the sample per se; we are interested in the
+sample only insofar as it helps us to learn about the underlying population.
+In effect, we try to build a bridge from what we know about the sample to
+what we believe, probabilistically, to be true about the broader population.
+That process is called statistical inference, because we use what we know
+to be true about one thing (the sample) to infer what is likely to be true
+about another thing (the population).
+There are implications for using sample data to learn about a population.
+First and foremost is that this process of statistical inference involves,
+by definition, some degree of uncertainty. That notion is relatively straightforward:
+Any time that we wish to learn something general based on
+something specific, we are going to encounter some degree of uncertainty.
+The Bureau of the Census’s website is www.census.gov.
+But we try to make inferences about some population of interest, and it is up to the
+researcher to define explicitly what that population of interest is. Sometimes, as in the
+case of the U.S. Census, the relevant population — all U.S. residents — is easy to understand.
+Other times, it is a bit less obvious. Consider a pre-election survey, in which the researcher
+needs to decide whether the population of interest is all adult citizens, or likely voters, or
+something else.
+When we discussed research design in Chapter 4, we distinguished between the experimental
+notion of random assignment to treatment groups, on the one hand, and random
+sampling, on the other. See Chapter 4 if you need a refresher on this difference. Revisit
+Chapter 5 for a review of types of random sampling.
+Re
+Ww
+8.2 Probability Theory
+In this chapter, we discuss this process of statistical inference, including the
+tools that social scientists use to learn about the population that they are
+interested in by using samples of data. Our first step in this process is to
+discuss the basics of probability theory, which, in turn, forms the basis for
+all of statistical inference.
+SOME BASICS OF PROBABILITY THEORY
+Let’s start with an example.
+Suppose that you take an empty pillowcase, and that, without anyone
+else looking, you meticulously count out 550 small blue beads, and 450
+small red beads, and place all 1000 of them into the pillowcase. You twist
+the pillowcase opening a few times to close it up, and then give it a robust
+shake to mix up the beads. Next, you have a friend reach her hand into
+the pillowcase — no peeking! — and have her draw out 100 beads, and then
+count the red and blue beads.
+Obviously, your friend knows that she is taking just a small sample of
+beads from the population that is in the pillowcase. And because you shook
+that pillowcase vigorously, and forbade your friend from looking into the
+pillowcase while selecting the 100 beads, her selection of 100 (more or less)
+represents a random sample of that population. Your friend doesn’t know,
+of course, how many red and blue beads are in the pillowcase. She only
+knows how many red and blue beads she observed in the sample that she
+plucked out of it.
+Next, you ask her to count the number of red and blue beads. Let’s
+imagine that she happened to draw 46 red beads and 54 blue ones. Once
+she does this, you then ask her the key question: Based on her count, what
+is her best guess about the percentage of red beads versus blue beads in
+the entire pillowcase? The only way for your friend to know for sure how
+many red and blue beads are in the pillowcase, of course, is to dump out
+the entire pillowcase and count all 1000 beads. But, on the other hand,
+you’re not exactly asking your friend to make some wild guess. She has
+some information, after all, and she can use that information to make a
+better guess than simply randomly picking a number between 0 percent
+and 100 percent.
+Sensibly, given the results of her sample, she guesses that 46 percent of
+the beads in the entire pillowcase are red, and 54 percent are blue. (Think
+about it: Even though you know that her guess is wrong, it’s the best guess
+she could have made given what she observed, right?)
+Before telling her the true answer, you have her dump all 100 beads
+back into the pillowcase, remix the 1000 beads, and have her repeat the
+process: reach into the pillowcase again, redraw 100 beads, and count the
+8 Probability and Statistical Inference
+number of reds and blues drawn again. This time, she draws 43 red beads
+and 57 blue ones.
+You ask your friend if she’d like to revise her guess, and, based on
+some new information and some quick averaging on her part, she revises
+her guess to say that she thinks that 44.5 percent of the beads are red, and
+55.5 percent of the beads are blue. (She does this by simply averaging the
+46 percent of red beads from the first sample and 43 percent of red beads
+from the second sample.)
+The laws of probability are useful in many ways — in calculating
+gambling odds, for example — but in the above example, they are useful for
+taking particular information about a characteristic of an observed sample
+of data and attempting to generalize that information to the underlying and
+unobserved population. The observed samples above, of course, are the two
+samples of 100 that your friend drew from the pillowcase. The underlying
+population is represented by the 1000 beads in the bag.
+Of course, the example above has some limitations. In particular,
+in the example, you knew the actual population characteristic — there
+were 450 red and 550 blue beads. In social reality, there is usually
+no comparable knowledge of the value of the true characteristic of the
+underlying population.
+Now, some definitions.
+An outcome is the result of a random observation. Two or more
+outcomes can be said to be independent outcomes if the realization of one
+of the outcomes does not affect the realization of the other outcome. For
+example, the roll of two dice represents independent outcomes, because the
+outcome of the first die does not affect the outcome of the second die.
+Probability has several key properties. First, all outcomes have some
+probability ranging from 0 to 1. A probability value of 0 for an outcome
+means that the outcome is impossible, and a probability value of 1 for
+an outcome means that the outcome is absolutely certain to happen. For
+example, taking two fair dice, rolling them, and adding up the sides facing
+up, and calculating the probability that the sum will equal 13 is 0, since the
+highest possible roll is 12.
+Second, the sum of all possible outcomes must be exactly 1. A different
+way of putting this is that, once you undertake a random observation,
+you must observe something. If you flip a fair coin, the probability of it
+landing heads is 1/2, and the probability of it landing tails is 1/2, and the
+probability of landing either a head or a tail is 1, because 1/2 + 1/2 = 1.
+Third, if (but only if!) two outcomes are independent, then the
+probability of those events both occurring is equal to the product of them
+individually. So, if we have our fair coin, and toss it three times — and
+be mindful that each toss is an independent outcome — the probability of
+tossing three tails is 1/2 x 1/2 x 1/2 =1/8.
+8.3 Learning about the Population from a Sample
+Of course, many of the outcomes in which we are interested are
+not independent. And in these circumstances, more complex rules of
+probability are required that are beyond the scope of this discussion.
+Why is probability relevant for scientific investigations, and in particular,
+for social science? For several reasons. First, because social scientists
+typically work with samples (not populations) of data, the rules of
+probability tell us how we can generalize from our sample to the broader
+population. Second, and relatedly, the rules of probability are the key to
+identifying which relationships are “statistically significant” (a concept that
+we define in the next chapter). Put differently, we use probability theory to
+decide whether the patterns of relationships we observe in a sample could
+have occurred simply by chance.
+LEARNING ABOUT THE POPULATION FROM A SAMPLE:
+THE CENTRAL LIMIT THEOREM
+The reasons that social scientists rely on sample data instead of on
+population data — in spite of the fact that we care about the results in
+the population instead of in the sample — are easy to understand. Consider
+an election campaign, in which the media, the public, and the politicians
+involved all want a sense of which candidates the public favors and by how
+much. Is it practicable to take a census in such circumstances? Of course
+not. The adult population in the United States is approximately 255 million
+people, and it is an understatement to say that we can’t interview each and
+every one of these individuals. We simply don’t have the time or the money
+to do that. There is a reason why the U.S. government conducts a census
+only once every ten years.*
+Of course, anyone familiar with the ubiquitous public opinion polls
+knows that scholars and news organizations conduct surveys on a sample
+of Americans routinely and use the results of these surveys to generalize
+about the people as a whole. When you think about it, it seems a little
+audacious to think that you can interview perhaps as few as 1000 people
+and then use the results of those interviews to generalize to the beliefs and
+opinions of the entire 255 million. How is that possible?
+The answer lies in a fundamental result from statistics called the
+central limit theorem, which Dutch statistician Henk Tijms (2004) calls
+“the unofficial sovereign of probability theory.” Before diving into what
+the theorem demonstrates, and how it applies to social science research, we
+4 You might not be aware that, even though the federal government conducts only one census
+per ten years, it conducts sample surveys with great frequency in an attempt to measure
+population characteristics such as economic activity.
+8.3.1
+8 Probability and Statistical Inference
+Density
+-4 -2 i) 2 4
+Standard Deviations from Mean
+Figure 8.1 The normal probability distribution
+need to explore one of the most useful probability distributions in statistics,
+the normal distribution.
+The Normal Distribution
+To say that a particular distribution is “normal” is mot to say that it is
+“typical” or “desirable” or “good.” A distribution that is not “normal”
+is not something odd like the “deviant” or “abnormal” distribution. It is
+worth emphasizing, as well, that normal distributions are not necessarily
+common in the real world. Yet, as we will see, they are incredibly useful in
+the world of statistics.
+The normal distribution is often called a “bell curve” in common
+language. It is shown in Figure 8.1 and has several special properties.
+First, it is symmetrical about its mean,’ such that the mode, median, and
+mean are the same. Second, the normal distribution has a predictable area
+under the curve within specified distances of the mean. Starting from the
+mean and going one standard deviation in each direction will capture
+* Equivalently, but a bit more formally, we can characterize the distribution by its mean and
+variance (or standard deviation). The skewness and the kurtosis of a variable convey the
+further aspects of the distribution of a variable - see footnote 9 in Chapter 7.
+8.3 Learning about the Population from a Sample
+68% of data
+95% of data
+99.7% of data
+Standard Deviations from Mean
+Figure 8.2 The 68-95-99 rule
+68 percent of the area under the curve. Going one additional standard
+deviation in each direction will capture a shade over 95 percent of the
+total area under the curve.® And going a third standard deviation in each
+direction will capture more than 99 percent of the total area under the
+curve. This is commonly referred to as the 68-95-99 rule and is illustrated
+in Figure 8.2. You should bear in mind that this is a special feature of the
+normal distribution and does not apply to any other-shaped distribution.
+What do the normal distribution and the 68-95-99 rule have to do
+with the process of learning about population characteristics based on a
+sample?
+The distribution of actual scores in a sample — called a frequency
+distribution, to represent the frequency of each value of a particular
+variable — on any variable might be shaped normally, or it might not
+be. Consider the frequency distribution of 600 rolls of a six-sided (and
+unbiased) die, presented in Figure 8.3. Note something about Figure 8.3
+right off the bat: That frequency distribution does not even remotely
+resemble a normal distribution.’ If we roll a fair six-sided die 600 times,
+how many 1’s, 2’s, etc., should we see? On average, 100 of each, right?
+6 To get exactly 95 percent of the area under the curve, we would actually go 1.96, not 2,
+standard deviations in each direction from the mean. Nevertheless, the rule of two is a
+handy rule of thumb for many statistical calculations.
+7 In fact, the distribution in the figure very closely resembles a uniform or flat distribution.
+8 Probability and Statistical Inference
+120
+80
+60
+oRNfou lmlbs er
+40
+Value
+Figure 8.3 Frequency distribution of 600 rolls of a die
+That’s pretty close to what we see in the figure, but only pretty close. Purely
+because of chance, we rolled a couple too many 1’s, for example, and a
+couple too few 6’s.
+What can we say about this sample of 600 rolls of the die? And, more
+to the point, from these 600 rolls of the die, what can we say about the
+underlying population of all rolls of a fair six-sided die? Before we answer
+the second question, which will require some inference, let’s answer the
+first, which we can answer with certainty. We can calculate the mean of
+these rolls of dice in the straightforward way that we learned in Chapter 7:
+Add up all of the “scores” — that is, the 1’s, 2’s, and so on — and divide by
+the total number of rolls, which in this case is 600. That will lead to the
+following calculation:
+Vie it Yj
+n
+a >3(1 x 106) + (2 x 98) + (3 x 97) + (4 x 101) + (5 x 104) + (6 x 94)
+ry 600
+tee i
+Following the formula for the mean, for our 600 rolls of the die, in the
+numerator we must add up all of the 1’s (106 of them), all of the 2’s (98 of
+them), and so on, and then divide by 600 to produce our result of 3.47.
+We can also calculate the standard deviation of this distribution:
+2 ORS) 175640
+sy = | = 599 =A Ri IG
+8.3 Learning about the Population from a Sample 139
+Looking at the numerator for the formula for the standard deviation that
+we learned in Chapter 7, we see that )°(Y; — Y)* indicates that, for each
+observation (a 1, 2, 3, 4, 5, or 6), we subtract its value from the mean
+(3.47), then square that difference, then add up all 600 squared deviations
+from the mean, which produces a numerator of 1753.40 beneath the
+square-root sign. Dividing that amount by 599 (that is, 7 — 1), then taking
+the square root, produces a standard deviation of 1.71.
+As we noted, the sample mean is 3.47, but what should we have
+expected the mean to be? If we had exactly 100 rolls of each side of the
+die, the mean would have been 3.50, so our sample mean is a bit lower
+than we would have expected. But then again, we can see that we rolled a
+few “too many” 1’s and a few “too few” 6’s, so the fact that our mean is a
+bit below 3.50 makes sense.
+What would happen, though, if we rolled that same die another 600
+times? What would the mean value of those rolls be? We can’t say for
+certain, of course. Perhaps we would come up with another sample mean
+of 3.47, or perhaps it would be a bit above 3.50, or perhaps the mean would
+hit 3.50 on the nose. Suppose that we rolled the die 600 times like this not
+once, and not twice, but an infinite number of times. Let’s be clear: We do
+not mean an infinite number of rolls, we mean rolling the die 600 times for
+an infinite number of times. That distinction is critical. We are imagining
+that we are taking a sample of 600, not once, but an infinite number of
+times. We can refer to a hypothetical distribution of sample means, such as
+this, as a sampling distribution. It is hypothetical because scientists almost
+never actually draw more than one sample from an underlying population
+at one given point in time.
+If we followed this procedure, we could take those sample means and
+plot them. Some would be above 3.50, some below, some right on it. Here
+is the key outcome, though: The sampling distribution would be normally
+shaped, even though the underlying frequency distribution is clearly not
+normally shaped.
+That is the insight of the central limit theorem. If we can envision
+an infinite number of random samples and plot our sample means to
+each of these random samples, those sample means would be distributed
+normally. Furthermore, the mean of the sampling distribution would be
+equal to the true population mean. The standard deviation of the sampling
+distribution is
+oySak =aee es asya
+where is the sample size. The standard deviation of the sampling
+distribution of sample means, which is known as the standard error of the
+mean (or simply “standard error”), is simply equal to the sample standard
+8 Probability and Statistical Inference
+deviation divided by the square root of the sample size. In the preceding
+die-rolling example, the standard error of the mean is
+tl
+oF = Te
+Recall that our goal here is to learn what we can about the underlying
+population based on what we know with certainty about our sample. We
+know that the mean of our sample of 600 rolls of the die is 3.47 and its
+standard deviation is 1.71. From those characteristics, we can imagine that,
+if we rolled that die 600 times an infinite number of times, the resulting
+sampling distribution would have a standard deviation of 0.07. Our best
+approximation of the population mean is 3.47, because that is the result
+that our sample generated.® But we realize that our sample of 600 might
+be different from the true population mean by a little bit, either too high
+or too low. What we can do, then, is use our knowledge that the sampling
+distribution is shaped normally and invoke the 68-95-99 rule to create a
+confidence interval about the likely location of the population mean.
+How do we do that? First, we choose a degree of confidence that we
+want to have in our estimate. Although we can choose any confidence range
+up from just above 0 to just below 100, social scientists traditionally rely on
+the 95 percent confidence level. If we follow this tradition —- and because our
+sampling distribution is normal - we would merely start at our mean (3.47)
+and move two standard errors of the mean in each direction to produce
+the interval within which we are approximately 95 percent confident that
+the population mean lies. Why two standard errors? Because just over 95
+percent of the area under a normal curve lies within two standard errors
+of the mean. Again, to be precisely 95 percent confident, we would move
+1.96, not 2, standard errors in each direction. But the rule of thumb of two
+is commonly used in practice. In other words,
+SHO /,
+Y + (2 x og) = 3.47 + (2 x 0.07) = 3.47 40.14.
+That means, from our sample, we are 95 percent confident that the
+population mean for our rolls of the die lies somewhere in the interval
+between 3.33 and 3.61.
+Is it possible that we’re wrong and that the population mean lies
+outside that interval? Absolutely. Moreover, we know exactly how likely.
+There is a 2.5 percent chance that the population mean is less than 3.33,
+8 One might imagine that our best guess should be 3.50 because, in theory, a fair die ought
+to produce such a result.
+8.4 Example: Presidential Approval Ratings Vat
+and a 2.5 percent chance that the population mean is greater than 3.61, for
+a total of a 5 percent chance that the population mean is not in the interval
+from 3.33 to 3.61. For a variety of reasons, we might like to have more
+confidence in our estimate. Say that, instead of being 95 percent confident,
+we would be more comfortable with a 99 percent level of confidence. In
+that case, we would simply move three (instead of two) standard errors in
+each direction from our sample mean of 3.47, yielding an interval of 3.26
+to 3.68.
+Throughout this example we have been helped along by the fact
+that we knew the underlying characteristics of the data-generating process
+(a fair die). In the real world, social scientists almost never have this
+advantage. In the next section we consider such a case.
+EXAMPLE: PRESIDENTIAL APPROVAL RATINGS
+Between March 11 and 13, 2020, NBC News and The Wall Street Journal
+sponsored a survey in which 900 randomly selected registered voters were
+interviewed about their political beliefs. Among the questions they were
+asked was the following item intended to tap into a respondent’s evaluation
+of the President’s job performance:
+In general, do you approve or disapprove of the job Donald Trump is
+doing as president?
+This question wording is the industry standard, used for over a half-century
+by almost all polling organizations.? In March, 2020, 46 percent of the
+sample approved of Trump’s job performance, 51 percent disapproved, and
+3 percent were unsure.!°
+These news organizations, of course, are not inherently interested
+in the opinions of those 900 Americans who happened to be in the
+sample, except insofar as they tell us something about the adult population
+as a whole. But we can use these 900 responses to do precisely that,
+using the logic of the central limit theorem and the tools previously
+described.
+To reiterate, we know the properties of our randomly drawn sample
+of 900 people with absolute certainty. If we consider the 414 approving
+9 The only changes, of course, are for the name of the current President.
+10 The source for the survey was www.pollingreport.com/djt_job2.htm, accessed April 15,
+2020.
+8 Probability and Statistical Inference
+responses to be 1’s and the remaining 486 responses to be 0’s, then we
+calculate our sample mean, Y, as follows:"!
+Bey tt 1) 14486
+Y = CO ea
+n 900
+We calculate the sample standard deviation, sy, in the following way:
+— /OY; — ¥)? _ [4141 — 0.46)% + 486(0 — 0.46)
+ase vat i a 900 —1
+223.0
+899
+But what can we say about the population as a whole? Obviously,
+unlike the sample mean, the population mean cannot be known with
+certainty. But if we imagine that, instead of one sample of 900 respondents,
+we had an infinite number of samples of 900, then the central limit theorem
+tells us that those sample means would be distributed normally. Our best
+guess of the population mean, of course, is 0.46, because it is our sample
+mean. The standard error of the mean is
+re
+oF = Caan
+which is our measure of uncertainty about the population mean. If we use
+the rule of thumb and calculate the 95 percent confidence interval by using
+two standard errors in either direction from the sample mean, we are left
+with the following interval:
+= 0.46.
+II SeelyO s
+= 0017,
+Y + (2 x oy) = 0.46 + (2 x 0.017) = 0.46 + 0.034,
+or between 0.426 and 0.494, which translates into being 95 percent
+confident that the population value of Trump approval is between 42.6
+percent and 49.4 percent.
+And this is where the “plus-or-minus” figures that we always see in
+public opinion polls come from.!* The best guess for the population mean
+value is the sample mean value, plus or minus two standard errors. So the
+plus-or-minus figures we are accustomed to seeing are built, typically, on
+the 95 percent interval.
+'l There are a variety of different ways in which to handle mathematically the 3 percent of
+“unsure” responses. In this case, because we are interested in calculating the “approval”
+rating for this example, it is reasonable to lump the disapproving and unsure answers
+together. When we make decisions like this in our statistical work, it is very important
+to communicate exactly what we have done so that the scientific audience can make a
+reasoned evaluation of our work.
+In practice, most polling firms have their own additional adjustments that they make to
+these calculations, but they start with this basic logic.
+12
+8.4.1
+8.4.2
+8.4 Example: Presidential Approval Ratings 143
+What Kind of Sample Was That?
+If you read the preceding example carefully, you will have noted that the
+NBC-Wall Street Journal poll we described used a random sample of 900
+individuals. That means that they used some mechanism (like random-digit
+telephone dialing) to ensure that all members of the population had an
+equal probability of being selected for the survey. We want to reiterate the
+importance of using random samples. The central limit theorem applies
+only to samples that are selected randomly. With a sample of convenience,
+by contrast, we cannot invoke the central limit theorem to construct a
+sampling distribution and create a confidence interval.
+This lesson is critical: A nonrandomly selected sample of convenience
+does very little to help us build bridges between the sample and the
+population about which we want to learn. This has all sorts of implications
+about “polls” that news organizations conduct on their websites. What do
+such “surveys” say about the population as a whole? Because their samples
+are clearly not random samples of the underlying population, the answer is
+“nothing.”
+A Note on the Effects of Sample Size
+As the formula for the confidence interval indicates, the smaller the
+standard errors, the “tighter” our resulting confidence intervals will be;
+larger standard errors will produce “wider” confidence intervals. If we are
+interested in estimating population values, based on our samples, with as
+much precision as possible, then it is desirable to have tighter instead of
+wider confidence intervals.
+How can we achieve this? From the formula for the standard error
+of the mean, it is clear through simple algebra that we can get a smaller
+quotient by having either a smaller numerator or a larger denominator.
+Because obtaining a smaller numerator — the sample standard deviation — is
+not something we can do in practice, we can consider whether it is possible
+to have a larger denominator — a larger sample size.
+Larger sample sizes will reduce the size of the standard errors, and
+smaller sample sizes will increase the size of the standard errors. This, we
+hope, makes intuitive sense. If we have a large sample, then it should be
+easier to make inferences about the population of interest; smaller samples
+should produce less confidence about the population estimate.
+In the preceding example, if instead of having our sample of 900, we
+had a much larger sample — say, 2500 — our standard error would have been
+pyre DO Duiwe orig
+V¥2500
+8 Probability and Statistical Inference
+which is less than two-thirds the size of our actual standard error of 0.017.
+You can do the math to see that going two standard errors of 0.010 in either
+direction produces a narrower interval than going two standard errors of
+0.017. But note that the cost of reducing our error by about 1.2 percent in
+either direction is the addition of nearly another 1500 respondents, and in
+many cases that reduction in error will not be worth the financial and time
+costs involved in obtaining all of those extra interviews.
+Consider the opposite case. If, instead of interviewing 900 individuals,
+we interviewed only 400, then our standard error would have been
+0.50
+Coy Fe Kecnne/400
+which, when doubled to get our 95 percent confidence interval, would leave
+a plus-or-minus 0.050 (or 5 percent) in each direction.
+We could be downright silly and obtain a random sample of only
+64 people if we liked. That would generate some rather wide confidence
+intervals. The standard error would be
+580580
+Toinnn/ 64
+which, when doubled to get the 95 percent confidence interval, would leave
+a rather hefty plus-or-minus 0.124 (or 12.4 percent) in each direction. In
+this circumstance, we would guess that Trump approval in the population
+was 46 percent, but we would be 95 percent confident that it was between
+33.6 percent and 58.4 percent — and that alarmingly wide interval would
+be just too wide to be particularly informative.
+In short, the answer to the question, “How big does my sample need to
+be?” is another question: “How tight do you want your confidence intervals
+to be?”
+= ,02 3,
+= 0,062,
+A LOOK AHEAD: EXAMINING RELATIONSHIPS BETWEEN
+VARIABLES
+Let’s take stock for a moment. In this book, we have emphasized that social
+science research involves evaluating causal explanations, which entails
+examining the relationships between two or more variables. Yet, in this
+chapter, all we have done is talk about the process of statistical inference
+with a single variable. This was a necessary tangent, because we had to
+teach you the logic of statistical inference — that is, how we use samples to
+learn something about an underlying population.
+8.5 Examining Relationships between Variables
+In Chapter 9, you will learn four different ways to move into the world
+of bivariate hypothesis testing. We will examine relationships between two
+variables, typically in a sample, and then make probabilistic assessments
+of the likelihood that those relationships exist in the population. The logic
+is identical to what you have just learned; we merely extend it to cover
+relationships between two variables. After that, in Chapter 10, you will
+learn one other way to conduct hypothesis tests involving two variables -
+the two-variable (bivariate) regression model.
+CONCEPTS INTRODUCED IN THIS CHAPTER
+¢ 68-95-99 rule — a useful characteristic of the normal distribution which
+states that moving +1, +2, and +3 standard deviations from the mean
+will leave 68, 95, and 99 percent of the distribution’s area under the curve
+® census — an accounting of a population
+¢ central limit theorem — a fundamental result from statistics indicating
+that if one were to collect an infinite number of random samples and plot
+the resulting sample means, those sample means would be distributed
+normally around the true population mean
+¢ confidence interval — a probabilistic statement about the likely value of a
+population characteristic based on the observations in a sample
+¢ frequency distribution — a distribution of actual scores in a sample
+¢ independent outcomes — two or more outcomes such that the realization
+of one of the outcomes does not affect the realization of the other
+outcomes
+¢ normal distribution — a bell-shaped statistical distribution that can be
+entirely characterized by its mean and standard deviation
+® outcome — the result of a random observation
+¢ population — data for every possible relevant case
+e¢ random sample — a sample such that each member of the underlying
+population has an equal probability of being selected
+¢ sample — a subset of cases that is drawn from an underlying population
+¢ sampling distribution — a hypothetical distribution of sample means
+e standard error of the mean — the standard deviation of the sampling
+distribution of sample means
+* statistical inference — the process of using what we know about a sample
+to make probabilistic statements about the broader population
+EXERCISES
+4. Go to www.pollingreport.com and find a polling statistic that interests you
+most. Be sure to note the sample size for the survey you choose. Then calculate
+8 Probability and Statistical Inference
+the 95 percent and 99 percent confidence intervals for the population value of
+the statistic you have in mind, showing all of your work. Print the page from
+the website and turn it in with your homework.
+2.. For the same survey item, what would happen to the confidence interval if the
+sample size were cut in half? What would happen instead if it were doubled?
+Assume that the sample standard deviation does not change and show your
+work.
+Are larger sample sizes always better than smaller sample sizes? Explain your
+answer.
+4. Refer back to Table 7.2, which shows the percentage of African American
+homeownership between 1985 and 2014. Calculate the standard error of
+the mean for that distribution, and then construct the 95 percent confidence
+interval for the population mean. Show your work. What does the 95 percent
+confidence interval tell us in this particular case?
+5. If we take a representative sample of 1000 respondents from the population
+of the United States for a particular survey question and obtain a 95 percent
+confidence interval, how many respondents would you need to sample from the
+population of Maine to obtain the same interval, assuming that the distribution
+of responses is the same for both populations? Explain your answer.
+Bivariate Hypothesis Testing
+Once we have set up a hypothesis test and collected data, how do we evaluate
+what we have found? In this chapter we provide hands-on discussions
+of the basic building blocks used to make statistical inferences about the
+relationship between two variables. We deal with the often-misunderstood
+topic of “statistical significance” — focusing both on what it is and what it is
+not — as well as the nature of statistical uncertainty. We introduce four ways
+to examine relationships between two variables: tabular analysis, difference
+of means tests, correlation coefficients, and analysis of variance.! (We will
+introduce a fifth technique, two-variable (or bivariate) regression analysis,
+in Chapter 10.)
+BIVARIATE HYPOTHESIS TESTS AND ESTABLISHING CAUSAL
+RELATIONSHIPS
+In the preceding chapters we introduced the core concepts of hypothesis
+testing. In this chapter we discuss the basic mechanics of hypothesis
+testing with four different examples of bivariate hypothesis testing. It is
+worth noting that, although this type of analysis remains a part of social
+scientists’ methodological toolkits, it is seldom used as the primary means
+of hypothesis testing in the professional journals today.” This is the case
+because these techniques are good at helping us with only the first principle
+! Analysis of variance models can also include multiple independent variables, but in this
+chapter we focus on the bivariate, i.e., single independent variable and single dependent
+variable, case.
+2 By definition, researchers conducting bivariate hypothesis tests are making one of two
+assumptions about the state of the world. They are assuming either that there are no other
+variables that are causally related to the dependent variable in question, or that, if there
+are such omitted variables, they are unrelated to the independent variable in the model. We
+will have much more to say about omitting independent variables from causal models in
+9 Bivariate Hypothesis Testing
+for establishing causal relationships. Namely, bivariate hypothesis tests
+help us to answer the question, “Are X and Y related?” By definition —
+“bivariate” means “two variables” — these tests cannot help us with the
+important question, “Have we controlled for all confounding variables Z
+that might make the observed association between X and Y spurious?”
+Despite their limitations, the techniques covered in this chapter are
+important starting points for understanding the underlying logic of statistical
+hypothesis testing. In the sections that’ follow, we discuss how
+one chooses which bivariate test to conduct and then provide detailed
+discussions of four such tests. Throughout this chapter, try to keep in mind
+the main purpose of this exercise: We are attempting to apply the lessons
+of the previous chapters to real-world data. We will eventually do this with
+more appropriate and more sophisticated tools, but the lessons that we
+learn in this chapter will be crucial to our understanding of these more
+advanced methods. Put simply, we are trying to get up and walk in the
+complicated world of hypothesis testing with real-world data. Once we
+have mastered walking, we will then begin to work on running with more
+advanced techniques.
+2 | CHOOSING THE RIGHT BIVARIATE HYPOTHESIS TEST
+As we discussed in previous chapters, and especially in Chapters 6 and
+7, researchers make a number of critical decisions before they test their
+hypotheses. Once they have collected their data and want to conduct
+a bivariate hypothesis test, they need to consider the nature of their
+dependent and independent variables. As we discussed in Chapter 7, we
+can classify variables in terms of the types of values that cases take on.
+Table 9.1 shows four different scenarios for testing a bivariate hypothesis;
+which one is most appropriate depends on the variable type of the
+independent variable and the dependent variable. For each case, we have
+listed one or more appropriate types of bivariate hypothesis tests. In cases
+in which we can describe both the independent and dependent variables
+as categorical, we use a form of analysis referred to as tabular analysis to
+test our hypothesis. When the dependent variable is continuous and the
+independent variable is categorical, we use a difference of means test or
+analysis of variance model. When the independent variable is continuous
+and the dependent variable is categorical, analysts typically use either a
+probit or logit model. (These types of statistical models are discussed in
+Chapter 11.) Finally, when both the dependent and independent variables
+Chapter 11. For now, bear in mind that, as we have discussed in previous chapters, these
+assumptions rarely hold when we are describing the social world.
+9.3.1
+9.3 All Roads Lead to p 4149
+Independent variable type
+Categorical tabular analysis probit/logit (Ch. 11)
+Dependent :
+variable type | Continuous | difference of means | correlation coefficient
+analysis of variance | bivariate regression
+: model (Ch. 10)
+Note: Tests in italics are discussed in this chapter.
+are continuous, we use a correlation coefficient in this chapter, and, in
+Chapter 10, we will discuss the two-variable (or bivariate) regression
+model.
+ALL ROADS LEAD TO p
+One common element across a wide range of statistical hypothesis tests is
+the p-value (the p stands for “probability”). This value, ranging between 0
+and 1, is the closest thing that we have to a bottom line in statistics. But
+it is often misunderstood and misused. In this section we discuss the basic
+logic of the p-value and relate it back to our discussion in Chapter 8 of
+using sample data to make inferences about an underlying population.
+The Logic of p-Values
+If we think back to the four principles for establishing causal relationships
+that were discussed in Chapter 3, the third hurdle is the question “Is there
+covariation between X and Y?” To answer this question, we need to apply
+standards to real-world data for determining whether there appears to be a
+relationship between our two variables, the independent variable X and
+the dependent variable Y. The tests listed in the cells in Table 9.1 are
+commonly accepted tests for each possible combination of data type. In
+each of these tests, we follow a common logic: We compare the actual
+relationship between X and Y in sample data with what we would expect
+to find if X and Y were not related in the underlying population. The
+more different the empirically observed relationship is from what we would
+expect to find if there were not a relationship, the more confidence we have
+that X and Y are related in the population. The logic of this inference from
+sample to population is the same as what we used in Chapter 8 to make
+inferences about the population mean from sample data.
+9.3.2
+9 Bivariate Hypothesis Testing
+The statistic that is most commonly associated with this type of logical
+exercise is the p-value. The p-value, which ranges between 0 and 1, is the
+probability that we would see the relationship that we are finding because
+of random chance. Put another way, the p-value tells us the probability
+that we would see the observed relationship between the two variables in
+our sample data if there were truly no relationship between them in the
+unobserved population. Thus, the lower the p-value, the greater confidence
+we have that there is a systematic relationship between the two variables
+for which we estimated the particular p-value.
+One common characteristic across most statistical techniques is that,
+for a particular measured relationship, the more data on which the
+measurement is based, the lower our p-value will be. This is consistent with
+one of the lessons of Chapter 8 about sample size: The larger the sample
+size, the more confident we can be that our sample will more accurately
+represent the population.’ (See Section 8.4.2 for a reminder.)
+The Limitations of p-Values
+Although p-values are powerful indicators of whether or not two variables
+are related, they are limited. In this section we review those limitations. It
+is important that we also understand what a p-value is not: The logic of
+a p-value is not reversible. In other words, p = 0.001 does not mean that
+there is a 0.999 chance that something systematic is going on. Also, it is
+important to realize that, although a p-value tells us something about our
+confidence that there is a relationship between two variables, it does not
+tell us whether that relationship is causal.
+In addition, it might be tempting to assume that, when a p-value is
+very close to zero, this indicates that the relationship between X and Y is
+very strong. This is not necessarily true (though it might be true). As we
+previously noted, p-values represent our degree of confidence that there is
+a relationship in the underlying population. So we should naturally expect
+smaller p-values as our sample sizes increase. But a larger sample size does
+not magically make a relationship stronger; it does increase our confidence
+that the observed relationship in our sample accurately represents the
+underlying population. We saw a similar type of relationship in Chapter
+8 when we calculated standard errors. Because the number of cases is in
+the denominator of the formula for the standard error of the mean, an
+increased number of cases leads to a smaller standard error and a more
+narrow confidence interval for our inferences about the population.
+3 Also, the smaller the sample size, the more likely it is that we will get a result that is not
+very representative of the population.
+9.3.3
+9.3 All Roads Lead to p
+Another limitation of p-values is that they do not directly reflect the
+quality of the measurement procedure for our variables. Thus, if we are
+more confident in our measurement, we should be more confident in a
+particular p-value. The flip side of this is that, if we are not very confident
+in our measurement of one or both of our variables, we should be less
+confident in a particular p-value.
+Finally, we should keep in mind that p-values are always based on
+the assumption that you are drawing a perfectly random sample from the
+underlying population. Mathematically, this is expressed as
+Poh aNd,
+This translates into “the probability of an individual case from our
+population ending up in our sample, p;, is assumed to equal P for all of
+the individual cases i.” If this assumption were valid, we would have a
+truly random sample. Because this is a standard that is almost never met,
+we should use this in our assessment of a particular p-value. The further
+we are from a truly random sample, the less confidence we should have in
+our p-value.
+From p-Values to Statistical Significance
+As we outlined in the preceding section, lower p-values increase our
+confidence that there is indeed a relationship between the two variables in
+question. A common way of referring to such a situation is to state that the
+relationship between the two variables is statistically significant. Although
+this type of statement has a ring of authoritative finality, it is always a
+qualified statement. In other words, an assertion of statistical significance
+depends on a number of other factors. One of these factors is the set of
+assumptions from the previous section. “Statistical significance” is achieved
+only to the extent that the assumptions underlying the calculation of the
+p-value hold. In addition, there are a variety of different standards for what
+is a statistically significant p-value. Most social scientists use the standard
+of a p-value of 0.05. If p is less than 0.05, they consider a relationship to
+be statistically significant. Others use a more stringent standard of 0.01, or
+a more loose standard of 0.1.4
+We cannot emphasize strongly enough that finding that X and Y have
+a statistically significant relationship does not necessarily mean that the
+relationship between X and Y is strong, or especially that the relationship
+is causal. To evaluate whether or not a relationship is strong, we need to
+4 More recently, there has been a trend toward reporting the estimated p-value and letting
+readers make their own assessments of statistical significance.
+9.3.4
+9.4.1
+9 Bivariate Hypothesis Testing
+use our substantive knowledge about what it means for the value of Y to
+change by a particular amount. We will discuss assessments of the strength
+of relationships in greater detail in Chapter 11. To evaluate the case for a
+causal relationship, we need to evaluate how well our theory has performed
+in terms of all four of the causal hurdles from Chapter 3.
+The Null Hypothesis and p-Values :
+In Chapter 1, we introduced the concept of the null hypothesis. Our
+definition was “A null hypothesis is-also a theory-based statement but it
+is about what we would observe if there were no relationship between
+an independent variable and the dependent variable.” Thus, following
+the logic that we previously outlined, if our theory-driven hypothesis
+is that there is covariation between X and Y, then the corresponding
+null hypothesis is that there is no covariation between X and Y. In this
+context, another interpretation of the p-value is that it conveys the level of
+confidence with which we can reject the null hypothesis.
+“FOUR BIVARIATE HYPOTHESIS TESTS
+We now turn to four specific bivariate hypothesis tests. In each case, we are
+testing for whether there is a relationship between X and Y. We are doing
+this with sample data, and then, based on what we find, making inferences
+about what is likely to be true in the underlying population.
+Example 1: Tabular Analysis
+Tabular presentations of data on two variables are still used quite widely.
+In the more recent social science literature, scholars use them as stepping
+stones on the way to multivariate analyses. It is worth noting at this point
+in the process that, in tables, most of the time the dependent variable is
+displayed in the rows, whereas the independent variable is displayed in the
+columns. Any time that you see a table, it is very important to take some
+time to make sure that you understand what is being conveyed. We can
+break this into the following three-step process:
+1. Figure out what the variables are that define the rows and columns of
+the table.
+2. Figure out what the individual cell values represent. Sometimes they will
+be the number of cases that take on the particular row and column
+values; other times the cell values will be proportions (ranging from 0 to
+1.0) or percentages (ranging from 0 to 100). If this is the case, it is critical
+9.4 Four Bivariate Hypothesis Tests 153
+er uneocn =a
+Not from aunion Froma union
+Party household household Total
+Democrat 59.0 64.7 59.8
+Republican 41.0 35:3 40.2
+Total 100.0 100.0 100.0
+Note: Cell entries are column percentages.
+that you figure out whether the researcher calculated the percentages or
+proportions for the entire table or for each column or row.
+3. Figure out what, if any, general patterns you see in the table.
+Let’s go through these steps with Table 9.2.° In this table we are
+testing the theory that affiliation with trade unions makes people more
+likely to identify with a left-of-center political party than with a right-ofcenter
+political party.© We can tell from the title and the column and row
+headings that this table is comparing people from union households with
+those not from union households using data from the 2014 General Social
+Survey. We can use the information in this table to test the hypothesis that
+respondents from union households are more likely to identify with the
+Democratic Party rather than the Republican.”
+As the first step in reading this table, we determine that the columns
+indicate values for the independent variable (whether or not the individual
+was from a union household) and that the rows indicate values
+for the dependent variable (party affiliation). The second step is fairly
+straightforward; the table contains a footnote that tells us that the “cell
+entries are column percentages.” This is the easiest format for pursuing
+step 3, because the column percentages correspond to the comparison
+that we want to make. We want to compare the political party affiliation
+5 The party identification variable was recoded into two categories by combining “strong
+Democrat,” “not strong Democrat,” and “independent, near Democrat” into “Democrat,”
+and “strong Republican,” “not strong Republican,” and “independent, near Republican”
+into “Republican.” Respondents who identified as “Independent” or “Other party” were
+excluded from the table.
+Take a moment to assess this theory in terms of the first two of the four hurdles that we
+discussed in Chapter 3. The causal mechanism is that left-leaning political parties tend to
+support policies favored by trade unions. Is this credible? What about hurdle 2? Can we
+rule out the possibility that being a member of a left-leaning party makes one more likely
+to be affiliated with a trade union?
+7 What do you think about the operationalization of these two variables? How well does it
+stand up to what we discussed in Chapter 6?
+an
+9 Bivariate Hypothesis Testing
+of people from union households with that of people not from union
+households. The pattern is fairly clear: People from the union households
+overwhelmingly identify as Democrats (64.7 percent Democrats versus
+35.3 percent Republicans), whereas people from the nonunion households,
+though still majority Democrat, are somewhat less likely to do so
+(59.0 percent Democrat versus 41.0 percent Republican). If we think in
+terms of independent (X) and dependent (Y) variables, the comparison
+that we have made is between the distribution of the dependent variable
+(Y = Party Affiliation) across values of the independent variable (X = Type
+of Household).
+In Table 9.2, we follow the simple convention of placing the values of
+the independent variable in the columns and the values of the dependent
+variable in the rows. Then, by calculating column percentages for the cell
+values, this makes comparing across the columns straightforward. It is
+wise to adhere to these norms, because it is the easiest way to make the
+comparison that we want, and because it is the way many readers will
+expect to see the information.
+In our next example we are going to go step-by-step through a
+bivariate test of the hypothesis that gender (X) is related to empathy (Y).
+To test this hypothesis about gender and empathy, we are going to use data
+from the 2012 and 2014 General Social Surveys. Before we look at results
+obtained by using actual data, think briefly about the measurement of the
+variables of interest and what we would expect .to find if there was no
+relationship between the two variables.
+Table 9.3 shows partial information for the gender and empathy example.
+Empathy is measured using the following GSS question: “Please tell me
+whether you strongly agree, agree, neither agree nor disagree, disagree, or
+disagree strongly with the following statement. These days people need to
+look after themselves and not overly worry about others.” We combined
+responses of strongly agree and agree into a “non-empathetic” category,
+and responses of disagree and disagree strongly into an “empathetic”
+category. Since the response “neither agree nor disagree” does not allow
+for placement into either the non-empathetic or empathetic category, we
+Empathy Male Female Row total
+Empathetic ? ? 58.6
+Not empathetic 7 ? 41.4
+Column total 100.0 100.0 100.0
+Note: Cell entries are column percentages.
+9.4 Four Bivariate Hypothesis Tests 155
+examine only respondents who did not choose this response option. Using
+our measure of empathy, 58.6 percent of our sample respondents are
+empathetic and 41.4 percent are not empathetic. But, as the question marks
+inside this table indicate, we do not know how empathy breaks down in
+terms of gender. If there were no relationship between gender and empathy,
+consider what we would expect to see given what we know from Table 9.3.
+In other words, what values should replace the question marks in Table
+9.3 if there were no relationship between our independent variable (X) and
+dependent variable (Y)?
+If there is not a relationship between gender and empathy, then we
+should expect to see no major differences between males and females in
+terms of how they respond to our measure of empathy. Because we know
+that 58.6 percent of our respondents are empathetic and 41.4 percent are
+not empathetic, what should we expect to see for males and for females?
+We should expect to see the same proportions of males and females who are
+empathetic and not empathetic. In other words, we should expect to see the
+question marks replaced with the values in Table 9.4. This table displays
+the expected cell values for the null hypothesis that there is no relationship
+between gender and empathy.
+Table 9.5 shows the total number of respondents who fit into each
+column and row from the 2012 and 2014 GSS. If we do the calculations, we
+can see that the numbers in the rightmost column of Table 9.5 correspond
+with the percentages from Table 9.3. We can now combine the information
+Empathy Male Female Row total
+Empathetic 58.6 58.6 58.6
+Not empathetic 41.4 41.4 41.4
+Column total 100.0 100.0 100.0
+Note: Cell entries are column percentages.
+Empathy : Male Female Row total
+Empathetic ? ¢ 1158
+Not empathetic 7 ? 817
+Column total 882 1093 1975
+Note: Cell entries are number of respondents.
+9 Bivariate Hypothesis Testing
+from Table 9.5 with our expectations from Table 9.4 to calculate the
+number of respondents that we would expect to see in each cell if gender
+and empathy were unrelated. We display these calculations in Table 9.6. In
+Table 9.7, we see the actual number of respondents that fell into each of
+the four cells.
+Finally, in Table 9.8, we compare the observed number of cases in each
+cell (O) with the number of cases that we would expect to see if there were
+no relationship between our independent and dependent variables (E).
+We can see a pattern. Among males, the proportion who are empathetic
+is lower than what we would expect if there were no relationship
+between the two variables. Also, among men, the proportion who are
+not empathetic is higher than what we would expect if there were no
+Empathy Male Female
+Empathetic (58.6% of 882) (58.6% of 1093)
+=/0,586 <:682 = 516.85. = 0.586 x 1093 = 640.5
+Not empathetic (41.4% of 882) (41.4% of 1093)
+= 0.414 x 882 = 365.15 =0.414 x 1093 = 452.5
+Note: Cell entries are expectation calculations if these two variables are
+unrelated.
+Empathy Male Female Row total
+Empathetic 472 686 1158
+Not empathetic 410 407 817
+Column total 882 1093 1975
+Note: Cell entries are number of respondents.
+Empathy Male 3 | | Female
+ER RMS sLoSx RI Pe Nea ND oe Net Do AO LN Ee NN END TITS
+Empathetic O=472;E=516.85 O=686;E = 640.5
+Not empathetic O=410;E= 365.15 O=407;E = 452.5
+neae a lS
+Note: Cell entries are the number observed (O) and the number
+expected if there were no relationship (E).
+9.4 Four Bivariate Hypothesis Tests
+relationship. For females this pattern is reversed — the proportion who are
+empathetic is higher, and the proportion who are not empathetic is lower,
+than we would expect if there were no relationship between gender and
+empathy. The pattern of these differences is in line with the theory that
+women are more empathetic than men are. Although these differences are
+present, we have not yet determined that they are of such a magnitude that
+we should now have increased confidence in our theory. In other words, we
+want to know whether or not these differences are statistically significant.
+To answer this question, we turn to the chi-squared (x~) test for
+tabular association. Karl Pearson originally developed this test when he
+was testing theories about the influence of nature versus nurture at the
+beginning of the twentieth century. His formula for the x? statistic is
+ay)
+vay Se
+The summation sign in this formula signifies that we sum over each
+cell in the table; so a 2 x 2 table would have four cells to add up. If we
+think about an individual cell’s contribution to this formula, we can see the
+underlying logic of the x? test. If the value observed, O, is exactly equal to
+the expected value if there were no relationship between the two variables,
+E, then we would get a contribution of zero from that cell to the overall
+formula (because O — E would be zero). Thus, if all observed values were
+exactly equal to the values that we expect if there were no relationship
+between the two variables, then y* = 0. The more the O values differ from
+the E values, the greater the value will be for x7. Because the numerator
+on the right-hand side of the x* formula (O — E) is squared, any difference
+between O and E will contribute positively to the overall x* value.
+Here are the calculations for x” made with the values in Table 9.8:
+e5= y(oO= Ey
+(472 — 516.85)? (686 — 640.50) (410 — 365.15)
+Bare aR SRR, TCHS 365.15
+(407 — 452.50)?
+452.50
+_ 2011.52 a ZY70.25 i PA lg ew yi 2070.25
+~ $16.85 640.50 565.15 452.50
+= 3.89 + 3.23 +5.514+4.58 = 17.21.
+So our calculated value of x2 is 17.21 based on the observed data. What do
+we do with this? We need to compare that 17.21 with some predetermined
+standard, called a critical value, of x. If our calculated value is greater than
+the critical value, then we conclude that there is a relationship between the
+9 Bivariate Hypothesis Testing
+two variables; and if the calculated value is less than the critical value, we
+cannot make such a conclusion.
+How do we obtain this critical value? First, we need a piece of
+information known as the degrees of freedom (df) for our test.2 In this
+case, the df calculation is very simple: df = (r — 1)(c — 1), where r is
+the number of rows in the table, and c is the number of columns in the
+table. In the example in Table 9.8, there are two rows and two columns, so
+(2—1)(2-1)=1.
+You can find a table with critical values of x7 in Appendix A. If we
+adopt the standard p-value of 0.05, we see that the critical value of x* for
+df = 1 is 3.841. Therefore a calculated y? value of 17.21 is well over the
+minimum value needed to achieve a p-value of 0.05. In fact, continuing out
+in this table, we can see that we have exceeded the critical value needed to
+achieve a p-value of 0.001.
+At this point, we have established that the relationship between
+our two variables meets a conventionally accepted standard of statistical
+significance (i.e., p < 0.05). Although this result is supportive of our
+hypothesis, we have not yet established a causal relationship between
+gender and empathy. To see this, think back to the four hurdles along the
+route to establishing causal relationships that we discussed in Chapter 3.
+Thus far, we have cleared the third hurdle, by demonstrating that X
+(gender) and Y (empathy) covary. From what we know about gender
+differences in orientation toward others, we can easily cross hurdle 1, “Is
+there a credible causal mechanism that links X to Y?” Women might be
+more likely than men to display empathy toward others because, among
+other things, women may be socialized to have prosocial values (Beutel and
+Marini, 1995). If we turn to hurdle 2, “Can we rule out the possibility that
+Y could cause X?”, we can pretty easily see that we have met this standard
+through basic logic. We know with confidence that changing one’s level
+of empathy could not lead to a change in one’s gender. We hit the most
+serious bump in the road to establishing causality for this relationship
+when we encounter hurdle 4, “Have we controlled for all confounding
+variables Z that might make the association between X and Y spurious?”
+Unfortunately, our answer here is that we do not yet know. In fact, with
+a bivariate analysis, we cannot know whether some other variable Z is
+relevant because, by definition, there are only two variables in such an
+analysis. So, until we see evidence that Z variables have been controlled
+for, our scorecard for this causal claim is [y y y 7].
+5 We define degrees of freedom in the next subsection.
+9.4.2
+9.4 Four Bivariate Hypothesis Tests 159 To
+Example 2: Difference of Means
+In our second example, we examine a situation in which we have a
+continuous dependent variable and a categorical independent variable. In
+this type of bivariate hypothesis test, we are looking to see if the means are
+different across the values of the independent variable. We follow the basic
+logic of hypothesis testing: comparing our real-world data with what we
+would expect to find if there were no relationship between our independent
+and dependent variables. We use the sample means and standard deviations
+to make inferences about the unobserved population.
+To illustrate a difference of means test, we use years of education
+as our continuous dependent variable and race (for present purposes,
+non-Hispanic blacks and non-Hispanic whites only) as our categorical
+independent variable.
+The 2000 to 2014 GSS surveys are our database. To get a better idea
+of the data we are comparing, we can turn to a graph that we introduced in
+Chapter 7 for viewing the distribution of continuous variables. Figure 9.1
+presents box—whisker plots of years of education for non-Hispanic whites
+and non-Hispanic blacks, respectively. On the basis of this figure it appears
+that whites have slightly higher education than blacks.
+To determine whether the differences in the figures are statistically
+significant, we turn to a difference of means test. In this test we compare
+what we have seen in the figures with what we would expect if there were
+osHcyfcioe hgmaohproel lse tt ed
+Non-Hispanic White Non-Hispanic Black
+Figure 9.1 Box-whisker plot of highest year of school completed for non-Hispanic
+whites and non-Hispanic blacks
+9 Bivariate Hypothesis Testing
+no relationship between race and education. If these two variables are not
+related, then education for both blacks and whites was drawn from the
+same underlying distribution. If this were the case, the average educational
+attainment would be the same for both groups.
+To test the hypothesis that these means are drawn from the same
+underlying distribution, we use another test developed by Karl Pearson for
+these purposes. The test statistic for this is known as a t-test because it
+follows the t-distribution. The formula for this particular t-test is
+yj =Y;
+se(Y; — Y2)
+where Y; is the mean of the dependent variable for the first value of the
+independent variable, Y2 is the mean of the dependent variable for the
+second value of the independent variable, and se(Y; — Y2) is the standard
+error of the difference between the two means. We can see from this
+formula that the greater the difference between the mean value of the
+dependent variable across the two values of the independent variable, the
+further the value of ¢ will be from zero.
+In Chapter 8 we introduced the notion of a standard error, which
+is a measure of uncertainty about a statistical estimate. The basic logic
+of a standard error is that the larger it is, the more uncertainty (or less
+confidence) we have in our ability to make precise statements. Similarly,
+the smaller the standard error, the greater our confidence about our ability
+to make precise statements.
+To better understand the contribution of the numerator and denominator
+of the t-calculation for a difference of means, look again at Figure 9.1.
+The further apart the two means are and the less dispersed the distributions
+(as measured by the standard deviations s, and s2), the greater confidence
+we have that Y; and Y> are different from each other.
+Table 9.9 presents the descriptive statistics for educational attainment
+by race. From the values displayed in this table, we can calculate the ttest
+statistic for our hypothesis test. The standard error of the difference
+between two means (Y; and Y>), se(Y; — Y>), is calculated from the
+following formula:
+(n, — LIN + (n2 - 1)s}
+se(Y1 — Y>) = eS
+where m; and m2 are the sample sizes, and & and $ are the sample
+variances. If we label the years of education of whites Y; and the years
+9.4 Four Bivariate Hypothesis Tests
+Number of Standard
+Race observations Mean _ deviation
+White 14,083 ~ 13.82 2.83
+Black 2,788 12.89 2.80
+of education of blacks Y>, then we can calculate the standard error as
+cy oe F 9 ze s evens (Oo Sa
+14083 +2788 — 2
+ie |
+14083 2788
+=U, U6
+Now that we have the standard error, we can calculate the t-statistic:
+pis Y1 = _ 13.—81 22.8 9 _ 0.91 35 o o
+se(Y; — Y2) 0.06 0.06
+Now that we have calculated this t-statistic, we need one more piece
+of information before we can get to our p-value. This is called the degrees
+of freedom (df). Degrees of freedom reflect the basic idea that we will gain
+confidence in an observed pattern as the amount of data on which that
+pattern is based increases. In other words, as our sample size increases, we
+become more confident about our ability to say things about the underlying
+population. If we turn to Appendix B, which is a table of critical values for
+t, we can see that it reflects this logic. This table also follows the same basic
+logic as the x* table. The way to read such a table is that the columns are
+defined by targeted p-values, and, to achieve a particular target p-value, you
+need to obtain a particular value of t. The rows in the t-table indicate the
+number of degrees of freedom. As the number of degrees of freedom goes
+up, the t-statistic we need to obtain a particular p-value goes down. We
+calculate the degrees of freedom for a difference of means t-statistic based
+on the sum of total sample size minus two. Thus our degrees of freedom is
+my +1, —2 = 14083 + 2788 — 2 = 16871.
+From the p-value, we can look across the row for which df = w and see the
+minimum f-value needed to achieve each targeted value of p. In the second
+column of the t-table, we can see that, to have a p-value of 0.10 (meaning
+that there is a 10 percent, or one in ten, chance that we would see this
+relationship randomly in our sample if there were no relationship between
+9.4.3
+9 Bivariate Hypothesis Testing
+X and Y in the underlying population), we must have a t-statistic greater
+than or equal to 1.282. Because 15.50 > 1.282, we can proceed to the next
+column for p = 0.05 and see that 15.50 is also greater than 1.645. In fact,
+if we go all the way to the end of the row for df = 00, we can see that
+our t-statistic is greater than 3.090, which is the t-value needed to achieve
+p = 0.001 (meaning that there is a 0.1 percent, or one in 1000, chance that
+we would see this relationship randomly in our sample if there were no
+relationship between X and Y in the underlying population). This indicates
+that we have very confidently cleared the third hurdle in our assessment of
+whether or not there is a causal relationship between race and educational
+attainment.
+Example 3: Correlation Coefficient
+In our next example of bivariate hypothesis testing we look at a situation
+in which both the independent variable and the dependent variable are
+continuous. We test the hypothesis that there is a positive relationship
+between the unemployment rate and citizen support for government
+assistance to the poor. The theory is that in periods when the economy is
+struggling, as indicated by increasing unemployment rates, citizen support
+for government assistance to the poor will be higher than in periods when
+the economy is functioning better and unemployment rates are declining.
+In Chapter 7 we discussed the variation (or variance) of a single
+variable, and in Chapter 1 we introduced the concept of covariation. In
+the examples that we have looked at so far, we have found there to be
+covariation between being from a union household and party affiliation,
+between gender and empathy, and between race and years of schooling. All
+of these examples used at least one categorical variable. When we have an
+independent variable and a dependent variable that are both continuous,
+we can visually detect covariation pretty easily in graphs. Consider the
+graph in Figure 9.2, which shows a scatter plot of annual unemployment
+rates and citizen support for government assistance to the poor in selected
+years between 1975 and 2014. Scatter plots are useful for getting an
+initial look at the relationship between two continuous variables. Any time
+that you examine a scatter plot, you should figure out what are the axes
+and then what each point in the scatter plot represents. In these plots,
+? The wording for the government assistance question is: “Some people think that the
+government in Washington should do everything possible to improve the standard of living
+of all poor Americans; they are at point 1 on this card. Other people think it is not the
+government’s responsibility, and that each person should take care of himself; they are at
+point 5. Where would you place yourself on this scale, or haven’t you made up your mind
+on this?”
+9.4 Four Bivariate Hypothesis Tests 163
+tPfASPGtohoosueore osprv ripce soertrnnattmn aecgene t
+4.0 6.0 8.0 10.0
+Unemployment Rate
+Figure 9.2 Scatter plot of unemployment rate and percentage of support for government
+assistance to the poor, selected years 1975-2014
+the dependent variable (in this case support for government assistance to
+the poor) should be displayed on the vertical axis, while the independent
+variable (in this case unemployment rates) should be displayed on the
+horizontal axis. Each point in the scatter plot should represent the values
+for the two variables for an individual case. So, in Figure 9.2, we are
+looking at the values of support for government assistance to the poor and
+unemployment rates for every year between 1975 and 2014 in which we
+have data for both variables.
+When we look at this graph, we want to assess whether or not we see
+a pattern. Since our theory implies that the independent variable causes the
+dependent variable, we should move from left to right on the horizontal
+axis (representing increasing values of the independent variable) and see
+whether there is a corresponding increase or decrease in the values of the
+dependent variable. In the case of Figure 9.2, as we move from left to right,
+we generally see a pattern of increasing values on the vertical axis. This
+indicates that, as expected by our hypothesis, when unemployment rates
+increase (more rightward values on the horizontal axis), we also tend to see
+higher percentages in favor of government assistance to the poor (higher
+values on the vertical axis).
+Covariance is a statistical way of summarizing the general pattern of
+association (or the lack thereof) between two continuous variables. The
+9 Bivariate Hypothesis Testing
+formula for covariance between two variables X and Y is
+y? (X; — X)(%; — Y)
+cOoVxy = a
+To better understand the intuition behind the covariance formula, it is
+helpful to think of individual cases in terms of their values relative to
+the mean of X (X) and the mean of Y (Y). If, an individual case has a
+value for the independent variable that is greater than the mean of X
+(X; — X > 0) and its value for the dependent variable is greater than the
+mean of Y (Y; — Y > 0), that case’s contribution to the numerator in the
+covariance equation will be positive. If an individual case has a value for
+the independent variable that is less than the mean of X (X; — X < 0)
+and a value of the dependent variable that is less than the mean of Y
+(Y; — Y < 0), that case’s contribution to the numerator in the covariance
+equation will also be positive, because multiplying two negative numbers
+yields a positive product. If a case has a combination of one value greater
+than the mean and one value less than the mean, its contribution to the
+numerator in the covariance equation will be negative, because multiplying
+a positive number by a negative number yields a negative product.
+Figure 9.3 illustrates this; we see the same plot of unemployment
+versus support for government assistance to the poor, but with the addition
+of lines showing the mean value of each variable. In each of these meandelimited
+quadrants, we can see the contribution of the cases to the
+numerator. If a plot contains cases in mostly the upper-right and lower-left
+quadrants, the covariance will tend to be positive. On the other hand, if
+a plot contains cases in mostly the lower-right and upper-left quadrants,
+the covariance will tend to be negative. If a plot contains a balance of
+cases in all four quadrants, the covariance calculation will be close to zero
+because the positive and negative values will cancel out each other. When
+the covariance between two variables is positive, we describe this situation
+as a positive relationship between the variables, and when the covariation
+between two variables is negative, we describe this situation as a negative
+relationship.
+Table 9.10 presents the calculations for each year in the covariance
+formula for the data that we presented in Figure 9.3. For each year, we
+have started out by calculating the difference between each X and X, and
+the difference between each Y and Y. If we begin with the year 1975, we
+can see that the value for unemployment (Xj97s5) was 8.2 and the value for
+government assistance (Yj975) was 30.0. The value for unemployment is
+greater than the mean and the value for government assistance is greater
+than the mean, X1975 — X = 8.2 — 6.29 = 1.91 and Yj975 — Y = 30.0 —
+17.5 = 12.5. In Figure 9.3, the dot for 1975 is in the upper-right quadrant.
+9.4 Four Bivariate Hypothesis Tests 165
+ttAPGfSPoohsoueo resoprv irpces oertrnnattmn aecgene t
+6.0
+Unemployment Rate
+Figure 9.3 Scatter plot of unemployment rate and percentage support for government
+assistance to the poor with mean-delimited quadrants, selected years 1975-2014
+When we multiply these two mean deviations together, we get (X1975 —
+X)(Y1975 = Y) — eR HE
+We repeat this same calculation for every case (year). Each negative
+calculation contributes evidence that the overall relationship between X
+and Y is negative, whereas each positive calculation contributes evidence
+that the overall relationship between X and Y is positive. The sum across
+all 21 years of data in Table 9.10 is 41.69, indicating that the positive values
+have outweighed the negative values. When we divide this by 20, we have
+the sample covariance, which equals 2.085. This tells us that we have a
+positive relationship, but it does not tell us how confident we can be that
+this relationship is different from what we would see if our independent
+and dependent variables were not related in our underlying population of
+interest. To see this, we turn to a third test developed by Karl Pearson,
+Pearson’s correlation coefficient. This is also known as Pearson’s r, the
+formula for which is
+COVXYy
+./varx vary
+Wf =}
+Year
+1975
+1983
+1984
+1986
+1987
+1988
+1989
+1990
+1993
+1998
+1994
+1996
+1998
+2000
+2002
+2004
+2006
+2008
+2010
+2012
+2014
+9 Bivariate Hypothesis Testing
+Unemployment Government i E
+(Xj) Assistance (Y;) X;—-X Y,;—Y (X%; —X)(¥1 —- Y)
+8.2 30.0 1.91 12.5 23.87
+8.3 17.5 2.01 0.0 0.0
+73 18.0 1.01 0.5 0.50
+6.6 18.7 0.31 12 0.37
+5.7 22.4 ~0.59 4.9 —2.89
+5.3 17.6 —0.99 0.1 —0.10
+5.4 17.0 +0.89 —-0.5 0.44
+6.3 19.2 0.01 i Be 0.02
+Whe 17.4 Al soaeeear 6 ~0,40
+6.5 127 0.21 —4.8 1101
+5.5 13.0 20:79 --=4.6 3.56
+5.4 13.4 0,89 - 41 3.65
+4.4 13.0 ~1,69 —4:5 8.50
+3.9 14.4 2,39 34 7.41
+6.0 17:3 0.29. °=0.2 0.06
+5.4 ATA —0.89 -—04 0.36
+4.4 18.8 —1.89 ye —2.46
+12 20.0 1.01 2.5 2.52
+9.3 16.9 3.08. 0.6 —1.81
+7.9 16.4 £61 2-44 =1776
+5.6 16.7 —0.69 -—08 0.55
+X = 6.29 ¥2175 . % - X) (¥} - Y)
+= 41.69
+sea
+Unemployment
+Unemployment 2.014
+Assistance 2.085 14.271
+Table 9.11 is a covariance table. In a covariance table, the cells across
+the main diagonal (from upper left to lower right) are cells for which
+the column and the row reference the same variable. In this case the cell
+entry is the variance for the referenced variable. Each of the cells off
+of the main diagonal displays the covariance for a pair of variables. In
+covariance tables, the cells above the main diagonal are often left blank,
+because the values in these cells are a mirror image of the values in the
+corresponding cells below the main diagonal. For instance, in Table 9.11
+the covariance between assistance and unemployment is the same as the
+9.4 Four Bivariate Hypothesis Tests
+covariance between unemployment and assistance, so the upper-right cell
+in this table is left blank.
+Using the entries in Table 9.11, we can calculate the correlation
+coefficient:
+COVXY
+Jwatx vary
+2.085
+V/2.014 x 14.271
+2.085
+J28.742
+_ 2.085
+Coe
+= 0.389.
+There are a couple of points worth noting about the correlation
+coefficient. If all of the points in the plot line up perfectly on a straight,
+positively sloping line, the correlation coefficient will equal +1.0. If all of
+the points in the plot line up perfectly on a straight, negatively sloping
+line, the correlation coefficient will equal —1.0. Otherwise, the values will
+lie between +1.0 and —1.0. This standardization of correlation coefficient
+values is a particularly useful improvement over the covariance calculation.
+Additionally, we can calculate a t-statistic for a correlation coefficient as
+Pe
+i sees
+with m — 2 degrees of freedom, where 7 is the number of cases. In this case,
+our degrees of freedom equal 21 —-2 = 19.
+For the current example,
+iE
+vi-7
+PURE ep
+~ V(10 .=3 89)
+_ 0.389 x 4.359
+a
+With the degrees of freedom equal to 21 (n = 21) minus two, or 19, we
+can now turn to the t-table in Appendix B. Looking down the column
+labeled “df” for 19, we see that there is no row corresponding to 19 df.
+In such cases we can use an online tool that calculates exact values of
+9.4.4
+9 Bivariate Hypothesis Testing
+t for us. Visit www.danielsoper.com/statcalc/calculator.aspx?id=10. Scroll
+down to “t-Distribution,” and click on “Student t-Value Calculator.” Enter
+the degrees of freedom (19 in our case) and the probability level (0.05
+in our case), then click “Calculate!”. The “t-value (right tail)” gives us
+the information we need — the t-value of 1.729.!° This tells us that the
+probability of seeing this relationship due to random chance is less than
+0.05, or five in 100. When we estimate our correlation coefficient with a
+computer program, we get a more precise p-value of 0.041.'! Thus we can
+be quite confident that there is covariation between the unemployment rate
+and support for government assistance to the poor and that our theory has
+successfully cleared our third causal hurdle. !”
+Example 4: Analysis of Variance
+In our final example of bivariate hypothesis testing, we examine a situation
+in which the dependent variable is continuous and the independent variable
+is categorical. Unlike the difference of means test discussed in Section 9.4.2,
+however, the independent variable now has three categories instead of
+two. In order to determine if the means on the dependent variable differ
+across the three categories of the independent variable, we use a test of
+significance referred to as analysis of variance, or ANOVA for short. You
+can think of the two-sample difference of means test as a special case
+of ANOVA, which analyzes three or more groups simultaneously.!? As
+we did in the two-group case, we use the sample means and standard
+deviations to make inferences about the unobserved population. If there is
+no relationship between the independent and dependent variables in our
+sample, we conclude that the group means were drawn from the same
+underlying distribution — in other words, that they are all equal.
+A one-tailed test is appropriate in this instance because our theory predicts that support
+will be higher when unemployment increases. We discuss both one- and two-tailed tests
+in detail in Chapter 10.
+Most computer programs report the p-value from a two-tailed t-test, which in this
+example is p = 0.0815
+The first causal hurdle is pretty well cleared if we refer back to the discussion of the
+theory of how the state of the economy might affect support for government assistance
+to the poor in earlier chapters. The second causal hurdle also can be pretty well cleared
+logically. It is difficult to imagine that views toward government assistance Y cause the
+unemployment rate X.
+We limit our discussion of ANOVA to models with a single independent variable, referred
+to as one-way analysis of variance.
+9.4 Four Bivariate Hypothesis Tests 169
+In discussing ANOVA we will extend the race and education example
+from Section 9.4.2 to include Latinos in addition to African Americans and
+whites. To test whether or not the educational attainments of these three
+groups differ, we pose the following null and alternative hypotheses:
+Hoes;
+Ay: wi A M2 FA M3,
+where (41, 42, and j23 refer to the population means of whites, African
+Americans, and Latinos, respectively. In words, the null hypothesis states
+that, in the population from which the sample data were drawn, the means
+on education do not differ by racial group; the alternative hypothesis states
+that at least one of these group means differs from at least one of the other
+group means. As we did in the difference of means test in Section 9.4.2, we
+will use sample means to make inferences about the unknown population
+means.
+Using the same GSS 2000 to 2014 survey years as we did in Section
+9.4.2, we have a total of 19,249 respondents with no missing data on either
+the independent or dependent variables — 14,083 whites, 2788 African
+Americans, and 2378 Latinos. The mean educational attainment for all
+respondents, regardless of race or ethnicity, is 13.42; the mean for whites
+is 13.82, the mean for blacks is 12.89, and the mean for Latinos is 11.71.
+The question we address is whether the sample data reflect a difference in
+the population from which the sample was drawn.
+In order to answer this question, ANOVA first partitions the variation
+in the dependent variable into a component due to a respondent’s
+membership in one or another of the race/ethnic groups and a component
+not due to group membership. The latter quantity is referred to as error
+because it is variation that is unexplained by the independent variable. In
+order to accomplish this partitioning, ANOVA calculates three measures of
+variation. The first is the total variation of the scores, or SSqo4,/:
+do
+SS) Sey
+j=1 i=l
+where ; is the sample size, J is the number of groups, Yj is the score of
+the ith case (i = 1,...,N) in the jth group (j = 1,...,J) and Y = the grand
+mean.
+Next, ANOVA decomposes the total sum of squares into two parts:
+the sum of squares between groups, or SSgetween, and the sum of squares
+within groups, or SSwithine SSBetween is a measure of the variability in the
+9 Bivariate Hypothesis Testing
+dependent variable that is explained by the independent variable; SS wizpin is
+a measure of variability that is not explained by the independent variable:
+M
+SSBetween = 1 yee’ a Wa
+j=1
+J gs
+SSwishin = > _ Vy - Y;.
+j=1 i=1
+and, thus,
+SS Total at SSBetween = SS within:
+Race and Education
+Let’s look at an example of ANOVA using our three-category race/ethnicity
+independent variable and the educational attainment dependent variable.
+Table 9.12 displays the results of the ANOVA.
+The mean squares in the table are estimates of variance, one
+(MSpetween) due to the independent variable and the other (MSwipj,)
+due to error. Mean squares are calculated by dividing the corresponding
+sum of squares by their degrees of freedom. Thus,
+MS Between = SS Benes! OC) Benveen = 10 035.66/2 = 5017.83
+and
+MS ik SS ua AP 19 FALCONS Sg 79:
+The F-statistic reported in the table is the ratio of the two mean squares
+and is distributed on v; and v2 degrees of freedom:
+F)_1,N—7 = MSgetween/MSwithin = 5017.83/8.79 = 570.96.
+The last column in Table 9.12 indicates that the F-ratio is significant at the
+0.001 p-value level.
+Sum of squares df Mean squares F Sig.
+Between groups 10,035.66 2 5017.83 570.96 0.001
+Within groups 169,141.64 19,246 8.79
+Total 179,177.30 19,248
+Note: Total N = 19,248: 14,083 non-Hispanic whites; 2788 non-Hispanic blacks; and
+2378 Hispanics.
+9.5 Multiple Comparisons
+Given these results, what do we conclude about the effect of raceethnicity
+on educational attainment? Recall that our null hypothesis is that
+the individual group means are all equal. With the p-value < 0.001 we
+can clearly reject the null in favor of the alternative hypothesis that at least
+one of the group means differs from at least one of the other group means.
+The question now is, which mean (or means) is (are) significantly different
+from which other mean (or means)? The ANOVA results presented so far
+do not allow us to answer this question. Instead, we must conduct another,
+related test referred to as a multiple comparison procedure, a topic that we
+address next.
+MULTIPLE COMPARISONS
+The F-statistic in Table 9.12 allows us to conclude that not all of the
+population means are equal to each other. It does not, however, give
+us the information we need to determine which particular means differ
+significantly from which others. You might wonder (reasonably) why a
+series of pairwise t-tests like those we performed in Section 9.4.2, with
+every mean compared to every other mean, is not conducted. The answer
+is that such a procedure does not guarantee that the individual tests are
+independent of one another, with the result that one or more of the
+pairwise comparisons might exceed our alpha level. A common approach to
+resolving this problem is to conduct one of the several multiple comparison
+procedures that are available in most statistical software packages.
+Table 9.13 presents the results of one commonly used multiple comparison
+procedure, the Scheffe test. The first row of the table compares means
+on education for non-Hispanic whites with the means for non-Hispanic
+blacks and Hispanics; the second row compares blacks with whites and
+Hispanics; and the third row compares Hispanics with whites and blacks.
+95% Conf. int.
+Race/ethnicity Race/ethnicity Meandiff. Std.er. Sig. Lobound Hi bound
+Non-Hisp. wh. Non-Hisp. bl. 0.934* 0.061 0.001 0.78 1.08
+Hispanic ZA14** 0:066 0,001 1.95 2.28
+Non-Hisp. bl. Non-Hisp. wh. —0.934* 0.061 0.001 —1.08 —0.78
+Hispanic 1:180"* £0:083- 0-001 0.98 1.38
+Hispanic Non-Hisp. wh. —2.114* 0.066 0.001 —2.28 —1.95
+Non-Hisp. bl. —1.180* 0.083 0.001 —1.38 —0.98
+Note: *Indicates p < 0.05.
+9 Bivariate Hypothesis Testing
+The column labeled “Mean diff.” displays the absolute magnitude of the
+difference in means between the groups being compared. Thus, the mean
+for whites (13.82) minus the mean for blacks (12.89) = 0.93. Also displayed
+for each comparison is the standard error of the difference in means, the
+significance levels of the difference, and 95 percent confidence intervals for
+the estimates. The most important finding in Table 9.13 is that the mean on
+education for every race/ethnic group is significantly different from every
+other mean. Thus, we can conclude with a high degree of confidence that
+in the population from which the GSS samples were drawn, the mean
+educational attainment for whites is higher than the mean for blacks and is
+higher than the mean for Hispanics, and that the mean for blacks is higher
+than the mean for Hispanics. Together with the ANOVA results reported
+in Table 9.12, the multiple comparison test provides strong evidence of
+continuing racial and ethnic differences in educational attainment between
+2000 and 2014.
+We have introduced four methods to conduct bivariate hypothesis tests —
+tabular analysis, difference of means tests, correlation coefficients, and
+analysis of variance. Which test is most appropriate in any given situation
+depends on the measurement metric of your independent and dependent
+variables. Table 9.1 should serve as a helpful reference for you on this front.
+We have yet to introduce the final method for conducting bivariate
+hypothesis tests covered in this book, namely bivariate regression analysis.
+That is the topic of our next chapter, and it serves as the initial building
+block for multiple regression (which we will cover in Chapter 11).
+CONCEPTS INTRODUCED IN THIS CHAPTER
+* analysis of variance — a method of hypothesis testing that is appropriate
+for a categorical independent variable with three or more categories and
+a continuous dependent variable
+¢ chi-squared (x7) test for tabular association — a statistical test for a
+relationship between two categorical variables
+* correlation coefficient - a measure of linear association between two
+continuous variables
+* covariance — an unstandardized statistical measure summarizing the general
+pattern of association (or the lack thereof) between two continuous
+variables
+9.6 Wrapping Up
+* critical value - a predetermined standard for a statistical test such
+that if the calculated value is greater than the critical value, then we
+conclude that there is a relationship between the two variables; and if
+the calculated value is less than the critical value, we cannot make such a
+conclusion
+¢ degrees of freedom — the number of pieces of information we have beyond
+the minimum that we would need to make a particular inference
+e difference of means test - a method of bivariate hypothesis testing that
+is appropriate for a categorical independent variable with two categories
+and a continuous dependent variable
+¢ multiple comparisons — a statistical procedure used if the null hypothesis
+of equality of population means in an ANOVA model is rejected; multiple
+comparisons allow us to determine which mean(s) is(are) significantly
+different from which other mean(s)
+¢ Pearson’s r — the most commonly employed correlation coefficient
+p-value — the probability that we would see the relationship that we are
+finding because of random chance
+statistically significant relationship — a conclusion, based on the observed
+data, that the relationship between two variables is not due to random
+chance, and therefore exists in the broader population
+tabular analysis — a type of bivariate analysis that is appropriate for two
+categorical variables
+EXERCISES
+What form of bivariate hypothesis test would be appropriate for the following
+research questions:
+(a) You want to test the theory that being female causes lower salaries.
+(b) You want to test the theory that a state’s percentage of college graduates is
+positively related to its turnout percentage.
+(c) You want to test the theory that individuals with higher incomes are more
+likely than those with lower incomes to vote in national elections.
+2. Explain why each of the following statements is either true or false:
+(a) The computer program gave me a p-value of 0.000, so I know that my
+theory has been verified.
+(b) The computer program gave me a p-value of 0.02, so I know that I have
+found a very strong relationship.
+9 Bivariate Hypothesis Testing
+MORAL VALUES - THE TRANSATLANTIC GULF
+How often do you go to church?
+All Labour Tory LibDem Bush _ Kerry
+voters voters voters voters voters voters
+More than weekly 2% 2% 3% 1% 63% 35%
+Weekly 10% 10% 138% 7% 58% 41%
+Monthly 5% 8% ~ 4% «=6 % ~=—5 0% ~——5 0%
+Afewtimes ayear 36% 36% 38% 40% 44% 55%
+Never ‘4T% 46% 43% 44% 34% 64%
+Which of the following is closest to your view of
+what the law should say about abortion?
+Always legal: absolute right to choose 38% 45% 34% 46% 24% 74%
+Mostly legal: some
+restrictions 36% 35% 40% 32% 37% 62%
+Mostly illegal: only in exceptional
+circumstances 19% 14% 18% 17% 72% 27%
+Always illegal 4% 4% 3% 3% 77% 22%
+Which of the following is closest to your view of
+what the law should be towards same-sex couples?
+Legal rightto marry 28% 33% Teo Mea.ale.. 22% 77%
+Legally civil union
+but not marriage 37% 37% 39% 47% 51% 48%
+No legal recognition of
+same sex couples 29% 23% 39% 20% 69% 30%
+Figure 9.4 What is wrong with this table? (Table taken from “On God and sex
+there is a moral divide between Britain and US.” The Times, London, November
+10, 2004. See www.thetimes.co.uk/article/on-god-and-sex-there-is-a-moral-dividebetween-
+britain-and-us-hsj2bpnvyj0. Sources: for British figures, Populus poll for The
+Times (November 5-7); for American figures, exit polls conducted by National Election
+Poll (November 2).)
+9.6 Wrapping Up
+(c) The computer program gave me a p-value of 0.07, so I know that this
+relationship is due to random chance.
+(d) The computer program gave me a p-value of 0.50, so I know that there is
+only a 50 percent chance of this relationship being systematic.
+. Take a look at Figure 9.4. What is the dependent variable? What are the
+independent variables? What does this table tell us about the “transatlantic
+gulf” ?
+4. What makes the table in Figure 9.4 so confusing?
+5. Conduct a tabular analysis from the information presented in the following
+hypothetical discussion of polling results: “We did a survey of 800 respondents
+and asked them about their views on gun control. Among these respondents,
+45 percent favored tighter restrictions on the sale of guns and 55 percent
+opposed tighter restrictions. When we split the respondents in half at the
+median age of 40, we found some stark differences: Among the younger half of
+the sample respondents, we found that 72.2 percent opposed tighter restrictions
+and among the older sample respondents, we found that 68.2 percent favored
+restrictions.”
+6. For the example in Exercise 5, test the theory that age is related to views on
+gun control.
+7. A lot of people in the United States think that the Watergate scandal in
+1972 caused a sea change in terms of U.S. citizens’ views toward incumbent
+politicians. Use the data in Table 9.14 to produce a difference of means test of
+the null hypothesis that average re-election rates were the same before and after
+the Watergate scandal. Because of the timing of the elections and the scandal,
+1972 should be coded as a pre-scandal case. Do this test once each for the
+House and the Senate. Show all of your work.
+8. Using the “GSS2018” dataset (which is available on the textbook’s website
+at www.cambridge.org/fsr), produce a table that shows the cross-tabulation
+of the variables “Gunlaw” (Y) and “Xnorcsiz” (X). Read the descriptions
+of these two variables in the GSS2018 codebook (which is also available on
+the textbook’s website) and write about what this table tells you about the
+relationship between size of place of residence and views on gun control in
+2018. Dichotomize “Xnorcsiz” into urban (codes 1 through 6) and nonurban
+(codes 7 through 10) categories before doing your analysis.
+9. Using the “GSS2018” dataset, test the hypothesis that values of “Educ” (Y)
+are different for African Americans (code 2 on “Racecen1”) and Latinos (code
+16 on “Racecen1”) (X) in 2018. Read the descriptions of these two variables
+in the codebook and write about what this analysis tells you about the gap in
+educational attainment between the two largest minority groups in the U.S.
+9 Bivariate Hypothesis Testing
+. Using the “GSS2018” dataset, produce a scatter plot of the values for “Educ”
+(Y) and “Income16” (X). Calculate a correlation coefficient and p-value for
+the hypothesis that these two variables are related to each other. Read the
+descriptions of these two variables and write about what the scatter plot and
+table tell you about the relationship between education and income in 2018.
+Two-Variable Regression Models
+Regression models are the workhorses of data analysts in a wide range of
+fields in the social sciences. We begin this chapter with a discussion of fitting
+a line to a scatter plot of data, and then we discuss the additional inferences
+that can be made when we move from a correlation coefficient to a twovariable
+regression model. We include discussions of measures of goodnessof-
+fit and on the nature of hypothesis testing and statistical significance in
+regression models. Throughout this chapter, we present important concepts
+in text, mathematical formulae, and graphical illustrations. This chapter
+concludes with a discussion of the assumptions of the regression model and
+minimal mathematical requirements for estimation.
+TWO-VARIABLE REGRESSION
+In Chapter 9 we introduced four different bivariate hypothesis tests. In
+this chapter we add a fifth: two-variable regression. This is an important
+first step toward the multiple regression model -— which is the topic of
+Chapter 11 - in which we are able to “control for” another variable
+(Z) as we measure the relationship between our independent variable of
+interest (X) and our dependent variable (Y). It is crucial to develop an indepth
+understanding of two-variable regression before moving to multiple
+regression. In the sections that follow, we begin with an overview of the
+two-variable regression model, in which a line is fit to a scatter plot of
+data. We then discuss the uncertainty associated with the line and how
+we use various measures of this uncertainty to make inferences about
+the underlying population. This chapter concludes with a discussion of
+the assumptions of the regression model and the minimal mathematical
+requirements for model estimation.
+EDEN ae oi Ba 10.2
+10 Two-Variable Regression Models
+FITTING A LINE: POPULATION <= SAMPLE
+The basic idea of two-variable regression is that we are fitting the “best”
+line through a scatter plot of data. This line, which is defined by its slope
+and y-intercept, serves as a statistical model of reality. In this sense, twovariable
+regression is very different from three of the four hypothesis-testing
+techniques that we introduced in Chapter 9; although those techniques
+allow hypothesis testing, only ANOVA produces arstatistical model.
+You may remember from a geometry course the formula for a line
+expressed as
+Y=a+bx,
+where a is the y-intercept and b is the slope — often explained as the
+“rise-over-run” component of the line formula. For a one-unit increase
+(run) in X, b is the corresponding amount of rise in Y (or fall in Y, if b
+is negative). Together, these two elements (a and b) are described as the
+line’s parameters.! You may remember exercises from junior high or highschool
+math classes in which you were given the values of a and b and then
+asked to draw the resulting line on graph paper. Once we know these two
+parameters for a line, we can draw that line across any range of X values.
+In a two-variable regression model, we represent the y-intercept
+parameter by the Greek letter alpha (~) and the slope parameter by the
+Greek letter beta (B).> As foreshadowed by all of our other discussions of
+variables, Y is the dependent variable and X is the independent variable.
+Our theory about the underlying population in which we are interested is
+expressed in the population regression model:
+Yj; =a + BX; + 4}.
+Note that in this model there is one additional component, u;, which does
+not correspond with what we are used to seeing in line formulae from
+geometry classes. This term is the stochastic (or “random”) component
+of our dependent variable. We have this term because we do not expect
+all of our data points to line up perfectly on a straight line. This
+corresponds directly with our discussion in earlier chapters about the
+probabilistic (as opposed to deterministic) nature of causal theories about
+' The term “parameter” is a synonym for “boundary” with a more mathematical connotation.
+In the description of a line, the parameters (a and b in this case) are fixed whereas the
+variables (X and Y in this case) vary.
+If this is not familiar to you, or if you merely want to refresh your memory, you may want
+to complete Exercise 1 at the end of this chapter before you continue reading.
+Different textbooks on regression use slightly different notation for these parameters, so
+it is important not to assume that all textbooks use the same notation when comparing
+across them.
+i)
+w
+10.2 Fitting a Line: Population = Sample 179
+social phenomena. We are, after all, trying to explain processes that involve
+human behavior. Because human beings are complex, there is bound to be
+a fair amount of random noise in our measures of their behavior. Thus we
+think about the values of our dependent variable Y; as having a systematic
+component, a + 6X;, and a stochastic component, uj.
+As we have discussed, we rarely work with population data. Instead,
+we use sample data to make inferences about the underlying population
+of interest. In two-variable regression, we use information from the
+sample regression model to make inferences about the unseen population
+regression model. To distinguish between these two, we place hats (*) over
+terms in the sample regression model that are estimates of terms from
+the unseen population regression model. Because they have hats, we can
+describe & and 8 as being parameter estimates. These terms are our best
+guesses of the unseen population parameters @ and p:
+sample regression model Y; = & + BX; + tj.
+Note that, in the sample regression model, a, 8, and wu; get hats,
+but Y; and X; do not. This is because Y; and X; are values for cases
+in the population that ended up in the sample. As such, Y; and X; are
+values that are measured rather than estimated. We use them to estimate
+a, B, and the u; values. The values that define the line are the estimated
+systematic components of Y. For each X; value, we use @ and B to calculate
+the predicted value of Y;, which we call Y;, where
+Y; =a+t+ BX;
+This can also be written in terms of expectations,
+E(Y|Xi) = Yj = & + BX;,
+which means that the expected value of Y given X; (or Y;) is equal to our
+formula for the two-variable regression line. So we can now talk about
+each Y; as having an estimated systematic component, Y;, and an estimated
+stochastic component, #;. We can thus write our model as
+el Y; + tj,
+and we can rewrite this in terms of #; to get a better understanding of the
+estimated stochastic component:
+= Y;= Yj.
+From this formula, we can see that the estimated stochastic component
+(@;) is equal to the difference between the actual value of the dependent
+variable (Y;) and the predicted value of the dependent variable from our
+two-variable regression model. Another name for the estimated stochastic
+10 Two-Variable Regression Models
+tPAftSGPohoosueor eosprv ripce soertrnnattmn aecgene t
+4.0 6.0 8.0 10.0
+Unemployment Rate
+Figure 10.1 Scatter plot of unemployment rate and support for government assistance
+to the poor, selected years 1975-2014
+component is the residual. “Residual” is another word for “leftover,” and
+this is appropriate, because #; is the leftover part of Y; after we have drawn
+the line defined by Y; = & + BX;. Another way to refer to 4, which follows
+from the formula @; = Y; — Yj, is to call it the sample error term. Because
+4; is an estimate of u;, a corresponding way of referring to 4; is to call it the
+population error term.
+a WHICH LINE FITS BEST? ESTIMATING THE REGRESSION LINE
+Consider the scatter plot of data in Figure 10.1 (which reproduces our
+earlier Figure 9.2). Our task is to draw a straight line that describes
+the relationship between our independent variable X and our dependent
+variable Y.4 How do we draw our line? We clearly want to draw a line that
+comes as close as possible to the cases in our scatter plot of data. Because
+the data have a general pattern from lower left to upper right, we know
+that our slope will be positive.
+4 By “straight line,” we mean a line with a single slope that does not change as we move
+from left to right in our figure.
+10.3 Which Line Fits Best? 181
+tAPftSGPoohsoueor esoprv irpces oertrnnattmn aecgene t
+4.0 6.0 8.0 10.0
+Unemployment Rate
+Figure 10.2 Freehand regression line
+In Figure 10.2, we have drawn a freehand regression line with a
+positive slope through the scatter plot of unemployment rate and support
+for government assistance to the poor. So, how do we decide if the line
+fits the data that we see in our scatter plot of X; and Y; values? Because
+we are interested in explaining our dependent variable, we want our
+residual values, “;, which are vertical distances between each Y; and the
+corresponding Y;, to be as small as possible. But, because these vertical
+distances come in both positive and negative values, we cannot just add
+them up and have a good summary of the “fit” between the line and our
+data.°
+So we need a method of assessing the fit of the line in which the positive
+and negative residuals do not cancel each other out. One possibility is to
+add together the absolute value of the residuals:
+n
+Senay
+ell
+Another possibility is to add together the squared value of each of the
+residuals:
+5 Initially, we might think that we would want to minimize the sum of our residuals. But the
+line that minimizes the sum of the residuals is actually a flat line parallel to the x-axis. Such
+a line does not help us to explain the relationship between X and Y.
+10 Two-Variable Regression Models
+n
+a2 Da.
+i=1
+Although the absolute-value calculation is just as valid as the squaredresidual
+calculation, statisticians have tended to prefer the latter (both
+methods identify the same line as being “best”). Thus we draw a line that
+minimizes the sum of the squared residuals )~y_, a This technique for
+estimating the parameters of a regression model is known as ordinary leastsquares
+(OLS) regression. For a two-variable OLS regression, the formulae
+for the parameter estimates of the line that meet this criterion are®
+yi (K — X)(¥; — Y)
+ee ae
+a= Y—- Bx.
+p=
+If we examine the formula for A, we can see that the numerator is the
+same as the numerator for calculating the covariance between X and Y.
+Thus the logic of how each case contributes to this formula is the same.
+The denominator in the formula for B is the sum of squared deviations of
+the X; values from the mean value of X (X). Thus, for a given covariance
+between X and Y, the more (less) spread out X is, the less (more) steep the
+estimated slope of the regression line.
+One of the mathematical properties of OLS regression is that the line
+produced by the parameter estimates goes through the sample mean values
+of X and Y. This makes the estimation of @ fairly simple. If we start out at
+the point defined by the mean value of X and the mean value of Y and then
+use the estimated slope (f) to draw a line, the value of X where Y equals
+zero is @. Figure 10.3 shows the OLS regression line through the scatter
+plot of data. We can see from this figure that the OLS regression line passes
+through the point where the line depicting the mean value of X meets the
+line depicting the mean value of Y.
+Using the data presented in Table 9.10 in the preceding formulae, we
+have calculated @ = 10.99 and 8 = 1.04, making our sample regression
+line formula Y = 10.99 + 1.04X. If we think about what this tells us,
+we first need to remember that X is the unemployment rate and Y is
+the percentage of respondents who support government assistance to the
+poor. So, if our measure of unemployment equals zero, we would expect
+percentage support for government assistance to the poor to be 10.99
+percent. If unemployment is not equal to zero, we multiply the value of
+6 The formulae for OLS parameter estimates come from setting the sum of squared residuals
+equal to zero and using differential calculus to solve for the values of 8 and &.
+10.3 Which Line Fits Best? 183
+30
+25
+20
+Fe an ant pn a en tte
+*
+*
+tPGAftSPhoooosuer eovspr rtipc soetrnattn acgee
+15
+10
+4 5 6 7 8 )
+Unemployment Rate
+Figure 10.3 OLS regression line through scatter plot with mean-delimited quadrants
+unemployment by 1.04 and add the result to 10.99 to obtain our best
+guess of the value of support for government assistance. Moving to the
+right or the left along our sample regression line in Figure 10.3 means
+that we are increasing or decreasing the value of unemployment. For each
+right-left movement, we see a corresponding rise or decline in the value of
+the expected level of support. If we go back to the logic of rise-over-run,
+our estimated slope parameter answers the question of how much change
+in Y we expect to see from a one-unit increase in X. In other words, a oneunit
+increase in our independent variable, unemployment, is expected to
+lead to a 1.04 increase in our dependent variable, support for government
+assistance.’
+We can tell from Figure 10.3 that there are points that lie above and
+below our regression line. We therefore know that our model does not
+perfectly fit the real world. In the next section, we discuss a series of
+inferences that we can make about the uncertainty associated with our
+sample regression model.
+7 Be sure not to invert the independent and dependent variables in describing results. It is not
+correct to interpret these results to say “for every 1.04-point change in the unemployment
+rate, we should expect to see, on average, an extra 1 percent in the percentage of support
+for government assistance to the poor.” Be sure that you can see the difference in those
+descriptions.
+10 Two-Variable Regression Models
+Number of Obs = 21
+Source F (1, 19) = 3.38
+Model 43.143 1 43.143 Prob > F = .082
+Residual 242.277 19 12.751
+R-squared = .151
+Adj R-squared = .106
+Root MSE = 3.571
+[95% Conf.
+Interval]
+-0.143 2.212
+3.416 18.574
+Support
+_cons
+unemployment |1, 035
+Figure 10.4 Results for two-variable regression model between support for government
+assistance and unemployment rate; support = a + 6 x unemployment
+MEASURING OUR UNCERTAINTY ABOUT THE OLS
+REGRESSION LINE
+As we have seen in Chapters 8 and 9, inferences about the underlying
+population of interest from sample data are made with varying degrees of
+uncertainty. In Chapter 9 we discussed the role of p-values in expressing this
+uncertainty. With an OLS regression model, we have several different ways
+in which to measure our uncertainty. We discuss these measures in terms of
+the overall fit between X and Y first and then discuss the uncertainty about
+individual parameters. Our uncertainty about individual parameters is used
+in the testing of our hypotheses. Throughout this discussion, we refer to our
+example of fitting a regression line to our data on support for government
+assistance to the poor in order to test our theory that when the economy
+is struggling (as measured by rates of unemployment), citizen support for
+government assistance to the poor will be higher than in periods when
+the economy is functioning more efficiently and unemployment rates are
+lower. Numerical results for this model are displayed in Figure 10.4. These
+numerical results can be partitioned into three separate areas. The table in
+the upper-left corner of Figure 10.4 gives us measures of the variation in
+our model. The set of statistics listed in the upper-right corner of Figure
+10.4 gives us a set of summary statistics about the entire model. Across the
+bottom of Figure 10.4 we get a table of statistics on the model’s parameter
+estimates. The name of the dependent variable, “Support,” is displayed
+at the top of this table. Underneath we see the name of our independent
+variable, “Unemployment,” and “_cons,” which is short for “constant”
+(another name for the y-intercept term), which we also know as &@. Moving
+to the right in the table at the bottom of Figure 10.4, we see that the next
+column heading here is “Coef.,” which is short for “coefficient,” which is
+another name for parameter estimate. In this column we see the values of B
+10.4.1
+10.4.2
+10.4 Uncertainty and the Regression Line 185
+and @, which are 1.04 and 10.99 when we round these results to the second
+decimal place.®
+Goodness-of-Fit: Root Mean-Squared Error
+Measures of the overall fit between a regression model and the dependent
+variable are called goodness-of-fit measures. One of the most intuitive of
+these measures (despite its name) is root mean-squared error (root MSE).
+This statistic is sometimes referred to as the standard error of the regression
+model. It provides a measure of the average accuracy of the model in the
+metric of the dependent variable. This statistic (“Root MSE” in Figure
+10.4) is calculated as
+root MSE =
+The squaring and then taking the square root of the quantities in this
+formula are done to adjust for the fact that some of our residuals will be
+positive (points for which Y; is above the regression line) and some will be
+negative (points for which Y; is below the regression line). Once we realize
+this, we can see that this statistic is basically the average distance between
+the data points and the regression line.
+From the numeric results depicted in Figure 10.4, we can see that the
+root MSE for our two-variable model of support for government assistance
+to the poor is 3.57. This value is found on the sixth line of the column of
+results on the right-hand side of Figure 10.4. It indicates that, on average,
+our model is off by 3.57 points in predicting the percentage of respondents
+who support assistance. It is worth emphasizing that the root MSE is
+always expressed in terms of the metric in which the dependent variable
+is measured. The only reason why this particular value corresponds to a
+percentage is because the metric of the dependent variable is a percentage.
+Goodness-of-Fit: R-Squared Statistic
+Another popular indicator of the model’s goodness-of-fit is the R-squared
+statistic (typically written as R*). The R” statistic ranges between zero and
+one, indicating the proportion of the variation in the dependent variable
+that is accounted for by the model. The basic idea of the R? statistic is
+shown in Figure 10.5, which is a Venn diagram depiction of variations in
+X and Y as well as covariation between X and Y. The idea behind this
+diagram is that we are depicting variation in each variable with a circle.
+8 The choice of how many decimal places to report should be decided based on the value
+of the dependent variable. In this case, because our dependent variable is a percentage, we
+have chosen the second decimal place. Social scientists usually do not report results beyond
+the first two decimal places.
+506 10 Two-Variable Regression Models
+Figure 10.5 Venn diagram of variance and covariance for X and Y
+The larger the circle, the larger the variation. In this figure, the variation in
+Y consists of two areas, a and b, and the variation in X consists of areas
+b and c. Area a represents variation in Y that is not related to variation in
+X, and area b represents covariation between X and Y. In a two-variable
+regression model, area a is the residual or stochastic variation in Y. The R?
+statistic is equal to area b over the total variation in Y, which is equal to the
+sum of areas a and b. Thus smaller values of area a and larger values of area
+b lead to a larger R? statistic. The formula for total variation in Y (areas a
+and b in Figure 10.5), also known as the total sum of squares (TSS), is
+TSS = Sy, ayy
+jel
+The formula for the residual variation in Y, area a that is not accounted for
+by X, called the residual sum of squares (RSS), is
+RSS = se ae
+real
+Once we have these two quantities, we can calculate the R? statistic as
+RSS
+TSS"
+The formula for the other part of the TSS that is not the RSS, called the
+model sum of squares (MSS), is
+R* =41 —
+n
+MSS = )“(¥; - Y)’.
+=i
+This can also be used to calculate R* as
+MSS
+Re eee
+TSS
+10.4.3
+10.4.4
+10.4 Uncertainty and the Regression Line 187
+From the numeric results depicted in Figure 10.4, we can see that
+the R* statistic for our two-variable model of support for government
+assistance to the poor is 0.151. This number appears on the fourth line of
+the column of results on the right-hand side of Figure 10.4. It indicates that
+our model accounts for about 15 percent of the variation in the dependent
+variable. We can also see in Figure 10.4 the values for the MSS, RSS, and
+TSS under the column labeled “SS” in the table in the upper-left-hand
+corner.
+Is That a ‘‘Good”’ Goodness-of-Fit?
+A logical question to ask when we see a measure of a model’s goodnessof-
+fit is “What is a good or bad value for the root MSE and/or R*?” This
+is not an easy question to answer. In part, the answer depends on what
+you are trying to do with the model. If you are primarily interested in
+predicting values of the dependent variable, saying that you can predict
+public support for government assistance to the poor with a typical error
+of 3.57 percent may seem quite good. On the other hand, looking at this
+another way, in terms of R7, explaining only 15 percent of the variation
+may seem inadequate. Actually, given the difficulty involved in accounting
+for variation in almost any outcome variable with a single predictor,
+explaining 15 percent of the variation is not unsubstantial. In fact, we
+would suggest that this tells us something pretty remarkable about the
+effect of the economy on citizens’ values.
+Uncertainty about Individual Components of the Sample
+Regression Model
+Before we go through this section, we want to warn you that there are
+a lot of formulae in it. To use a familiar metaphor, as you go through the
+formulae in this section it is important to focus on the contours of the forest
+and not to get caught up in the details of the many trees that we will see
+along the way. Instead of memorizing each formula, concentrate on what
+makes the overall values generated by these equations larger or smaller.
+A crucial part of the uncertainty in OLS regression models is the
+degree of uncertainty about individual estimates of population parameter
+values from the sample regression model. We can use the same logic
+that we discussed in Chapter 8 for making inferences from sample values
+about population values for each of the individual parameters in a sample
+regression model.
+One estimate that factors into the calculations of our uncertainty
+about each of the population parameters is the estimated variance of the
+10 Two-Variable Regression Models
+population stochastic component, u;. This unseen variance, o%, is estimated
+from the residuals (#;) after the parameters for the sample regression model
+have been estimated by the following formula:
+nN a?
+ee j=1 4;
+(a
+Looking at this formula, we can see two components that play a role in
+determining the magnitude of this estimate. The first component comes
+from the individual residual values (#;). Remember that these values
+(calculated as “4; = Y; — Y;) are the vertical distance between each observed
+Y; value and the regression line. The larger these values are, the further the
+individual cases are from the regression line. The second component of this
+formula comes from n, the sample size. By now, you should be familiar
+with the idea that the larger the sample size, the smaller the variance of the
+estimate. This is the case with our formula for 67.
+Once we have estimated 62, the variance and standard errors for
+the slope parameter estimate (f) are then estimated from the following
+formulae:
+62
+i (X% — X)?"
+yey a cars
+yj oiet (Xi — x)?
+Both of these formulae can be broken into two components that determine
+their magnitude. In the numerator, we find 6 values. So the larger these
+values are, the larger will be the variance and standard error of the
+slope parameter estimate. This makes sense, because the farther the points
+representing our data are from the regression line, the less confidence we
+will have in the value of the slope. If we look at the denominator in
+this equation, we see the term )~_,(X; — X)*, which is a measure of the
+variation of the X; values around their mean (X). The greater this variation,
+the smaller will be the variance and standard error of the slope parameter
+estimate, This is an important property; in real-world terms it means that
+the more variation we have in X, the more precisely we will be able to
+estimate the relationship between X and Y.
+The variance and standard errors for the intercept parameter estimate
+(@) are then estimated from the following formulae:
+Gy ea Xe
+n Bare.¢ - x)?’
+Se(@) = v var(a) = me eae
+nd rini (Xi — X)
+var(B) =
+var(@) =
+10.4.5
+10.4 Uncertainty and the Regression Line
+The logic for taking apart the components of these formulae is slightly
+more complicated because we can see that the sum of the X; values squared
+appears in the numerator. We can see, however, that the denominator
+contains the measure of the variation of the X; values around their
+mean (X) multiplied by ”, the number of cases. Thus the same basic
+logic holds for these terms: The larger the # values are, the larger will
+be the variance and standard error of the intercept parameter estimate;
+and the larger the variation of the X; values around their mean, the
+smaller will be the variance and standard error of the intercept parameter
+estimate.
+Less obvious — but nevertheless true — from the preceding formulae is
+the fact that larger sample sizes will also produce smaller standard errors.”
+So, just as we learned about the effects of sample size when calculating the
+standard error of the mean in Chapter 8, there is an identical effect here.
+Larger sample sizes will, other things being equal, produce smaller standard
+errors of our estimated regression coefficients.
+Confidence Intervals about Parameter Estimates
+In Chapter 8 we discussed how we use the normal distribution (supported
+by the central limit theorem) to estimate confidence intervals for the unseen
+population mean from sample data. We go through the same logical
+steps to estimate confidence intervals for the unseen parameters from the
+population regression model by using the results from the sample regression
+model. The formulae for estimating confidence intervals are
+B + [t x se(A)],
+a@ +[t x se(a)],
+where the value for t is determined from the t-table in Appendix B. So,
+for instance, if we want to calculate a 95 percent confidence interval, this
+means that we are looking down the column for 0.025.!° Once we have
+determined the appropriate column, we select our row based on the number
+of degrees of freedom. The number of degrees of freedom for this t-test is
+equal to the number of observations (7) minus the number of parameters
+estimated (k). In the case of the regression model presented in Figure 10.4,
+n = 21 and k = 2, so our degrees of freedom equal 19. Looking down the
+9 Tt is true because the numerator of the expression contains 6, which, as seen previously,
+has the sample size 7 in its denominator.
+10 To understand this, think back to Chapter 8, where we introduced confidence intervals.
+A 95 percent confidence interval would mean that would leave a total of 5 percent in the
+tails. Because there are two tails, we are going to use the 0.025 column.
+10.4.6
+10 Two-Variable Regression Models
+column for a two-tailed test at a = 0.05 and across the row for 19 df, we
+can see that t = 2.093.!! Thus our 95 percent confidence intervals are
+B + [t x se(B)] = 1.035 + (2.093 x 0.563) = —0.143 to 2.212,
+& +[t x se(&)] = 10.995 + (2.093 x 3.621) = 3.416 to 18.574.
+These values are displayed in the lower right-hand corner of the table at
+the bottom of Figure 10.4. ‘
+The traditional approach to hypothesis testing with OLS regression
+is that we specify a null hypothesis and an alternative hypothesis and
+then compare the two. Although we can test hypotheses about either the
+slope or the intercept parameter, we are usually more concerned with tests
+about the slope parameter. In particular, we are usually concerned with
+testing the hypothesis that the population slope parameter is equal to zero.
+The logic of this hypothesis test corresponds closely with the logic of the
+bivariate hypothesis tests introduced in Chapter 9. We observe a sample
+slope parameter, which is an estimate of the population slope. Then, from
+the value of this parameter estimate, the confidence interval around it, and
+the size of our sample, we evaluate how likely it is that we observe this
+sample slope if the true but unobserved population slope is equal to zero.
+If the answer is “very likely,” then we conclude that the population slope
+is equal to zero.
+To understand why we so often focus on a slope value of zero, think
+about what this corresponds to in the formula for a line. Remember that
+the slope is the change in Y from a one-unit increase in X. If that change is
+equal to zero, then there is no covariation between X and Y, and we have
+failed to clear our third causal hurdle.
+These types of tests are either one- or two-tailed. Most statistical
+computer programs report the results from two-tailed hypothesis tests that
+the parameter in question is not equal to zero. Despite this, many social
+science theories are more appropriately translated into one-tailed hypothesis
+tests, which are sometimes referred to as “directional” hypothesis tests.
+We review both types of hypothesis tests with the example regression from
+Figure 10.4.
+Two-Tailed Hypothesis Tests
+The most common form of statistical hypothesis tests about the parameters
+from an OLS regression model is a two-tailed hypothesis test that the slope
+parameter is equal to zero. It is expressed as
+'l The exact value of ¢ is calculated automatically by statistical packages. For an online tool
+that gives exact values of t, visit www.danielsoper.com/statcalc/calculator.aspx?id=10.
+10.4 Uncertainty and the Regression Line 419%
+Hoe B=: 0)
+Ay: BHO,
+where Hpo is the null hypothesis and Hy; is the alternative hypothesis.
+Note that these two rival hypotheses are expressed in terms of the slope
+parameter from the population regression model. To test which of these two
+hypotheses is supported, we calculate a t-ratio in which B is set equal to the
+value specified in the null hypothesis (in this case zero because Ho: B = 0),
+which we represent as f*:
+A pepe
+se(p)
+For the slope parameter in the two-variable regression model presented
+in Figure 10.4, we can calculate this as
+ai eis ellet P O BEAD
+ponea ce ps ag erege g erne | OED
+se(B) 0.563
+From what we have seen in previous chapters, we can tell that this t-ratio
+is not quite large enough to reject the null hypothesis that B = 0 at the
+0.05 level of significance. Remember that a typical standard for statistical
+significance in the social sciences is when the p-value is less than 0.05. If we
+look across the row for degrees of freedom equal to 19 in Appendix B,
+we can see that, to have a p-value of less than 0.05, we would need
+a t-ratio of 2.093 or larger. Since our t-ratio is 1.839, we cannot reject the
+null hypothesis. However, if we adopt the slightly less stringent criterion
+of significance 0.10, we can reject the Ho since t = 1.729. If we look at
+the table at the bottom of Figure 10.4, we can see that the t-ratio and
+resulting p-value for this hypothesis test are presented in the third and
+fourth columns of the “Unemployment” row (¢ = 1.839, p = 0.082).
+The exact same logic is used to test hypotheses about the y-intercept
+parameter. The formula for this t-ratio is
+a —a*
+ee, —,
+OTS
+In Figure 10.4 we see the calculation for the following null hypothesis and
+alternative:
+Fig: ye = 0,
+ys oe 0;
+The resulting t-ratio is 3.036. This makes sense when we think about this
+quantity in real-world terms. Remember that the y-intercept is the expected
+value of the dependent variable Y when the independent variable X is equal
+to zero. In our model, this means we want to know the expected value of
+10.4.7
+10.4.8
+10 Two-Variable Regression Models
+support for government assistance to the poor when unemployment equals
+zero. Even when the economy is doing well, there are always going to be
+some who will support government assistance to the poor. Thus it makes
+sense that the null hypothesis Hy: a = 0 would be pretty easy to reject.
+The Relationship between Confidence Intervals and Two-Tailed
+Hypothesis Tests .
+In the previous three subsections, we introduced confidence intervals and
+hypothesis tests as two of the ways for making inferences about the parameters
+of the population regression model from our sample regression model.
+These two methods for making inferences are mathematically related to
+each other. We can tell this because they each rely on the t-table. The relationship
+between the two is such that, if the 95 percent confidence interval
+does not include a particular value, then the null hypothesis that the population
+parameter equals that value (a two-tailed hypothesis test) will have a
+p-value smaller than 0.05. We can see this for both of the hypothesis tests
+that we discussed in Section 10.4.6 on two-tailed hypothesis tests:
+¢ Because the 95 percent confidence interval for our slope parameter
+includes 0, the p-value for the hypothesis test that 6 = 0 is greater than
+0,032
+¢ Because the 95 percent confidence interval for our intercept parameter
+does not include 0, the p-value for the hypothesis test that a = 0 is less
+than 0.05.
+One-Tailed Hypothesis Tests
+As we pointed out in previous sections, the most common form of statistical
+hypothesis test about the parameters from an OLS regression model is a
+two-tailed hypothesis test that the slope parameter is equal to zero. That
+this is the most common test is somewhat of a fluke. By default, most
+statistical computer programs report the results of this hypothesis test.
+In reality, though, most social science hypotheses are that a parameter
+is either positive or negative and not just that the parameter is different
+from zero. This is what we call a directional hypothesis. Consider, for
+instance, the theory of economic performance and how we would translate
+it into a hypothesis about the slope parameter in our current example.
+Our theory is that the worse the economy is performing, as measured by
+unemployment rates, the higher will be the percentage of respondents who
+support government assistance to the poor. In other words, we expect to see
+a positive relationship between unemployment and support for government
+assistance, meaning that we expect B to be greater than zero.
+10.4 Uncertainty and the Regression Line
+When our theory leads to such a directional hypothesis, it is
+expressed as
+Ho:._ B.s.0,
+Fie Baa
+where Hp is the null hypothesis and H, is the alternative hypothesis. As was
+the case with the two-tailed test, these two rival hypotheses are expressed in
+terms of the slope parameter from the population regression model. To test
+which of these two hypotheses is supported, we calculate a t-ratio where 6
+is set equal to the value specified in the null hypothesis!? (in this case zero
+because Ho: B < 0), which we represent as f*:
+wud rate
+se(B)
+For the slope parameter in the two-variable regression model presented in
+Figure 10.4, we can calculate this as
+_ B-B* _ 1035-0
+S eeccay, | UrS 68
+n—k
+= 1339,
+Do these calculations look familiar to you? They should, because this
+t-ratio is calculated exactly the same way as the ft-ratio for the two-sided
+hypothesis about this parameter was calculated. The difference comes in
+how we use the f-table in Appendix B to arrive at the appropriate p-value
+for this hypothesis test. Because this is a one-tailed hypothesis test, we use
+the column labeled “0.05” instead of the column labeled “0.025” to assess
+whether we have achieved a t-ratio such that p < 0.05. In other words, we
+would need a t-ratio of only 1.729 for 19 degrees of freedom to achieve
+this level of significance for a one-tailed hypothesis test. For a two-tailed
+hypothesis test, we needed a t-ratio of 2.093. In other words, this is a case
+where the formulation of our hypothesis test as one-tailed versus two-tailed
+makes a pretty major difference, especially since many scholars judge 0.05
+to be the standard for statistical significance.
+We can see from these examples and from the t-table that, when we
+have a directional hypothesis, we can more easily reject a null hypothesis.
+One of the quirks of social science research is that, even when they have
+directional hypotheses, researchers often report the results of two-tailed
+hypothesis tests. We’ll discuss the issue of how to present regression results
+in greater detail in Chapter 12.
+12 We choose 0 when the null hypothesis is Ho: 6 < 0 because this is the critical value for
+the null hypothesis. Under this null hypothesis, zero is the threshold, and evidence that B
+is equal to any value less than or equal to zero is supportive of this null hypothesis.
+10 Two-Variable Regression Models
+=) ASSUMPTIONS, MORE ASSUMPTIONS, AND MINIMAL
+10.5.1
+MATHEMATICAL REQUIREMENTS
+If assumptions were water, you’d need an umbrella right now. Any time
+that you estimate a regression model, you are implicitly making a large
+set of assumptions about the unseen population model. In this section, we
+break these assumptions into assumptions about the population stochastic
+component and assumptions about our model specification. In addition,
+there are some minimal mathematical requirements that must be met before
+a regression model can be estimated. In this final section we list these
+assumptions and requirements and briefly discuss them as they apply to
+our working example of a two-variable regression model of the impact of
+economic performance on support for government assistance to the poor.
+Assumptions about the Population Stochastic Component
+The most important assumptions about the population stochastic component
+u; are about its distribution. These can be summarized as
+uj ~ N(0,07),
+which means that we assume that wu; is distributed normally (~ N) with
+the mean equal to zero and the variance equal to o7.!3 This compact
+mathematical statement contains three of the five assumptions that we
+make about the population stochastic component any time we estimate
+a regression model. We now go over each one separately.
+u; Is Normally Distributed
+The assumption that uj is normally distributed allows us to use the
+t-table to make probabilistic inferences about the population regression
+model from the sample regression model. The main justification for this
+assumption is the central limit theorem that we discussed in Chapter 8.
+E(u;) = 0: No Bias
+The assumption that u; has a mean or expected value equal to zero is also
+known as the assumption of zero bias. Consider what it would mean if
+there was a case for which E(u;) 4 0. In other words, this would be a case
+for which we would expect our regression model to be off. If we have cases
+like this, we would essentially be ignoring some theoretical insight that we
+'3 Strictly speaking we do not need to make all of these assumptions to estimate the
+parameters of an OLS model. But we do need to make all of these assumptions to interpret
+the results from an OLS model in the standard fashion.
+10.5 OLS Assumptions 495
+have about the underlying causes of Y. Remember, this term is supposed to
+be random. If E(u;) 4 0, then there must be some nonrandom component
+to this term. It is important to note here that we do not expect all of our
+uj; values to equal zero because we know that some of our cases will fall
+above and some below the regression line. But this assumption means that
+our best guess or expected value for each individual u; value is zero.
+If we think about the example in this chapter, this assumption means
+that we do not have any particular cases for which we expect our
+model, with unemployment as the independent variable, to overpredict or
+underpredict the value of government support for assistance to the poor in
+any particular year. If, on the other hand, we had some expectation along
+these lines, we would not be able to make this assumption. Say, for instance,
+that the proportion of citizens who steadfastly favor limited government
+under any circumstances, regardless of the health of the economy, was
+especially high during times of job growth. Under these circumstances,
+we would not be able to make this assumption. The solution to this
+problem would be to include another independent variable in our model
+that measured whether or not the economy was expanding at the time of
+each survey. Once we control for all such potential sources of bias, we
+can feel comfortable making this assumption. The inclusion of additional
+independent variables is the main subject covered in Chapter 11.
+u; Has Variance o”: Homoscedasticity
+The assumption that u; has variance equal to o7 seems pretty straightforward.
+But, because this notation for variance does not contain an i
+subscript, it means that the variance for every case in the underlying
+population is assumed to be the same. The word for describing this
+situation is “homoscedasticity,” which means “uniform error variance.”
+If this assumption does not hold, we have a situation in which the variance
+of u; is oP known as “heteroscedasticity,” which means “unequal error
+variance.” When we have heteroscedasticity, our regression model fits some
+of the cases in the population better than others. This can potentially
+cause us problems when we are estimating confidence intervals and testing
+hypotheses.
+In our example for this chapter, this assumption would be violated
+if, for some reason, some survey years were harder than others for our
+model to predict support for government assistance. In this case, our model
+would be heteroscedastic. It could, for instance, be the case that presidential
+election years are harder to predict with our model in which the only
+independent variable is economic performance. Under these circumstances,
+the assumption of homoscedasticity would not be reasonable.
+10 Two-Variable Regression Models
+No Autocorrelation
+We also assume that there is no autocorrelation. Autocorrelation occurs
+when the stochastic terms for any two or more cases are systematically
+related to each other. This clearly cuts against the grain of the idea
+that these terms are stochastic or random. Formally, we express this
+assumption as
+COVu;,u4, =O ViFi; *
+in words, this means that the covariance between the population error
+terms 4; and u; is equal to zero for all 7 not equal to j (for any two unique
+cases).
+The most common form of autocorrelation occurs in regression models
+of time-series data. As we discussed in Chapter 4, time-series data involve
+measurement of the relevant variables across time for a single spatial
+unit. In our example for this chapter, we are using measures of economic
+performance and support for government assistance to the poor measured
+every year (every other year since 1994) for the United States. If, for some
+reason, the error terms for adjacent pairs of years were correlated, we
+would have autocorrelation.
+X Values Are Measured Without Error
+At first, the assumption that X values are measured without error may
+seem to be out of place in a listing of assumptions about the population
+stochastic component. But this assumption is made to greatly simplify
+inferences that we make about our population regression model from our
+sample regression model. By assuming that X is measured without error,
+we are assuming that any variability from our regression line is due to the
+stochastic component uw; and not to measurement problems in X. To put
+it another way, if X also had a stochastic component, we would need to
+model X before we could model Y, and that would substantially complicate
+matters.
+With just about any regression model that we estimate with real-world
+data, we will likely be pretty uncomfortable with this assumption. In the
+example for this chapter, we are assuming that we have exactly correct
+measures of the unemployment rate from 1975 to 2014. If we think a little
+more about this measure, we can think of all kinds of potential errors in
+measurement. For instance, the official unemployment rate does not include
+discouraged workers who have simply given up looking for jobs. How
+would including them change our results?
+Despite the obvious problems with this assumption, we make it every
+time that we estimate an OLS model. Unless we move to considerably more
+complicated statistical techniques, this is an assumption that we have to
+10.5.2
+10.5 OLS Assumptions
+live with and keep in the back of our minds as we evaluate our overall
+confidence in what our models tell us.
+Recall from Chapter 6, when we discussed measuring our concepts
+of interest, that we argued that measurement is important because if we
+mismeasure our variables we may make incorrect causal inferences about
+the real world. This assumption should make the important lessons of that
+chapter crystal clear.
+Assumptions about Our Model Specification
+The assumptions about our model specification can be summarized as a
+single assumption that we have the correct model specification. We break
+this into two separate assumptions to highlight the range of ways in which
+this assumption might be violated.
+No Causal Variables Left Out; No Noncausal Variables Included
+This assumption means that, if we specify our two-variable regression
+model of the relationship between X and Y, there cannot be some other
+variable Z that also causes Y.'* It also means that X must cause Y. In other
+words, this is just another way of saying that the sample regression model
+that we have specified is the true underlying population regression model.
+As we have gone through the example in this chapter, we have already
+begun to come up with additional variables that we theorize to be causally
+related to our dependent variable. To comfortably make this assumption,
+we will need to include all such variables in our model. Adding additional
+independent variables to our model is the subject of Chapter 11.
+Parametric Linearity
+The assumption of parametric linearity is a fancy way of saying that our
+population parameter f for the relationship between X and Y does not
+vary. In other words, the relationship between X and Y is the same across
+all values of X.
+In the context of our current example, this means that we are assuming
+that the impact of a one-unit increase in unemployment is always the same.
+So moving from a value of 3 to 4 has the same effect as moving from a
+value of 5 to 6. In Chapter 11 we discuss some techniques for relaxing this
+assumption.
+14 One exception to this is the very special case in which there is a Z variable that is causally
+related to Y but Z is uncorrelated with X and u;. In this case, we would still be able to get
+a reasonable estimate of the relationship between X and Y despite leaving Z out of our
+model. More on this in Chapter 11.
+10.5.3
+10.5.4
+10 Two-Variable Regression Models
+Minimal Mathematical Requirements
+For a two-variable regression model, we have two minimal requirements
+that must be met by our sample data before we can estimate our parameters.
+We will add to these requirements when we expand to multiple
+regression models.
+X Must Vary
+Think about what the scatter plot of our sample data would look like if X
+did not vary. Basically, we would have a stack of Y values at the same point
+on the x axis. The only reasonable line that we could draw through this set
+of points would be a straight line parallel to the y axis. Remember that our
+goal is to explain our dependent variable Y. Under these circumstances we
+would have failed miserably because any Y value would be just as good as
+any other, given our single value of X. Thus we need some variation in X
+in order to estimate an OLS regression model.
+n>k
+To estimate a regression model, the number of cases (7) must exceed the
+number of parameters to be estimated (k). Thus, as a minimum, when we
+estimate a two-variable regression model with two parameters (a and £)
+we must have at least three cases.
+How Can We Make All of These Assumptions?
+The mathematical requirements to estimate a regression model aren’t too
+severe, but a sensible question to ask at this point is, “How can we
+reasonably make all of the assumptions just listed every time that we run a
+regression model?” To answer this question, we refer back to the discussion
+in Chapter 1 of the analogy between models and maps. We know that all of
+our assumptions cannot possibly be met. We also know that we are trying
+to simplify complex realities. The only way that we can do this is to make
+a large set of unrealistic assumptions about the world. It is crucial, though,
+that we never lose sight of the fact that we are making these assumptions. In
+the next chapter we relax one of these most unrealistic assumptions made in
+the two-variable regression model by controlling for a second variable, Z.
+CONCEPTS INTRODUCED IN THIS CHAPTER
+* alternative hypothesis — the theory-based expectation that is the opposite
+of the null hypothesis
+10.5 OLS Assumptions 199
+directional hypothesis — an alternative hypothesis in which the expected
+relationship is either positive or negative
+ordinary least-squares — also known as “OLS,” the most popular method
+for computing sample regression models
+parameter — a synonym for “boundary” with a more mathematical
+connotation; in the context of statistics, the value of an unknown
+population characteristic
+parameter estimate — a sample-based calculation of a population characteristic
+population error term — in the population regression model, the difference
+between the model-based predicted value of the dependent variable
+and the true value of the dependent variable
+population regression model — a theoretical formulation of the proposed
+linear relationship between at least one independent variable and a
+dependent variable
+residual — same as population error term
+root mean-squared error (root MSE) — a calculation of goodness-of-fit
+made by squaring each sample error term, summing them up, dividing
+by the number of cases, and then taking the square root; also known as
+the “model standard error”
+R-squared statistic (R*) — a goodness-of-fit measure that varies between 0
+and 1 representing the proportion of variation in the dependent variable
+that is accounted for by the model
+sample error term — in the sample regression model, the sample-based
+estimate of the residual
+sample regression model — a sample-based estimate of the population
+regression model
+statistical model — a numerical representation of a relationship between
+at least one independent variable and a dependent variable
+stochastic — random
+t-ratio — the ratio of an estimated parameter to its estimated standard
+error
+EXERCISES
+1. Draw an X-Y axis through the middle of a 10 x 10 grid. The point where the
+X and Y lines intersect is known as the “origin” and is defined as the point at
+which both X and Y are equal to zero. Draw each of the following lines across
+the values of X from —S to 5 and write the corresponding regression equation:
+(a) y-intercept = 2, slope = 2;
+(b) y-intercept = -2, slope = 2;
+10 Two-Variable Regression Models
+(c) y-intercept = 0, slope = -1;
+(d) y-intercept = 2, slope = -2.
+Solve each of the following mathematical expressions to yield a single component
+of the bivariate sample regression model:
+(a) @+ BX; +4;
+(b) Y; — E(Y|X;) ns
+(c) BX; +4; — Y;
+3. Using the data set “state.sav,” we estimated a two-variable regression model
+using data from each U.S. state and the District of Columbia with per capita
+income (“pcinc” in our data set) as our dependent variable and the percentage
+of state residents with a college degree (“pctba” in our data set) as the
+independent variable. The estimated equation was:
+peinc; = 11 519.78 + 1028.96pctba;.
+Interpret the parameter estimate for the effect of a state’s level of education on
+average income levels.
+‘. In the data set described in Exercise 3, the value of pctba for Illinois equals
+29.9. What is the model’s predicted per capita income for Illinois?
+5, The estimated standard error for the slope parameter in the model described
+in Exercise 3 was 95.7. Construct a 95 percent confidence interval for this
+parameter estimate. Show your work. What does this tell you about the
+estimated relationship?
+6. Test the hypothesis that the parameter for pctba is not equal to zero. Show your
+work. What does this tell you about the estimated relationship?
+?. Test the hypothesis that the parameter for pctba is greater than zero. Show your
+work. What does this tell you about the estimated relationship?
+The R-squared statistic for the model described in Exercise 3 is 0.70 and the
+root MSE = 3773.8. What do these numbers tell us about our model?
+Estimate and interpret the results from a two-variable regression model
+different from the model in Exercise 3 using the data set “state.sav.”
+0. Think through the assumptions that you made when you carried out Exercise 9.
+Which do you feel least and most comfortable making? Explain your answers.
+In Exercise 10 for Chapter 9, you calculated a correlation coefficient for the
+relationship between two continuous variables. Now, estimate a two-variable
+regression model for these same two variables. Produce a table of the results
+and write about what this table tells you about the relationship between
+education and income in 2018.
